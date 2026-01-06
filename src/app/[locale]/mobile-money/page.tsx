@@ -3,8 +3,8 @@ import { Footer } from '@/components/footer';
 import { MobileMoneyHero } from '@/components/mobile-money/mobile-money-hero';
 import { MobileMoneyFeatures } from '@/components/mobile-money/mobile-money-features';
 import { MobileMoneyFAQ } from '@/components/mobile-money/mobile-money-faq';
-import { MobileMoneyCTA } from '@/components/mobile-money/mobile-money-cta';
 import type { Metadata } from 'next';
+import { CTASection } from '@/components/cta-section';
 
 export const metadata: Metadata = {
     title: 'Mobile Money',
@@ -26,10 +26,9 @@ export default function MobileMoneyPage() {
                 <MobileMoneyHero />
                 <MobileMoneyFeatures />
                 <MobileMoneyFAQ />
-                <MobileMoneyCTA />
+                <CTASection />
             </main>
             <Footer />
         </div>
     );
 }
-

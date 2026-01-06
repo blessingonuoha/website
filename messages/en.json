@@ -190,6 +190,11 @@
             "quickResponse": "Reach out and we'll respond quickly."
         }
     },
+    "cta": {
+        "title": "Learn how our solution can meet your unique needs",
+        "description": "Tell our product experts what you're looking for and they will provide you with solution details in minutes.",
+        "button": "Get in Touch"
+    },
     "Footer": {
         "tagline": "Exploring the Nexus of Hardware and Software Excellence While Delivering a Range of Business-Grade Quality Products & Services.",
         "hardware": "Hardware",

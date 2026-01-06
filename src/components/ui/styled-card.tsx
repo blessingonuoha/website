@@ -16,18 +16,16 @@ interface StyledCardProps {
 export function StyledCard({ icon: Icon, title, description, children, className }: StyledCardProps) {
     return (
         <Card
-            className={`h-full transition-all duration-300 border-border/50 relative overflow-hidden group shadow-gray-900 bg-black/90 ${className || ''}`}
+            className={`h-full transition-all duration-300 border-border/20 relative overflow-hidden group shadow-gray-900 bg-black/90 ${className || ''}`}
             style={{
-                boxShadow:
-                    '0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06), inset 0 1px 0 0 rgba(255, 255, 255, 0.1)',
+                boxShadow: '0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06), inset 0 1px 0 0 rgba(255, 255, 255, 0.1)',
             }}
         >
             {/* 3D Gradient Overlay */}
             <div
                 className='absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300'
                 style={{
-                    background:
-                        'linear-gradient(135deg, rgba(139, 92, 246, 0.1) 0%, rgba(236, 72, 153, 0.1) 50%, rgba(99, 102, 241, 0.1) 100%)',
+                    background: 'linear-gradient(135deg, rgba(139, 92, 246, 0.1) 0%, rgba(236, 72, 153, 0.1) 50%, rgba(99, 102, 241, 0.1) 100%)',
                 }}
             />
 
@@ -64,10 +62,9 @@ export function StyledCard({ icon: Icon, title, description, children, className
                 </div>
             </CardHeader>
             <CardContent className='relative z-10'>
-                <CardDescription className='text-base leading-relaxed text-white/70'>{description}</CardDescription>
+                <CardDescription className='text-base leading-relaxed text-white/70 whitespace-pre-line'>{description}</CardDescription>
                 {children}
             </CardContent>
         </Card>
     );
 }
-

@@ -3,7 +3,7 @@ import { Footer } from '@/components/footer';
 import { AccessControlHero } from '@/components/access-control/access-control-hero';
 import { AccessControlFeatures } from '@/components/access-control/access-control-features';
 import { AccessControlFAQ } from '@/components/access-control/access-control-faq';
-import { AccessControlCTA } from '@/components/access-control/access-control-cta';
+import { CTASection } from '@/components/cta-section';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -26,7 +26,7 @@ export default function AccessControlPage() {
                 <AccessControlHero />
                 <AccessControlFeatures />
                 <AccessControlFAQ />
-                <AccessControlCTA />
+                <CTASection />
             </main>
             <Footer />
         </div>

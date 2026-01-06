@@ -3,7 +3,7 @@ import { Footer } from '@/components/footer';
 import { StaffManagementHero } from '@/components/staff-management/staff-management-hero';
 import { StaffManagementFeatures } from '@/components/staff-management/staff-management-features';
 import { StaffManagementFAQ } from '@/components/staff-management/staff-management-faq';
-import { StaffManagementCTA } from '@/components/staff-management/staff-management-cta';
+import { CTASection } from '@/components/cta-section';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -26,10 +26,9 @@ export default function StaffManagementPage() {
                 <StaffManagementHero />
                 <StaffManagementFeatures />
                 <StaffManagementFAQ />
-                <StaffManagementCTA />
+                <CTASection />
             </main>
             <Footer />
         </div>
     );
 }
-
