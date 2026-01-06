@@ -1,0 +1,1012 @@
+{
+  "HomePage": {
+    "title": "Bienvenue sur notre site web",
+    "description": "Ceci est un site web bilingue en anglais et en français."
+  },
+  "Navigation": {
+    "hardware": "Matériel",
+    "software": "Logiciel",
+    "aboutUs": "À propos",
+    "contactUs": "Contactez-nous",
+    "surveillanceDrones": "Drones de Surveillance",
+    "smartAthleteVest": "Gilet Intelligent pour Athlètes",
+    "accessControl": "Contrôle d'Accès",
+    "smartTrafficMonitoring": "Surveillance Intelligente du Trafic",
+    "cargoParcelManagement": "Gestion de Cargaison et Colis",
+    "eCommerce": "E-Commerce",
+    "mobileMoney": "Mobile Money",
+    "staffPersonnelManagement": "Gestion du Personnel",
+    "aboutLightBrain": "À propos de Light Brain",
+    "faqs": "FAQ"
+  },
+  "Hero": {
+    "title": "Au-delà des Frontières, À Portée de Main !",
+    "subtitle": "Explorer le Nexus de l'Excellence Matérielle et Logicielle",
+    "description": "Tout en Offrant une Gamme de Produits et Services de Qualité Professionnelle",
+    "cta": "Une Question ?",
+    "scrollDown": "Faites défiler pour explorer",
+    "images": {
+      "drone": {
+        "title": "Drone",
+        "description": "Nos drones sont équipés de fonctionnalités de pointe telles que des caméras haute définition, l'imagerie thermique et une variété de capteurs, permettant une patrouille fluide des zones depuis des points de vue aériens optimaux. Ces drones étendent la surveillance même aux endroits les plus éloignés, dangereux ou autrement inaccessibles, le tout sans mettre en danger les opérateurs humains."
+      },
+      "robot": {
+        "title": "Robot",
+        "description": "Nos robots sont équipés d'une gamme de capteurs et technologies avancés, notamment le suivi GPS, la surveillance de la fréquence cardiaque, les capteurs de mouvement, et plus encore. Cette intégration de technologie avec diffusion de données en temps réel directement vers un tableau de bord permet aux robots d'obtenir des informations précieuses sur leur environnement, de suivre leurs progrès et d'identifier les domaines d'amélioration."
+      },
+      "carGPSTracker": {
+        "title": "Traceur GPS pour Voiture",
+        "description": "Notre traceur GPS pour voiture est un moyen sûr et pratique de suivre votre voiture. Il vous permet de connaître l'emplacement de votre voiture à tout moment, ce qui en fait un excellent moyen de protéger vos actifs. Il vous permet également de connaître la vitesse de votre voiture, la direction dans laquelle elle se déplace et l'altitude à laquelle elle se trouve."
+      },
+      "smartAthleteVest": {
+        "title": "Gilet Intelligent pour Athlètes",
+        "description": "Nos gilets intelligents pour athlètes sont équipés d'une gamme de capteurs et technologies avancés, notamment le suivi GPS, la surveillance de la fréquence cardiaque, les capteurs de mouvement, et plus encore. Cette intégration de technologie avec diffusion de données en temps réel directement vers un tableau de bord permet aux athlètes d'obtenir des informations précieuses sur leurs entraînements, de suivre leurs progrès et d'identifier les domaines d'amélioration."
+      },
+      "wirelessTechnologyPayment": {
+        "title": "Paiement par Technologie Sans Fil",
+        "description": "Notre système de paiement par technologie sans fil est un moyen sûr et pratique de payer des biens et services. Il permet aux clients de payer leurs achats sans avoir besoin de monnaie physique ou de cartes, ce qui en fait un moyen rapide et facile de payer."
+      },
+      "turnstileGate": {
+        "title": "Portillon",
+        "description": "Notre portillon est un moyen sûr et pratique de contrôler l'accès à un local. Il permet uniquement au personnel autorisé d'entrer dans les locaux, ce qui en fait un excellent moyen de protéger vos actifs."
+      },
+      "accessControlSystem": {
+        "title": "Système de Contrôle d'Accès",
+        "description": "Notre système de contrôle d'accès est un moyen sûr et pratique de contrôler l'accès à un local. Il permet uniquement au personnel autorisé d'entrer dans les locaux, ce qui en fait un excellent moyen de protéger vos actifs."
+      },
+      "smartRCCar": {
+        "title": "Voiture RC Intelligente",
+        "description": "Notre voiture RC intelligente est un moyen sûr et pratique de contrôler l'accès à un local. Il permet uniquement au personnel autorisé d'entrer dans les locaux, ce qui en fait un excellent moyen de protéger vos actifs."
+      }
+    }
+  },
+  "Technology": {
+    "title": "Notre Technologie",
+    "subtitle": "Notre logiciel convivial et notre matériel innovant améliorent l'efficacité des entreprises et protègent vos actifs.",
+    "surveillanceDrones": {
+      "title": "Drones de Surveillance",
+      "description": "Nos drones sont équipés de fonctionnalités de pointe telles que des caméras haute définition, l'imagerie thermique et une variété de capteurs, permettant une patrouille fluide des zones depuis des points de vue aériens optimaux. Ces drones étendent la surveillance même aux endroits les plus éloignés, dangereux ou autrement inaccessibles, le tout sans mettre en danger les opérateurs humains."
+    },
+    "smartAthleteVest": {
+      "title": "Gilet Intelligent pour Athlètes",
+      "description": "Améliorez les performances et la sécurité des athlètes avec nos Gilets Intelligents pour Athlètes de pointe. Ces wearables intelligents fournissent des données et analyses en temps réel, donnant aux athlètes l'avantage dont ils ont besoin tout en assurant leur bien-être. Nos gilets intelligents pour athlètes sont équipés d'une gamme de capteurs et technologies avancés, notamment le suivi GPS, la surveillance de la fréquence cardiaque, les capteurs de mouvement, et plus encore."
+    },
+    "accessControl": {
+      "title": "Contrôle d'Accès",
+      "description": "Découvrez nos solutions avancées qui offrent une gestion d'accès transparente et une sécurité renforcée. Conçues pour une sécurité des locaux sans pareille, notre technologie garantit que seuls le personnel autorisé accède aux zones désignées. Cette authentification empêche l'entrée non autorisée et élimine les clés traditionnelles, rationalisant les processus et minimisant les risques de sécurité."
+    },
+    "smartTrafficMonitoring": {
+      "title": "Surveillance Intelligente du Trafic",
+      "description": "Découvrez l'avenir de la gestion du trafic avec notre Système de Surveillance Intelligente du Trafic DAS. Intégré de manière transparente et hautement réactif, il optimise le flux de trafic, réduit la congestion et améliore la mobilité urbaine. Notre système de surveillance intelligente du trafic DAS utilise des câbles à fibres optiques installés le long des routes, les transformant en capteurs intelligents."
+    }
+  },
+  "Software": {
+    "title": "Solutions Logicielles",
+    "description": "Nos équipes collaboratives d'experts en plateformes adoptent une approche centrée sur l'utilisateur pour créer des logiciels entièrement personnalisés. Avec une vision stratégique de votre écosystème et de vos utilisateurs, nous créons des applications mobiles, web et de bureau innovantes qui fonctionnent toutes de manière cohérente ensemble.",
+    "cargoParcelManagement": {
+      "title": "Gestion de Cargaison et Colis",
+      "description": "Rationalisez vos opérations logistiques avec nos solutions complètes de gestion de cargaison et de colis."
+    },
+    "eCommerce": {
+      "title": "E-Commerce",
+      "description": "Créez des boutiques en ligne puissantes avec notre plateforme e-commerce personnalisable adaptée à vos besoins commerciaux."
+    },
+    "mobileMoney": {
+      "title": "Mobile Money",
+      "description": "Activez des solutions de paiement mobile sécurisées et pratiques pour vos clients et vos opérations commerciales."
+    },
+    "staffPersonnelManagement": {
+      "title": "Gestion du Personnel",
+      "description": "Optimisez la gestion de la main-d'œuvre avec nos systèmes intégrés de gestion du personnel."
+    }
+  },
+  "WhyChooseUs": {
+    "title": "Pourquoi Nous Choisir",
+    "description": "Ces dernières années, nous nous sommes établis comme leaders dans la fourniture de solutions technologiques personnalisées pour les entreprises modernes. Notre approche agile et collaborative nous permet de répondre rapidement aux demandes en constante évolution.",
+    "features": {
+      "leadership": "Nous maintenons des partenariats solides avec des startups innovantes et des fournisseurs d'entreprise de premier plan pour offrir les dernières capacités matérielles et logicielles.",
+      "agile": "Notre approche agile et collaborative nous permet de répondre rapidement aux demandes en constante évolution.",
+      "partnerships": "Nous maintenons des partenariats solides avec des startups innovantes et des fournisseurs d'entreprise de premier plan.",
+      "innovation": "Nos ingénieurs et développeurs sont à l'avant-garde des technologies émergentes comme l'IA, l'informatique en périphérie et la cybersécurité.",
+      "services": "Nos services gérés fournissent une optimisation et une adaptation continues à vos besoins changeants."
+    }
+  },
+  "Testimonials": {
+    "title": "Ce Que Disent Nos Clients",
+    "testimonial1": {
+      "quote": "Nous étions méfiants de travailler avec une si jeune entreprise au début. Mais ils ont prouvé maintes et maintes fois leurs solutions innovantes adaptées à nos besoins, pas seulement des produits génériques. Nos systèmes n'ont jamais mieux fonctionné grâce à leur gestion et optimisation.",
+      "author": "Golden Gutheman",
+      "role": "CTO"
+    },
+    "testimonial2": {
+      "quote": "En tant qu'entreprise en croissance, nous avions besoin d'un fournisseur technologique qui pourrait évoluer avec nous. Light Brain comprend que l'agilité est la clé du succès aujourd'hui. Ils sont flexibles, collaboratifs et rapides - obtenant les bonnes solutions dès la première fois même avec des délais serrés.",
+      "author": "Simon Rughie",
+      "role": "Manager"
+    },
+    "testimonial3": {
+      "quote": "Nous avons des besoins complexes d'infrastructure technologique à travers plusieurs emplacements. Cette entreprise a été inestimable, fournissant des solutions intégrées à travers notre écosystème matériel et logiciel diversifié. Leurs experts sont réactifs et pensent en dehors des sentiers battus.",
+      "author": "Zhang Yin",
+      "role": "PDG"
+    }
+  },
+  "Projects": {
+    "title": "Derniers Projets",
+    "subtitle": "Découvrez les coulisses de la façon dont nous abordons les problèmes technologiques les plus difficiles de nos clients.",
+    "smartDriving": {
+      "title": "Des Routes Plus Sûres : Évitement Intelligent des Collisions",
+      "description": "Notre nouveau système innovant d'Évitement Intelligent des Collisions utilise des algorithmes sophistiqués pour détecter les collisions imminentes et alerter les conducteurs avec suffisamment de temps pour réagir."
+    },
+    "smartRcCar": {
+      "title": "Repousser les Capacités des Voitures RC avec l'IA",
+      "description": "Notre équipe développe un prototype innovant de voiture RC intelligente qui porte les performances au niveau supérieur. En l'intégrant avec la vision par ordinateur et l'apprentissage automatique, nous avons donné à la voiture RC des capacités avancées."
+    },
+    "smartHome": {
+      "title": "Automatisation Domestique pour une Vie Sans Friction",
+      "description": "Notre projet d'automatisation domestique se concentre sur la création d'un système intelligent centralisé pour contrôler et coordonner les appareils connectés dans toute la maison."
+    }
+  },
+  "Contact": {
+    "title": "Contactez-nous",
+    "description": "Discutez de vos besoins uniques avec nos représentants qualifiés qui connaissent nos produits et services sur le bout des doigts. Notre équipe de support répondra rapidement pour fournir des solutions personnalisées !",
+    "form": {
+      "name": "Nom",
+      "namePlaceholder": "Votre nom",
+      "email": "Email",
+      "emailPlaceholder": "votre.email@exemple.com",
+      "phone": "Téléphone (Optionnel)",
+      "phonePlaceholder": "+237 6XX XXX XXX",
+      "message": "Message",
+      "messagePlaceholder": "Parlez-nous de votre projet ou question...",
+      "submit": "Envoyer le Message",
+      "submitting": "Envoi en cours...",
+      "submitted": "Message Envoyé !",
+      "errors": {
+        "nameMin": "Le nom doit contenir au moins 2 caractères",
+        "emailInvalid": "Veuillez entrer une adresse email valide",
+        "messageMin": "Le message doit contenir au moins 10 caractères"
+      }
+    }
+  },
+  "ContactUs": {
+    "hero": {
+      "title": "Contactez-nous",
+      "subtitle": "Nous sommes là pour vous aider - faites-nous savoir comment nous pouvons vous assister !"
+    },
+    "info": {
+      "title": "Nous Sommes Ici",
+      "address": "Association sportive du Quartier Fouda, 1234, Yaoundé, Cameroun",
+      "callUs": "Appelez-nous",
+      "phone1": "+237 675840531",
+      "phone2": "+237 673352736",
+      "workingHours": "Heures de Travail",
+      "hours": "Lundi - Vendredi : 8h30 - 16h30",
+      "closed": "Fermé les week-ends",
+      "email": "sales@lightbraincm.com"
+    },
+    "conversation": {
+      "title": "Commençons une Conversation",
+      "description": "Chez Light Brain, nous valorisons la communication avec nos clients et partenaires avant tout. En remplissant ce formulaire de contact, vous serez directement connecté avec notre équipe de support amicale et compétente, formée pour fournir un excellent service client pour tout besoin",
+      "expertSupport": "Nos experts sont prêts à fournir des solutions et répondre à toutes vos questions :",
+      "quickResponse": "Contactez-nous et nous répondrons rapidement."
+    }
+  },
+  "Footer": {
+    "tagline": "Explorer le Nexus de l'Excellence Matérielle et Logicielle Tout en Offrant une Gamme de Produits et Services de Qualité Professionnelle.",
+    "hardware": "Matériel",
+    "software": "Logiciel",
+    "contact": "Contact",
+    "surveillanceDrones": "Drones de Surveillance",
+    "smartAthleteVest": "Gilet Intelligent pour Athlètes",
+    "accessControl": "Contrôle d'Accès",
+    "smartTrafficMonitoring": "Surveillance Intelligente du Trafic",
+    "cargoParcelManagement": "Gestion de Cargaison et Colis",
+    "eCommerce": "E-Commerce",
+    "mobileMoney": "Mobile Money",
+    "staffPersonnelManagement": "Gestion du Personnel",
+    "address": "Association sportive du Quartier Fouda, 1234, Yaoundé, Cameroun",
+    "rights": "Tous droits réservés."
+  },
+  "DronesPage": {
+    "hero": {
+      "title": "Solutions de Surveillance Aérienne Évolutives",
+      "subtitle": "Surveillance aérienne 24/7 et données rapides pour des opérations de sécurité informées",
+      "description": "Équipés de caméras HD, caméras thermiques, vision nocturne et autres capteurs, nos drones peuvent transmettre en toute sécurité des flux en direct continus depuis des points de vue idéaux."
+    },
+    "sections": {
+      "advancedMonitoring": {
+        "title": "Surveillance Aérienne Avancée",
+        "description": "Équipés de caméras et capteurs haute résolution avancés, nos drones permettent une surveillance ininterrompue depuis des perspectives optimales. En planant de manière stable à des centaines de pieds au-dessus du sol, nos drones peuvent surveiller de près de vastes zones en temps réel. Les caméras d'imagerie thermique détectent les signatures de chaleur et suivent efficacement les mouvements et changements, même dans l'obscurité totale ou des conditions météorologiques difficiles. Nos drones utilisent également un logiciel de reconnaissance d'objets pour identifier et suivre automatiquement des individus ou objets spécifiques. Avec des capacités de vision par ordinateur sophistiquées, nos drones peuvent effectuer des tâches comme compter les voitures dans un parking ou repérer la faune dans des forêts denses. Nos drones élargissent ce qui est visible et actionnable, accédant à des emplacements difficiles d'accès tout en réduisant le besoin de vols habités ou de patrouilles à pied dans des zones dangereuses. Leur mobilité aérienne et leurs capteurs avancés font de nos drones une option polyvalente et à faible risque pour la surveillance."
+      },
+      "rapidResponse": {
+        "title": "Réponse Rapide Permise par les Drones",
+        "description": "Les flux vidéo en direct et les données que nos drones fournissent permettent aux équipes de sécurité de prendre des décisions plus rapides et mieux informées. Nos drones peuvent être déployés comme premiers intervenants en cas d'urgence, explorant les zones sinistrées et les dommages structurels avec leurs caméras avant l'arrivée du personnel. Pour les crimes ou accidents, nos drones peuvent sécuriser rapidement des vues aériennes des scènes pour capturer des preuves. Nos drones aident également aux efforts de recherche et sauvetage, utilisant l'imagerie thermique pour localiser les personnes disparues beaucoup plus rapidement. Nos drones sont essentiellement des ensembles d'yeux à distance dans le ciel, permettant au personnel d'évaluer les situations avec précision avant de répondre en personne. Les informations que nos drones recueillent améliorent la conscience situationnelle afin que les équipes puissent déterminer les actions optimales. Nos drones permettent une approche basée sur les données pour répondre rapidement et de manière appropriée aux incidents tout en gardant le personnel hors de danger jusqu'à ce que ce soit nécessaire. Leur soutien aérien renforce les capacités de réponse d'urgence."
+      },
+      "continuousSecurity": {
+        "title": "Sécurité Continue sur de Vastes Zones",
+        "description": "Avec des temps de vol généralement supérieurs à 40 minutes, nos drones peuvent fournir une surveillance aérienne persistante sur de vastes zones. En utilisant un réseau de nos drones avec des quarts de vol alternés, la surveillance peut se poursuivre sans interruption pendant des heures ou des jours sur plusieurs miles carrés. Les caméras de nos drones suivant les suspects peuvent maintenir un contact visuel fiable sans se fatiguer contrairement aux yeux humains. Les trajectoires de vol programmées permettent à nos drones d'effectuer une surveillance répétitive des clôtures, pipelines, côtes et autres grands actifs. Le vol automatisé et l'analyse de vision par ordinateur signifient que nos drones peuvent fonctionner de manière fiable pendant de longues durées sans supervision directe de l'opérateur. Nos drones représentent un œil constant dans le ciel, fournissant une observation 24/7 sur des emplacements clés qui seraient irréalisables pour les équipes habitées de surveiller constamment."
+      },
+      "safetyRisk": {
+        "title": "Nos Drones Améliorent la Sécurité et Réduisent les Risques",
+        "description": "Nos drones mettent en œuvre la surveillance de zones dangereuses afin que le personnel n'ait pas à entrer personnellement dans des situations risquées. Nos drones peuvent inspecter méthodiquement les installations chimiques toxiques, les fosses minières, les chantiers de construction ou les structures endommagées sans danger pour les inspecteurs humains. Les capteurs thermiques et chimiques sur nos drones leur permettent également de détecter des menaces comme les fuites de gaz à distance. Nos drones fournissent des données pour identifier les dangers avant qu'ils n'affectent le personnel. Les drones de surveillance de notre entreprise volant en avant peuvent alerter les équipes au sol des menaces de sécurité ou des conditions dangereuses. Nos drones surveillant les événements publics peuvent repérer les problèmes de foule et guider les agents pour répondre de manière appropriée. En prenant en charge des tâches de surveillance risquées, nos drones améliorent la sécurité pour les équipes de sécurité et le public tout en réduisant la responsabilité. Leurs données permettent des décisions plus intelligentes."
+      }
+    },
+    "features": {
+      "title": "Caractéristiques Clés de Nos Drones de Surveillance",
+      "hdVideo": {
+        "title": "Diffusion Vidéo Haute Définition",
+        "description": "Diffusez des images haute résolution fluides vers les stations au sol depuis les caméras embarquées du drone. Plusieurs caméras HD fournissent à la fois des plans larges et des détails zoomés en vidéo en mouvement complet. Utile pour la surveillance, les inspections, le suivi des cibles et la collecte de preuves visuelles."
+      },
+      "thermalImaging": {
+        "title": "Capteurs d'Imagerie Thermique",
+        "description": "Repérez les signatures de chaleur des personnes, véhicules ou équipements avec nos capteurs de caméra thermique. Suivez les mouvements discrètement même dans l'obscurité totale, le brouillard ou d'autres obscurcissements visuels. Les données thermiques aident les patrouilles de nuit, les opérations de sauvetage, la surveillance des équipements, et plus encore."
+      },
+      "objectRecognition": {
+        "title": "Reconnaissance et Suivi d'Objets",
+        "description": "Nos capacités de vision par ordinateur permettent d'identifier et de suivre automatiquement des objets ou individus spécifiques. Créez des modèles personnalisés pour que le drone reconnaisse des cibles pertinentes comme les menaces de sécurité. Utile pour suivre les suspects, compter les inventaires et les tâches d'observation répétitives."
+      },
+      "gpsStabilization": {
+        "title": "Modules GPS et Stabilisation",
+        "description": "Maintenez un positionnement de drone stable et précis même par vent fort. Les capteurs GPS et d'inertie permettent des prises de vue de suivi fluides et empêchent la dérive, tandis que la stabilisation maintient les images vidéo nettes. Assurez une surveillance claire et cohérente à travers les opérations de vol."
+      }
+    },
+    "useCases": {
+      "title": "Quelques Domaines d'Utilisation",
+      "borderPatrol": {
+        "title": "Patrouille Frontalière",
+        "description": "Les drones sont extrêmement utiles pour surveiller continuellement les frontières nationales, les côtes et les eaux territoriales. Leurs temps de vol prolongés permettent une surveillance persistante sur de vastes zones pour détecter les traversées illégales, l'activité de contrebande, les intrus et autres menaces. Les drones peuvent suivre les véhicules et bateaux suspects pour guider les interceptions par les unités de patrouille. Équipés de caméras infrarouges, les drones identifient les traversées de frontières illégales la nuit lorsque la visibilité est limitée. Ils peuvent également transporter des radars et capteurs pour détecter les navires sous-marins. Pour patrouiller des zones éloignées comme les déserts et forêts, les drones fournissent une surveillance constante sans risquer la vie des agents frontaliers. Leur surveillance aérienne agit comme un multiplicateur de force puissant pour la sécurité frontalière."
+      },
+      "trafficSurveillance": {
+        "title": "Surveillance du Trafic",
+        "description": "Les départements de police utilisent les drones pour de nouvelles perspectives sur la gestion du trafic, les scènes d'accidents et la congestion. Les vues aériennes donnent aux agents intervenants des informations clés sur les véhicules bloquants, les débris, les routes endommagées ou les conditions dangereuses avant d'arriver sur les lieux. Les drones peuvent également identifier les contrevenants au trafic comme les conducteurs qui roulent trop vite ou de manière imprudente depuis le ciel. Pendant les événements à fort trafic, les drones surveillent les flux de véhicules pour optimiser les signaux, ajuster l'utilisation des voies et prévenir proactivement les accumulations de congestion. Les agences de transport déploient des drones pour inspecter les viaducs autoroutiers très fréquentés et scanner les systèmes de drainage le long des corridors de trafic. Les drones permettent une gestion du trafic informée en collectant des renseignements que les patrouilles humaines ne peuvent pas accéder de manière rentable depuis le niveau du sol."
+      },
+      "emergencyResponse": {
+        "title": "Réponse d'Urgence",
+        "description": "Dans les catastrophes, les drones sont des outils de premiers intervenants inestimables pour l'évaluation des dommages et la localisation des survivants. Leurs caméras identifient visuellement les dangers comme les bâtiments effondrés, les zones inondées et les ravins afin que les équipes de sauvetage puissent planifier les itinéraires en conséquence. L'imagerie thermique détecte les signatures de chaleur corporelle guidant les sauveteurs vers les victimes piégées rapidement. Les départements de police et de pompiers utilisent également des drones pour inspecter rapidement les scènes d'accidents pour la conscience situationnelle et les preuves avant d'envoyer du personnel. Pour les incendies, les vues aériennes de la trajectoire de l'incendie et des zones environnantes aident les commandants à prendre des décisions stratégiques. Les drones soutiennent une réponse d'urgence plus rapide en fournissant des perspectives aériennes et des renseignements que les intervenants sans pilote ne peuvent pas accéder physiquement eux-mêmes."
+      },
+      "privateSecurity": {
+        "title": "Sécurité Privée",
+        "description": "Les drones sont des outils inestimables pour les équipes de sécurité privée protégeant les campus d'entreprises, les propriétés commerciales, les chantiers de construction et autres actifs privés. Les patrouilles de drones programmées peuvent surveiller de manière persistante les périmètres, cours, zones de stationnement, clôtures et zones restreintes. Leur point de vue aérien couvre plus de zone que les équipes au sol avec moins de personnel nécessaire. Équipés de vision nocturne et infrarouge, les drones maintiennent une surveillance 24/7 indépendamment des conditions de lumière. Les analyses intégrées peuvent détecter une activité suspecte ou une intrusion et alerter automatiquement les gardes. Pour la protection VIP, les drones éclairent en avant sur les itinéraires ou autour des lieux d'événements pour identifier les menaces potentielles et s'assurer que la zone est sécurisée. Les drones dissuadent également l'activité criminelle et aident les enquêtes en capturant des preuves vidéo de haute qualité si des incidents se produisent."
+      }
+    },
+    "faq": {
+      "title": "Questions Fréquemment Posées",
+      "videoFeeds": {
+        "question": "Quel type de flux vidéo les drones fournissent-ils ?",
+        "answer": "Nos drones capturent une vidéo haute définition fluide à des résolutions allant jusqu'à 4K pour des images très détaillées. Plusieurs caméras fournissent à la fois des plans grand angle ainsi que des perspectives plus proches. Les flux vidéo sont transmis en toute sécurité aux stations au sol fournies en temps réel."
+      },
+      "softwareFeatures": {
+        "question": "Quelles fonctionnalités logicielles sont incluses ?",
+        "answer": "Nos drones utilisent un logiciel sophistiqué pour le contrôle de vol, les capacités de vision par ordinateur comme la reconnaissance et le suivi d'objets, les modes de pilotage automatique basés sur GPS, les modules de stabilisation et les analyses avancées pour détecter les personnes, véhicules et anomalies. Nous fournissons un logiciel de centre de commande intuitif pour gérer la flotte de drones et les données collectées."
+      },
+      "nightWeather": {
+        "question": "Les drones peuvent-ils fonctionner la nuit ou par mauvais temps ?",
+        "answer": "Oui, nos drones utilisent des caméras d'imagerie thermique et des capteurs qui sont efficaces en faible luminosité, obscurité, brouillard, pluie et autres conditions difficiles. Les caméras détectent les signatures de chaleur tandis que des algorithmes propriétaires maintiennent la stabilité de vol même par vent fort, pluie et tempêtes."
+      },
+      "regulatoryApproval": {
+        "question": "Avez-vous besoin d'une approbation réglementaire pour exploiter des drones commercialement ?",
+        "answer": "Oui, l'exploitation de drones à des fins commerciales nécessite des exemptions réglementaires et des licences spécifiques. Notre équipe gère ce processus entièrement au nom de nos clients."
+      },
+      "flightTime": {
+        "question": "Combien de temps vos drones peuvent-ils voler sur une seule charge ?",
+        "answer": "Nos drones commerciaux sont conçus pour une longue endurance. Sur une seule charge de batterie, nos drones quadricoptères peuvent voler jusqu'à 40 minutes tandis que nos drones à ailes fixes peuvent fonctionner pendant plus de 60 minutes en continu. Pour les besoins de surveillance persistante, nous avons la capacité de faire tourner les drones efficacement."
+      }
+    },
+    "cta": {
+      "title": "Découvrez comment notre solution peut répondre à vos besoins uniques",
+      "description": "Dites à nos experts produits ce que vous recherchez et ils vous fourniront les détails de la solution en quelques minutes.",
+      "button": "Contactez-nous"
+    }
+  },
+  "SmartVestPage": {
+    "hero": {
+      "title": "Entraînez-vous Plus Intelligemment, Performez Mieux",
+      "description": "Nos gilets intelligents révolutionnaires permettent aux athlètes et aux entraîneurs d'obtenir des données biométriques en temps réel pour un entraînement optimisé et la prévention des blessures. Les capteurs intégrés suivent la fréquence cardiaque, la respiration, la charge de travail, les impacts, les mouvements et plus encore - directement sur le terrain ou le court."
+    },
+    "sections": {
+      "biometricMonitoring": {
+        "title": "Surveiller les Biométriques en Temps Réel",
+        "description": "Nos gilets intelligents ont des capteurs intégrés qui suivent une gamme de biométriques comme la fréquence cardiaque, la fréquence respiratoire, la température corporelle, les niveaux de fatigue, et plus encore. Les athlètes obtiennent des données en direct pendant l'entraînement et la compétition diffusées directement sur leurs téléphones ou tablettes. Les entraîneurs surveillent les biométriques des athlètes en temps réel pour évaluer les performances, prévenir le surmenage et suivre les signes vitaux de santé. Avec les métriques en temps réel du gilet intelligent, les entraîneurs peuvent optimiser les programmes d'entraînement et les modèles de substitution adaptés à l'état physiologique de chaque athlète. Les athlètes peuvent s'entraîner plus efficacement tout en évitant le risque de blessure ou d'épuisement. Nos gilets fournissent une image quantifiée détaillée de l'effort et de la récupération pendant les activités pour des décisions d'entraînement plus intelligentes."
+      },
+      "workloadInsights": {
+        "title": "Obtenir des Informations sur la Charge de Travail et les Impacts",
+        "description": "Les micro-capteurs tissés dans nos gilets intelligents permettent de mesurer avec précision la charge de travail physique et les impacts que les athlètes subissent. En suivant des métriques comme la dépense de force, le couple et les g-forces, nous quantifions les contraintes sur les muscles, les articulations et le système cardiovasculaire. Les entraîneurs utilisent les informations sur la charge de travail pour équilibrer les horaires d'entraînement et l'intensité. Les données d'impact aident à identifier les mouvements et techniques qui exercent une force excessive sur le corps pour optimiser la forme et prévenir les blessures. Les athlètes peuvent examiner des données détaillées après les entraînements et les compétitions pour comprendre leur effort et comment s'entraîner le plus efficacement. Nos gilets intelligents fournissent des données robustes pour maximiser les performances."
+      },
+      "situationalAwareness": {
+        "title": "Améliorer la Conscience Situationnelle",
+        "description": "Avec GPS intégré, accéléromètres et gyroscope, nos gilets intelligents suivent les mouvements positionnels et l'orientation en temps réel. Les athlètes et les entraîneurs obtiennent une conscience situationnelle avancée de facteurs comme la vitesse, la distance parcourue, les sprints/changements de direction, et les mouvements multidirectionnels complexes. Les données de suivi des mouvements permettent d'analyser les stratégies de jeu ou de course et la biomécanique individuelle. Les entraîneurs identifient les forces à exploiter et les inefficacités à affiner. Pour les sports d'équipe, les données du gilet fournissent des informations sur la coordination, l'espacement et les interactions positionnelles pour améliorer l'exécution tactique. Avec une meilleure conscience situationnelle, l'entraînement peut être adapté stratégiquement."
+      },
+      "wellnessMonitoring": {
+        "title": "Surveiller le Bien-être pour la Prévention des Blessures",
+        "description": "Les capacités de surveillance biométrique de nos gilets intelligents permettent une détection plus précoce des blessures potentielles. Des facteurs comme une fréquence cardiaque élevée, une diminution de la variabilité de la fréquence cardiaque et un déséquilibre dans la charge de travail peuvent être indicatifs de problèmes en développement. En suivant les marqueurs de bien-être au fil du temps, nos gilets aident à identifier les seuils d'entraînement individuels optimaux pour prévenir la surutilisation et l'épuisement. Les données aident à développer des programmes de récupération et de musculation personnalisés. Pour les athlètes qui reviennent après des blessures, nos gilets fournissent des métriques quantifiées sur leurs progrès et leur préparation à avancer dans la rééducation. Avec des informations plus approfondies sur le bien-être des athlètes, les blessures peuvent être évitées de manière proactive."
+      }
+    },
+    "features": {
+      "title": "Caractéristiques Clés de Nos Gilets Intelligents",
+      "realTimeBiometric": {
+        "title": "Suivi Biométrique en Temps Réel",
+        "description": "Les capteurs intégrés dans le gilet surveillent et transmettent continuellement des biométriques critiques comme la fréquence cardiaque et respiratoire, la température corporelle, les niveaux de fatigue, la charge de travail, et plus encore. Les données sont diffusées en temps réel pour des informations en direct."
+      },
+      "gpsTracking": {
+        "title": "Suivi de Localisation GPS",
+        "description": "Le GPS intégré fournit un suivi précis de la vitesse, de la distance, de la position et des mouvements à l'intérieur et à l'extérieur. Analysez les distances parcourues, les sprints, les changements de direction, les sauts et plus encore."
+      },
+      "impactMeasurement": {
+        "title": "Mesure de la Force d'Impact",
+        "description": "Des micro-capteurs avancés quantifient précisément les impacts et les forces subis dans tout le corps, mesurant des métriques comme les g-forces et le couple pour optimiser la technique et prévenir les blessures."
+      },
+      "machineLearning": {
+        "title": "Analyses par Apprentissage Automatique",
+        "description": "Les moteurs d'analyse intelligents traitent les données biométriques, positionnelles et d'impact pour générer des informations d'entraînement optimisées et fournir une analyse prédictive des risques pour la prévention des blessures."
+      }
+    },
+    "faq": {
+      "title": "Questions Fréquemment Posées",
+      "batteryLife": {
+        "question": "Combien de temps dure la batterie ?",
+        "answer": "La batterie de notre gilet intelligent dure jusqu'à 8 heures sur une seule charge, suffisante pour des semaines d'entraînement régulier. Il se recharge complètement en moins de 2 heures."
+      },
+      "dataCollection": {
+        "question": "Comment les données biométriques sont-elles collectées ?",
+        "answer": "Le gilet contient de minuscules capteurs flexibles qui suivent les biométriques par contact direct avec la peau. Les capteurs sont tissés dans le tissu pour une collecte de données transparente et non invasive."
+      },
+      "waterproof": {
+        "question": "Le gilet peut-il être mouillé ?",
+        "answer": "Oui, notre gilet intelligent est entièrement étanche à l'eau et à la transpiration. Il peut être porté dans toutes les conditions météorologiques et lavé normalement."
+      },
+      "dataSecurity": {
+        "question": "Les données sont-elles sécurisées ?",
+        "answer": "Toutes les transmissions de données sont cryptées de bout en bout et stockées sur des serveurs cloud sécurisés. Seuls les entraîneurs et athlètes autorisés peuvent accéder aux profils de données."
+      },
+      "sizes": {
+        "question": "Quelles tailles sont disponibles pour les gilets ?",
+        "answer": "Pour assurer un ajustement optimal, nous proposons des tailles petit, moyen, grand et très grand. Les gilets sont conçus pour s'adapter confortablement à la forme du corps de l'athlète."
+      }
+    },
+    "cta": {
+      "title": "Découvrez comment notre solution peut répondre à vos besoins uniques",
+      "description": "Dites à nos experts produits ce que vous recherchez et ils vous fourniront les détails de la solution en quelques minutes.",
+      "button": "Contactez-nous"
+    }
+  },
+  "AboutUs": {
+    "hero": {
+      "title": "À propos de nous",
+      "subtitle": "Nous sommes là pour vous aider - faites-nous savoir comment nous pouvons vous assister !"
+    },
+    "content": {
+      "title": "À propos de Light Brain",
+      "paragraph1": "Light Brain est une entreprise technologique dédiée à la fourniture de solutions matérielles et logicielles de qualité professionnelle qui améliorent l'efficacité opérationnelle et la protection des actifs. Nos outils conviviaux aident les entreprises à gérer les opérations, suivre les données et générer des rapports, le tout conçu pour stimuler la productivité grâce à des appareils avancés et des tableaux de bord intuitifs.",
+      "paragraph2": "Nous nous spécialisons dans la création de solutions intégrées qui combinent du matériel de pointe avec des logiciels intelligents. Notre équipe d'ingénieurs et de développeurs travaille à l'avant-garde des technologies émergentes comme l'IA, l'informatique en périphérie et la cybersécurité, intégrant continuellement des innovations révolutionnaires dans des solutions adaptées à chaque client.",
+      "paragraph3": "Ces dernières années, nous nous sommes établis comme leaders dans la fourniture de solutions technologiques personnalisées pour les entreprises modernes. Notre approche agile et collaborative nous permet de répondre rapidement aux demandes en constante évolution, en maintenant des partenariats solides avec des startups innovantes et des fournisseurs d'entreprise de premier plan pour offrir les dernières capacités matérielles et logicielles."
+    },
+    "whatWeDo": {
+      "title": "Ce Que Nous Faisons",
+      "description": "Nos équipes collaboratives d'experts en plateformes adoptent une approche centrée sur l'utilisateur pour créer des logiciels entièrement personnalisés. Avec une vision stratégique de votre écosystème et de vos utilisateurs, nous créons des applications mobiles, web et de bureau innovantes qui fonctionnent toutes de manière cohérente ensemble. Vous obtenez une expérience utilisateur unifiée sur tous les appareils ainsi que des capacités spécialisées adaptées à chaque plateforme. Avec certains des meilleurs architectes et développeurs de logiciels de l'industrie, nous utilisons les dernières techniques pour créer des applications sécurisées et performantes avec des interfaces intuitives. Notre approche agile signifie que nous pouvons répondre rapidement à l'évolution de vos besoins logiciels."
+    },
+    "ourApproach": {
+      "title": "Notre Approche",
+      "description": "Nos services gérés fournissent une optimisation et une adaptation continues à vos besoins changeants. Nous maintenons des partenariats solides avec des startups innovantes et des fournisseurs d'entreprise de premier plan pour offrir les dernières capacités matérielles et logicielles. Faites-nous confiance pour mettre en lumière votre avenir numérique en créant des logiciels spécifiquement pour vos utilisateurs mobiles, web et de bureau."
+    },
+    "team": {
+      "title": "Membres Clés",
+      "subtitle": "Rencontrez les talents qui propulsent l'innovation chez Light Brain",
+      "member1": {
+        "name": "John Doe",
+        "role": "Directeur Général",
+        "description": "Passionné par la technologie et l'innovation, apportant de nouvelles perspectives à notre équipe."
+      },
+      "member2": {
+        "name": "Jane Smith",
+        "role": "Directeur Technique",
+        "description": "Experte en coordination de projets complexes et en assurance de livraison transparente de solutions."
+      },
+      "member3": {
+        "name": "Michael Johnson",
+        "role": "Chef d'Ingénierie",
+        "description": "Dirige nos efforts d'ingénierie avec des années d'expérience dans les technologies de pointe."
+      },
+      "member4": {
+        "name": "Sarah Williams",
+        "role": "Chef du Développement Logiciel",
+        "description": "Pilotant l'excellence logicielle et l'innovation au sein de nos équipes de développement."
+      }
+    },
+    "contact": {
+      "title": "Contactez-nous",
+      "subtitle": "Nous sommes là pour vous aider - faites-nous savoir comment nous pouvons vous assister !",
+      "description": "Nos experts sont prêts à fournir des solutions et répondre à toutes vos questions. Contactez-nous et nous répondrons rapidement.",
+      "phone": "+237 675840531",
+      "weAreHere": {
+        "title": "Nous Sommes Ici",
+        "content": "Association sportive du Quartier Fouda,\n1234, Yaoundé, Cameroun"
+      },
+      "callUs": {
+        "title": "Appelez-nous",
+        "content": "Téléphone : +237 675840531\nTéléphone : +237 673352736"
+      },
+      "workingHours": {
+        "title": "Heures d'Ouverture",
+        "content": "Lundi - Vendredi : 8h30 - 16h30\nFermé le week-end"
+      }
+    }
+  },
+  "FAQ": {
+    "hero": {
+      "title": "FAQ",
+      "subtitle": "Questions Fréquemment Posées"
+    },
+    "questions": {
+      "productsListed": {
+        "question": "Proposez-vous uniquement les produits listés sur votre site web ?",
+        "answer": "Non, nous offrons de nombreuses solutions matérielles et logicielles supplémentaires au-delà de ce qui est listé sur notre site. Nos compétences principales nous permettent de développer des produits et plateformes personnalisés pour répondre aux besoins spécifiques des clients. Si vous ne voyez pas une solution dont vous avez besoin, contactez-nous simplement et nous pouvons discuter de la construction d'un système sur mesure en utilisant notre gamme complète de capacités d'ingénierie et de développement internes en matériel, systèmes embarqués et logiciels. Nous sommes fiers de notre capacité à fournir des solutions complètes de la conception initiale au déploiement et au support."
+      },
+      "industries": {
+        "question": "Quelles industries servez-vous avec vos solutions matérielles et logicielles ?",
+        "answer": "Nous servons une grande variété d'industries, notamment les transports, la logistique, le sport, la sécurité, la finance, le commerce de détail, et plus encore. Nos solutions sont adaptées pour améliorer les opérations dans de nombreux secteurs."
+      },
+      "iotUnique": {
+        "question": "Qu'est-ce qui rend vos systèmes IoT et embarqués uniques ?",
+        "answer": "Notre matériel se distingue par son efficacité énergétique, sa durabilité et sa connectivité transparente. Nous utilisons des algorithmes propriétaires et des protocoles de communication pour optimiser les performances."
+      },
+      "orderQuote": {
+        "question": "Comment puis-je commander vos produits ou obtenir un devis ?",
+        "answer": "Veuillez remplir le formulaire de contact sur notre site web avec les détails de vos besoins et notre équipe commerciale vous répondra avec les prix et les délais."
+      },
+      "customDevelopment": {
+        "question": "Proposez-vous le développement de matériel et logiciels personnalisés ?",
+        "answer": "Oui, l'une de nos forces principales est la construction de solutions sur mesure pour répondre aux besoins spécifiques des clients. Faites-nous simplement savoir vos besoins."
+      },
+      "cybersecurity": {
+        "question": "Comment assurez-vous la cybersécurité dans vos produits ?",
+        "answer": "Nous utilisons le chiffrement, les contrôles d'accès, la redondance des données et d'autres protections pour sécuriser les appareils, les communications et les données. La sécurité est conçue dès le départ."
+      },
+      "technicalSupport": {
+        "question": "Quel niveau de support technique offrez-vous ?",
+        "answer": "Nous fournissons un support technique interne complet par téléphone, email et accès à distance. Les plans de support peuvent être personnalisés selon les besoins."
+      },
+      "companyMission": {
+        "question": "Quelle est la mission de votre entreprise ?",
+        "answer": "Notre mission est d'autonomiser les organisations grâce à une technologie de pointe conçue pour améliorer l'efficacité, la sécurité et l'intelligence."
+      },
+      "manufacturing": {
+        "question": "Fabriquez-vous et assemblez-vous les produits en interne ?",
+        "answer": "Oui, nous avons nos propres installations de fabrication et d'assemblage équipées pour le prototypage et la production de toute notre gamme de produits. Cela nous donne le contrôle qualité et la capacité de monter en charge efficacement."
+      },
+      "trainingSupport": {
+        "question": "Quelle formation et support fournissez-vous ?",
+        "answer": "Nous offrons une formation utilisateur, une documentation technique, des tutoriels vidéo, des bases de connaissances et une assistance d'intégration pour tous nos produits et plateformes. Le support est disponible 24/7 par téléphone, email et chat."
+      },
+      "customization": {
+        "question": "Vos produits peuvent-ils être personnalisés ?",
+        "answer": "Absolument, la personnalisation est l'une de nos forces. Nous adaptons régulièrement notre matériel et nos logiciels pour répondre aux exigences spécifiques des projets et flux de travail des clients."
+      },
+      "partnerships": {
+        "question": "Partenariez-vous avec d'autres entreprises technologiques ?",
+        "answer": "Oui, nous avons un programme de partenariat solide et collaborons stratégiquement avec d'autres entreprises technologiques de premier plan pour améliorer nos offres avec des composants et fonctionnalités de pointe. Cela nous permet de fournir les meilleures solutions possibles."
+      }
+    }
+  },
+  "AccessControlPage": {
+    "hero": {
+      "title": "Solutions d'Accès Sûres et Transparentes",
+      "description": "Nos systèmes de contrôle d'accès de pointe utilisent la RFID et la biométrie pour rendre l'entrée dans les zones restreintes rapide et sans tracas tout en maintenant une sécurité hermétique. Les employés et visiteurs autorisés peuvent rapidement utiliser leur badge ou leur empreinte digitale sans avoir à manipuler des clés ou des codes."
+    },
+    "sections": {
+      "secureConvenient": {
+        "title": "Accès Sûr et Pratique",
+        "description": "Nos systèmes de contrôle d'accès permettent aux employés et aux visiteurs autorisés d'entrer de manière transparente dans les zones restreintes en utilisant des badges RFID ou la biométrie par empreinte digitale. Le cryptage avancé empêche la falsification ou la duplication des badges. Le système s'intègre aux bases de données d'employés existantes pour une autorisation fluide tout en contrôlant étroitement l'accès. Les capteurs de porte détectent les tentatives d'entrée autorisées et déverrouillent automatiquement, éliminant la manipulation des clés ou des codes. Le processus est sûr mais rapide, permettant un passage efficace dans les bureaux, installations de production, laboratoires et autres emplacements sensibles. Les journaux d'activité fournissent un audit complet et des rapports de conformité sur l'accès."
+      },
+      "versatileIntegration": {
+        "title": "Intégration et Gestion Polyvalentes",
+        "description": "Nos systèmes d'accès sont conçus pour une intégration simple avec divers mécanismes de porte comme les serrures électriques et les verrous magnétiques. Les composants modulaires s'installent de manière non intrusive dans votre infrastructure existante. Les permissions et horaires d'accès peuvent être mis à jour pour les individus ou départements en temps réel par les administrateurs via le logiciel central. Des options de configuration robustes permettent de personnaliser la sensibilité, les capteurs et le timing de déverrouillage. Des rapports d'utilisation détaillés et des notifications fournissent des informations pour affiner les politiques d'accès et identifier les anomalies pour enquête. Nous rendons la gestion centralisée et l'optimisation continue de votre système d'accès simples et efficaces."
+      },
+      "flexibleFailsafe": {
+        "title": "Technologie Flexible et Sécurisée",
+        "description": "Bien qu'ils offrent une commodité automatisée, nos systèmes conservent des protections de sécurité essentielles. Le personnel autorisé peut toujours contourner le système et obtenir l'entrée en utilisant des clés de secours si nécessaire. L'électronique contient des batteries de secours pour continuer à fonctionner pendant les pannes de courant. Nous offrons le choix entre RFID ou biométrie avancée par empreinte digitale pour la vérification d'accès. Les badges RFID fonctionnent à travers les vêtements et les sacs tandis que les lecteurs d'empreintes digitales identifient les individus précisément et empêchent l'abus d'identifiants perdus. La bonne technologie peut être appliquée en fonction des exigences et de la sensibilité de votre installation. Nos systèmes offrent l'équilibre optimal entre sécurité, commodité et adaptabilité."
+      },
+      "scalablePlatform": {
+        "title": "Plateforme Évolutive pour l'Avenir",
+        "description": "Notre infrastructure d'accès s'intègre en douceur avec des couches supplémentaires de sécurité comme la surveillance vidéo et la détection d'intrusion si souhaité. Au fur et à mesure que votre organisation grandit, des points d'accès, utilisateurs et capacités supplémentaires peuvent être incorporés facilement tout en conservant un contrôle centralisé. De nouvelles technologies comme la reconnaissance faciale et les identifiants mobiles peuvent être intégrées de manière transparente lorsqu'elles sont prêtes à tirer parti de capacités avancées. Nous aidons à planifier et déployer des solutions adaptées à vos besoins de contrôle d'accès aujourd'hui et à l'avenir. Nos systèmes fournissent une base pour ajouter des couches de sécurité supplémentaires par-dessus."
+      }
+    },
+    "features": {
+      "title": "Caractéristiques Clés de Notre Système de Contrôle d'Accès",
+      "encryptedCredentials": {
+        "title": "Identifiants RFID et Biométriques Cryptés",
+        "description": "Les badges RFID cryptés et la biométrie par empreinte digitale vérifient les individus autorisés. Les identifiants sont impossibles à dupliquer ou falsifier, empêchant l'accès non autorisé au système."
+      },
+      "doorSensors": {
+        "title": "Capteurs de Position de Porte",
+        "description": "Les capteurs de position de porte intégrés détectent les tentatives d'accès autorisées et déverrouillent automatiquement les portes en millisecondes. Élimine les goulots d'étranglement d'accès tout en maintenant la sécurité."
+      },
+      "customRules": {
+        "title": "Règles d'Accès Personnalisées",
+        "description": "Les administrateurs peuvent configurer des règles d'accès personnalisées, des horaires et des restrictions pour les utilisateurs individuels ou les départements. Les paramètres peuvent être mis à jour en temps réel via le logiciel central."
+      },
+      "auditReporting": {
+        "title": "Rapports d'Audit Détaillés",
+        "description": "Les journaux d'accès fournissent des données riches comme les utilisateurs, horodatages, portes, entrée autorisée/refusée et exceptions pour les audits. Fournit la transparence et soutient l'affinement des politiques d'accès."
+      }
+    },
+    "faq": {
+      "title": "Questions Fréquemment Posées",
+      "powerOutage": {
+        "question": "Que se passe-t-il en cas de panne de courant ?",
+        "answer": "Le système continue sans interruption pendant les pannes de courant grâce aux batteries de secours sur les composants clés. L'accès n'est pas affecté."
+      },
+      "schedulesPermissions": {
+        "question": "Les horaires et permissions d'accès peuvent-ils être modifiés ?",
+        "answer": "Oui, les administrateurs autorisés peuvent mettre à jour les horaires et permissions d'accès individuels en temps réel via le logiciel de gestion central."
+      },
+      "integration": {
+        "question": "Le système s'intègre-t-il avec d'autres couches de sécurité ?",
+        "answer": "Nous pouvons nous intégrer de manière transparente avec des systèmes supplémentaires comme la surveillance vidéo, la détection d'intrusion, la protection incendie, et plus encore."
+      },
+      "reportingAnalytics": {
+        "question": "Quels rapports et analyses sont fournis ?",
+        "answer": "Des journaux d'audit robustes fournissent des rapports d'activité d'accès avec filtrage et analyses pour les modèles d'utilisation, tendances et optimisations."
+      },
+      "accessPoints": {
+        "question": "Combien de points d'accès le système peut-il prendre en charge ?",
+        "answer": "Notre système de contrôle d'accès commercial basé sur RFID peut prendre en charge jusqu'à 128 portes/points d'accès par contrôleur, et jusqu'à 32 contrôleurs par réseau. Cela permet la gestion de jusqu'à 4 096 points d'accès depuis une seule interface logicielle. Nous pouvons faire évoluer les systèmes même pour des installations et utilisateurs très importants."
+      }
+    },
+    "cta": {
+      "title": "Découvrez comment notre solution peut répondre à vos besoins uniques",
+      "description": "Dites à nos experts produits ce que vous recherchez et ils vous fourniront les détails de la solution en quelques minutes.",
+      "button": "Contactez-nous"
+    }
+  },
+  "SmartTrafficPage": {
+    "hero": {
+      "title": "Surveillance du Trafic par Détection Acoustique Distribuée (DAS)",
+      "subtitle": "Des Informations de Trafic Plus Intelligentes Grâce au Son",
+      "description": "La détection acoustique distribuée (DAS) est une technologie de détection innovante qui utilise des câbles à fibres optiques pour détecter le son et les vibrations. Pour la surveillance du trafic, le DAS transforme les câbles à fibres optiques télécom courants installés le long des routes en réseaux denses de microphones virtuels."
+    },
+    "sections": {
+      "dasIntroduction": {
+        "title": "Introduction à la Détection Acoustique Distribuée",
+        "description": "La détection acoustique distribuée (DAS) est une technologie de détection innovante qui utilise des câbles à fibres optiques pour détecter le son et les vibrations. Pour la surveillance du trafic, le DAS transforme les câbles à fibres optiques télécom courants installés le long des routes en réseaux denses de microphones virtuels. Pour la surveillance du trafic, le DAS analyse les signatures acoustiques générées par les véhicules en passage. Des facteurs comme la vitesse du véhicule, la classification et la direction peuvent être dérivés par le système. La congestion et le flux de trafic sont également évalués en surveillant les modèles de bruit. Avec des capacités complètes pour la détection, la classification et l'analyse du flux des véhicules, la détection par fibre DAS débloque des analyses de trafic révolutionnaires. Les agences de transport adoptent le DAS pour révolutionner les systèmes de transport intelligents et la gestion du trafic."
+      },
+      "trafficAnalytics": {
+        "title": "Capacités de Pointe pour les Informations sur le Trafic",
+        "description": "Les systèmes DAS génèrent des milliers de capteurs acoustiques virtuels le long des câbles à fibres. Cela fournit une couverture de détection dense et distribuée pour chaque mètre de route - bien plus qu'il n'est possible avec des capteurs physiques. Un seul brin de fibre peut générer jusqu'à 50 000 points de détection par kilomètre. Ce réseau de capteurs virtuels surveille toute la longueur d'une route en grand détail. La couverture ultra-dense fournit également de la redondance. Si un capteur virtuel est compromis, des milliers d'autres assurent la continuité."
+      }
+    },
+    "features": {
+      "title": "Capacités Clés de la Surveillance du Trafic DAS",
+      "virtualSensing": {
+        "title": "Couverture de Détection Virtuelle",
+        "description": "Les systèmes DAS génèrent des milliers de capteurs acoustiques virtuels le long des câbles à fibres. Cela fournit une couverture de détection dense et distribuée pour chaque mètre de route - bien plus qu'il n'est possible avec des capteurs physiques. Un seul brin de fibre peut générer jusqu'à 50 000 points de détection par kilomètre."
+      },
+      "softwareDefined": {
+        "title": "Surveillance Définie par Logiciel",
+        "description": "Les algorithmes d'apprentissage automatique identifient et classifient les modèles acoustiques. Les zones de surveillance DAS, la sensibilité et d'autres paramètres sont définis par logiciel, permettant une surveillance à distance adaptative et optimisée du trafic."
+      },
+      "denseCoverage": {
+        "title": "Couverture Ultra-Dense",
+        "description": "Ce réseau de capteurs virtuels surveille toute la longueur d'une route en grand détail. La couverture ultra-dense fournit également de la redondance. Si un capteur virtuel est compromis, des milliers d'autres assurent la continuité."
+      },
+      "realTimeProcessing": {
+        "title": "Traitement en Temps Réel",
+        "description": "Puisque le DAS acquiert des données acoustiques brutes, de nouvelles capacités et intelligence peuvent être débloquées à partir des mêmes flux de données avec des mises à jour logicielles. Aucun changement matériel n'est requis pour exploiter de nouveaux algorithmes à mesure qu'ils émergent pour l'analyse du trafic, le filtrage du bruit et l'optimisation des paramètres."
+      }
+    },
+    "useCases": {
+      "title": "La Polyvalence de la Détection Acoustique Distribuée",
+      "subtitle": "Au-delà de la surveillance du trafic, la technologie DAS peut être appliquée dans diverses industries et cas d'utilisation.",
+      "pipelineMonitoring": {
+        "title": "Surveillance des Pipelines",
+        "description": "Surveillez les pipelines de pétrole, de gaz et d'eau pour les fuites, les intrusions et l'intégrité structurelle en utilisant la détection par fibre optique sur tout le tracé du pipeline."
+      },
+      "perimeterIntrusion": {
+        "title": "Détection d'Intrusion Périmétrique",
+        "description": "Détectez les accès non autorisés et les intrusions le long des clôtures, des frontières et des périmètres sécurisés avec une surveillance acoustique continue."
+      },
+      "powerCable": {
+        "title": "Surveillance des Câbles Électriques",
+        "description": "Surveillez les câbles électriques haute tension pour les défauts, les dommages et les interférences non autorisées pour assurer la fiabilité et la sécurité du réseau."
+      },
+      "dataCenter": {
+        "title": "Sécurité Physique des Centres de Données",
+        "description": "Améliorez la sécurité physique des centres de données en détectant les vibrations, les mouvements et les menaces potentielles dans et autour de l'installation."
+      },
+      "underwater": {
+        "title": "Surveillance Sous-Marine",
+        "description": "Déployez le DAS pour la détection acoustique sous-marine afin de surveiller les environnements marins, détecter les navires et sécuriser les infrastructures sous-marines."
+      }
+    },
+    "benefits": {
+      "title": "Les Avantages de la Détection Acoustique Distribuée",
+      "subtitle": "La détection acoustique distribuée (DAS) offre des avantages significatifs par rapport aux méthodes de détection conventionnelles pour la détection et la surveillance acoustiques.",
+      "denseSpatial": {
+        "title": "Couverture Spatiale Dense",
+        "description": "Le DAS peut générer des milliers de points de détection virtuels par kilomètre de câble à fibre, permettant une surveillance acoustique avec une très haute résolution spatiale. Cette couverture dense fournit des informations complètes."
+      },
+      "realTimeData": {
+        "title": "Données en Temps Réel",
+        "description": "Le DAS analyse continuellement les signaux acoustiques en temps réel. Cela permet une surveillance dynamique et réactive contrairement aux méthodes de détection intermittentes ou hors ligne."
+      },
+      "operationalLongevity": {
+        "title": "Longévité Opérationnelle",
+        "description": "Les câbles à fibres optiques sont durables et nécessitent un entretien minimal. Les systèmes DAS peuvent fonctionner en continu pendant des années sans avoir besoin de remplacement ou de recalibrage des capteurs."
+      }
+    },
+    "faq": {
+      "title": "Questions Fréquemment Posées",
+      "howDasWorks": {
+        "question": "Comment fonctionne la technologie DAS pour la surveillance du trafic ?",
+        "answer": "Le DAS utilise des impulsions laser envoyées à travers des câbles à fibres optiques pour détecter les vibrations acoustiques le long de la longueur du câble. Lorsque les véhicules passent, ils créent des signatures acoustiques uniques que le système capture et analyse pour déterminer la vitesse, le type, la direction du véhicule et les modèles de flux de trafic."
+      },
+      "existingInfrastructure": {
+        "question": "Le DAS peut-il utiliser l'infrastructure à fibres optiques existante ?",
+        "answer": "Oui, l'un des avantages majeurs du DAS est qu'il peut utiliser les câbles à fibres optiques télécom existants déjà installés le long des routes. Cela réduit considérablement les coûts et le temps de déploiement par rapport à l'installation de nouveaux capteurs."
+      },
+      "vehicleClassification": {
+        "question": "Quels types de véhicules le système peut-il classifier ?",
+        "answer": "Notre système DAS peut distinguer entre les motos, les voitures, les camions, les bus et les véhicules lourds en fonction de leurs signatures acoustiques uniques. Les algorithmes d'apprentissage automatique améliorent continuellement la précision de la classification."
+      },
+      "weatherConditions": {
+        "question": "La météo affecte-t-elle les performances du DAS ?",
+        "answer": "Le DAS est très résistant aux conditions météorologiques. Contrairement aux systèmes basés sur des caméras, la détection par fibre optique fonctionne de manière fiable sous la pluie, le brouillard, la neige et l'obscurité. Le système maintient des performances constantes quelles que soient les conditions de visibilité."
+      },
+      "dataAnalytics": {
+        "question": "Quelles capacités d'analyse et de reporting sont incluses ?",
+        "answer": "Notre plateforme DAS fournit des analyses de trafic complètes incluant la surveillance de la congestion en temps réel, l'analyse des tendances historiques, le comptage des véhicules, l'analyse de la vitesse et des rapports personnalisables. Les données peuvent être intégrées aux systèmes de gestion du trafic existants via des API standard."
+      }
+    },
+    "cta": {
+      "title": "Découvrez comment notre solution peut répondre à vos besoins uniques",
+      "description": "Dites à nos experts produits ce que vous recherchez et ils vous fourniront les détails de la solution en quelques minutes.",
+      "button": "Contactez-nous"
+    }
+  },
+  "CargoManagementPage": {
+    "hero": {
+      "title": "Gestion de Cargaison et Colis",
+      "description": "Solutions efficaces de gestion de cargaison et de colis. Rationalisez vos opérations logistiques avec le suivi en temps réel, l'inventaire centralisé, la gestion des douanes et des analyses complètes."
+    },
+    "sections": {
+      "realTimeTracking": {
+        "title": "Suivi et Visibilité en Temps Réel",
+        "description": "Notre système de gestion de cargaison et de colis fournit un suivi et une visibilité en temps réel tout au long de la chaîne d'approvisionnement. Suivez les expéditions de l'origine à la destination avec des mises à jour de statut détaillées, des informations de localisation et des confirmations de livraison. Recevez des notifications instantanées pour des événements importants comme les départs, arrivées, retards ou exceptions. Le système s'intègre avec les technologies GPS et RFID pour fournir des informations précises et à jour sur l'emplacement et le statut de votre cargaison. Cette visibilité en temps réel permet une gestion proactive, vous permettant de résoudre rapidement les problèmes et de tenir les clients informés de leurs expéditions."
+      },
+      "centralizedInventory": {
+        "title": "Inventaire Centralisé",
+        "description": "Gérez tout votre inventaire depuis une plateforme unique et centralisée. Notre système fournit des capacités complètes de gestion d'inventaire incluant les niveaux de stock, les emplacements d'entrepôt, les détails des articles et l'historique des mouvements. Suivez l'inventaire à travers plusieurs entrepôts et centres de distribution en temps réel. Les mises à jour automatisées de l'inventaire assurent la précision et réduisent les erreurs manuelles. Le système centralisé permet une allocation efficace des stocks, prévient la sur-stockage ou les ruptures de stock, et fournit une visibilité complète sur vos actifs d'inventaire. Générez des rapports et analyses d'inventaire détaillés pour optimiser les niveaux de stock et améliorer l'efficacité opérationnelle."
+      },
+      "customsManagement": {
+        "title": "Gestion des Douanes",
+        "description": "Rationalisez les processus de dédouanement avec notre module intégré de gestion des douanes. Le système aide à gérer la documentation, les déclarations et les exigences de conformité pour les expéditions internationales. Automatisez la préparation des formulaires et déclarations douaniers, réduisant les formalités administratives et le temps de traitement. Suivez le statut des douanes et recevez des alertes pour tout problème ou retard. Le système maintient la conformité avec les réglementations du commerce international et aide à prévenir les retards coûteux ou les pénalités. L'intégration avec les autorités douanières et les courtiers permet un dédouanement plus rapide et des opérations transfrontalières plus fluides."
+      },
+      "analyticsReporting": {
+        "title": "Analyses et Rapports",
+        "description": "Obtenez des informations précieuses sur vos opérations logistiques avec des outils d'analyse et de reporting complets. Générez des rapports détaillés sur les performances d'expédition, les temps de livraison, les niveaux d'inventaire, les coûts et la satisfaction client. Les tableaux de bord personnalisables fournissent une visibilité en temps réel sur les indicateurs clés de performance. Analysez les tendances, identifiez les goulots d'étranglement et prenez des décisions basées sur les données pour optimiser votre chaîne d'approvisionnement. Exportez les rapports dans divers formats pour partager avec les parties prenantes. Les analyses avancées aident à prédire la demande, optimiser les routes, réduire les coûts et améliorer l'efficacité opérationnelle globale."
+      },
+      "security": {
+        "title": "Sécurité",
+        "description": "Protégez votre cargaison et vos informations sensibles avec des fonctionnalités de sécurité de niveau entreprise. Le système inclut des contrôles d'accès, le cryptage, les pistes d'audit et la conformité aux normes de sécurité de l'industrie. La transmission et le stockage sécurisés des données garantissent que vos informations d'expédition restent confidentielles. Les contrôles d'accès basés sur les rôles vous permettent de gérer qui peut voir ou modifier différents types d'informations. Les journaux d'audit complets suivent toutes les activités du système à des fins de sécurité et de conformité. Les mises à jour de sécurité régulières et la surveillance aident à protéger contre les menaces et à assurer l'intégrité de vos données logistiques."
+      },
+      "supportTraining": {
+        "title": "Support et Formation",
+        "description": "Nous fournissons un support et une formation complets pour garantir que votre équipe peut utiliser efficacement le système de gestion de cargaison et de colis. Notre équipe de support est disponible pour aider avec la configuration, la configuration et les opérations continues. Les programmes de formation couvrent les fonctionnalités du système, les meilleures pratiques et le dépannage. Une documentation détaillée et des tutoriels vidéo aident les utilisateurs à apprendre à leur propre rythme. Les mises à jour régulières et les annonces de nouvelles fonctionnalités vous tiennent informé des améliorations du système. Notre engagement envers le succès client garantit que vous tirez le maximum de valeur de votre solution de gestion logistique."
+      }
+    },
+    "features": {
+      "title": "Caractéristiques Clés de Notre Système de Gestion de Cargaison et Colis",
+      "realTimeTracking": {
+        "title": "Suivi en Temps Réel",
+        "description": "Suivez les expéditions en temps réel avec l'intégration GPS et RFID. Recevez des notifications et mises à jour instantanées sur le statut, l'emplacement et les confirmations de livraison des expéditions."
+      },
+      "inventoryManagement": {
+        "title": "Gestion d'Inventaire Centralisée",
+        "description": "Gérez l'inventaire à travers plusieurs entrepôts depuis une seule plateforme. Suivez les niveaux de stock, les emplacements et les mouvements avec des mises à jour automatisées et des rapports complets."
+      },
+      "customsCompliance": {
+        "title": "Conformité Douanière",
+        "description": "Rationalisez le dédouanement avec la documentation automatisée, les déclarations et la gestion de la conformité. Assurez des opérations transfrontalières fluides et la conformité réglementaire."
+      },
+      "analyticsReporting": {
+        "title": "Analyses et Rapports Avancés",
+        "description": "Générez des rapports et analyses complets sur les performances d'expédition, les coûts, l'inventaire et les opérations. Prenez des décisions basées sur les données avec des tableaux de bord et des informations personnalisables."
+      },
+      "security": {
+        "title": "Sécurité Entreprise",
+        "description": "Protégez vos données avec le cryptage, les contrôles d'accès et les pistes d'audit. Assurez la conformité aux normes de sécurité de l'industrie et maintenez la confidentialité des informations d'expédition."
+      },
+      "support": {
+        "title": "Support Complet",
+        "description": "Obtenez un support expert, une formation et une documentation pour maximiser la valeur de votre système de gestion logistique. Notre équipe assure des opérations fluides et une amélioration continue."
+      }
+    },
+    "faq": {
+      "title": "Questions Fréquemment Posées",
+      "trackingAccuracy": {
+        "question": "Quelle est la précision du suivi en temps réel ?",
+        "answer": "Notre système de suivi en temps réel fournit des informations de localisation très précises en utilisant les technologies GPS et RFID. Les mises à jour de suivi sont fournies en quasi temps réel, généralement dans les secondes suivant les changements de localisation. Le système s'intègre avec plusieurs technologies de suivi pour assurer une visibilité fiable et précise des expéditions tout au long de la chaîne d'approvisionnement."
+      },
+      "integration": {
+        "question": "Le système peut-il s'intégrer avec les logiciels logistiques existants ?",
+        "answer": "Oui, notre système de gestion de cargaison et de colis est conçu pour une intégration transparente avec les logiciels logistiques existants, les systèmes ERP, les systèmes de gestion d'entrepôt et les transporteurs. Nous fournissons des API et des outils d'intégration pour se connecter à votre pile technologique actuelle, assurant un flux de données fluide et une continuité opérationnelle."
+      },
+      "customsCompliance": {
+        "question": "Comment la fonctionnalité de gestion des douanes assure-t-elle la conformité ?",
+        "answer": "Notre module de gestion des douanes maintient des informations à jour sur les réglementations et exigences du commerce international. Le système automatise la préparation de la documentation, valide les déclarations et suit le statut de conformité. Il s'intègre avec les autorités douanières et les courtiers pour assurer des soumissions précises et un dédouanement plus rapide, aidant à prévenir les retards et pénalités."
+      },
+      "dataSecurity": {
+        "question": "Quelles mesures de sécurité sont en place pour protéger les données d'expédition ?",
+        "answer": "Nous mettons en œuvre une sécurité de niveau entreprise incluant le cryptage de bout en bout, les contrôles d'accès basés sur les rôles, la transmission sécurisée des données et les pistes d'audit complètes. Le système est conforme aux normes de sécurité de l'industrie et subit des audits de sécurité réguliers. Toutes les données sont stockées de manière sécurisée et l'accès est strictement contrôlé et surveillé."
+      },
+      "scalability": {
+        "question": "Le système peut-il évoluer avec les besoins croissants de l'entreprise ?",
+        "answer": "Oui, notre système de gestion de cargaison et de colis est conçu pour évoluer avec votre entreprise. Il peut gérer des volumes croissants d'expéditions, d'articles d'inventaire, d'utilisateurs et d'entrepôts. L'architecture basée sur le cloud assure que les performances restent optimales à mesure que vos opérations grandissent. Des fonctionnalités et capacités supplémentaires peuvent être ajoutées selon les besoins pour soutenir vos exigences logistiques en expansion."
+      }
+    },
+    "cta": {
+      "title": "Découvrez comment notre solution peut répondre à vos besoins uniques",
+      "description": "Dites à nos experts produits ce que vous recherchez et ils vous fourniront les détails de la solution en quelques minutes.",
+      "button": "Contactez-nous"
+    }
+  },
+  "ECommercePage": {
+    "hero": {
+      "title": "E-Commerce",
+      "description": "Plateforme E-Commerce Évolutive pour Marchés Multi-Vendeurs"
+    },
+    "sections": {
+      "digitalPayments": {
+        "title": "Paiements Numériques",
+        "description": "La plateforme offre des solutions de paiement intégrées pour les transactions nationales et transfrontalières. Les vendeurs peuvent recevoir des paiements automatiquement selon des calendriers configurables. Le marché gère également la collecte des paiements, les services de séquestre et la protection contre la fraude pour simplifier les opérations financières."
+      },
+      "vendorRating": {
+        "title": "Système d'Évaluation des Vendeurs",
+        "description": "Les clients peuvent évaluer et noter les vendeurs pour permettre la transparence et renforcer la confiance. Les évaluations sont agrégées sur tous les canaux pour fournir aux vendeurs une vue complète de leurs performances. Le marché peut comparer les vendeurs et identifier les domaines nécessitant une amélioration grâce au système d'évaluation."
+      },
+      "searchRecommendations": {
+        "title": "Recherche et Recommandations",
+        "description": "En utilisant des algorithmes avancés, la plateforme fournit des résultats de recherche pertinents et des recommandations pour optimiser la découvrabilité des produits. Les clients peuvent facilement trouver des produits dans un vaste catalogue. Les recommandations personnalisées augmentent les ventes croisées entre les vendeurs."
+      },
+      "modularArchitecture": {
+        "title": "Architecture Modulaire",
+        "description": "Notre plateforme possède une architecture modulaire qui permet de faire évoluer facilement les capacités à mesure que le marché se développe. Les modules principaux pour gérer le catalogue, les vendeurs, les commandes et l'exécution peuvent être activés en fonction des besoins actuels. Des modules supplémentaires pour les promotions, l'analyse, la logistique, etc. peuvent être ajoutés pour étendre les fonctionnalités. L'architecture flexible s'adapte aux exigences commerciales en évolution."
+      },
+      "centralizedInventory": {
+        "title": "Inventaire Centralisé",
+        "description": "Le système agrège l'inventaire de tous les vendeurs dans un catalogue unifié. Les clients peuvent rechercher et découvrir des produits de différents vendeurs en un seul endroit. Les vendeurs gèrent leurs propres SKU et quantités d'inventaire qui se synchronisent en temps réel avec le catalogue centralisé. Cela simplifie la gestion de l'inventaire tout en exposant les produits à un trafic plus élevé."
+      },
+      "vendorDashboard": {
+        "title": "Tableau de Bord Vendeur",
+        "description": "Les vendeurs ont accès à un tableau de bord dédié pour gérer les opérations de tous les canaux de vente. Les fonctionnalités clés incluent le traitement des commandes, la gestion de l'inventaire, l'expédition, les rapports et plus encore. Le modèle libre-service minimise les frais généraux du marché. Les vendeurs disposent des outils nécessaires pour gérer efficacement leur entreprise."
+      }
+    },
+    "features": {
+      "title": "Caractéristiques Clés de Notre Plateforme E-Commerce",
+      "digitalPayments": {
+        "title": "Solutions de Paiement Intégrées",
+        "description": "Traitement complet des paiements pour les transactions nationales et transfrontalières avec paiements automatiques aux vendeurs, services de séquestre et protection contre la fraude."
+      },
+      "vendorRating": {
+        "title": "Évaluation et Avis des Vendeurs",
+        "description": "Système d'évaluation transparent qui renforce la confiance et permet aux vendeurs de comparer leurs performances et d'améliorer la qualité de leur service."
+      },
+      "searchRecommendations": {
+        "title": "Recherche et Recommandations Avancées",
+        "description": "Des algorithmes intelligents fournissent des résultats de recherche pertinents et des recommandations de produits personnalisées pour améliorer la découvrabilité et les ventes croisées."
+      },
+      "modularArchitecture": {
+        "title": "Plateforme Modulaire et Évolutive",
+        "description": "Architecture modulaire flexible qui évolue avec votre entreprise. Ajoutez ou activez des modules selon vos besoins pour le catalogue, les commandes, l'analyse et plus encore."
+      },
+      "centralizedInventory": {
+        "title": "Gestion d'Inventaire Unifiée",
+        "description": "Catalogue centralisé agrégeant l'inventaire de tous les vendeurs avec synchronisation en temps réel. Simplifiez la gestion tout en maximisant la visibilité des produits."
+      },
+      "vendorDashboard": {
+        "title": "Portail Vendeur Libre-Service",
+        "description": "Tableau de bord complet pour que les vendeurs gèrent indépendamment les commandes, l'inventaire, l'expédition et les rapports, réduisant les frais généraux du marché."
+      }
+    },
+    "faq": {
+      "title": "Questions Fréquemment Posées",
+      "paymentMethods": {
+        "question": "Quels modes de paiement sont pris en charge ?",
+        "answer": "Notre plateforme prend en charge plusieurs modes de paiement, notamment les cartes de crédit, les cartes de débit, le mobile money, les virements bancaires et les portefeuilles numériques. Nous prenons également en charge les transactions nationales et transfrontalières avec des services de séquestre intégrés et une protection contre la fraude."
+      },
+      "vendorOnboarding": {
+        "question": "Comment les vendeurs rejoignent-ils le marché ?",
+        "answer": "Les vendeurs peuvent facilement s'inscrire via notre portail libre-service. Le processus d'intégration comprend la configuration du compte, le téléchargement du catalogue de produits, la configuration des paiements et la vérification. Notre équipe fournit un soutien tout au long du processus pour assurer une intégration fluide."
+      },
+      "scalability": {
+        "question": "La plateforme peut-elle évoluer avec les besoins croissants de l'entreprise ?",
+        "answer": "Oui, notre architecture modulaire est conçue pour évoluer de manière transparente. Vous pouvez commencer avec les modules principaux et ajouter des capacités supplémentaires comme l'analyse avancée, l'intégration logistique et les outils promotionnels à mesure que votre marché se développe. La plateforme gère efficacement l'augmentation du nombre de vendeurs, de produits et de transactions."
+      },
+      "integration": {
+        "question": "La plateforme peut-elle s'intégrer avec les systèmes existants ?",
+        "answer": "Oui, notre plateforme e-commerce offre des API et des capacités d'intégration pour se connecter avec les systèmes ERP existants, les logiciels de gestion d'inventaire, les fournisseurs d'expédition, les passerelles de paiement et d'autres outils commerciaux. Nous fournissons une documentation complète et un support pour une intégration transparente."
+      },
+      "customization": {
+        "question": "Dans quelle mesure la plateforme est-elle personnalisable ?",
+        "answer": "Notre plateforme est hautement personnalisable. Vous pouvez configurer les calendriers de paiement, les contrôles d'accès, la marque, les catégories de produits, les permissions des vendeurs et plus encore. L'architecture modulaire vous permet d'activer ou de désactiver des fonctionnalités en fonction de vos besoins spécifiques. Nous proposons également un développement personnalisé pour des exigences uniques."
+      }
+    },
+    "cta": {
+      "title": "Découvrez comment notre solution peut répondre à vos besoins uniques",
+      "description": "Dites à nos experts produits ce que vous recherchez et ils vous fourniront les détails de la solution en quelques minutes.",
+      "button": "Contactez-nous"
+    }
+  },
+  "MobileMoneyPage": {
+    "hero": {
+      "title": "Mobile Money",
+      "description": "Plateforme Mobile Money Sécurisée pour Paiements Sans Espèces"
+    },
+    "sections": {
+      "mobileWallet": {
+        "title": "Portefeuille Mobile",
+        "description": "Les clients peuvent stocker en toute sécurité des fonds dans un portefeuille numérique sur leur appareil mobile. Ils peuvent déposer et retirer de l'argent auprès d'un vaste réseau d'agents pour recharger leur portefeuille pour les paiements et transferts sans espèces. Un cryptage avancé sécurise toutes les transactions et soldes du portefeuille."
+      },
+      "airtimeTopup": {
+        "title": "Recharge de Crédit",
+        "description": "Les utilisateurs peuvent facilement acheter du crédit et des données pour n'importe quel réseau mobile instantanément avec le mobile money. Les partenariats avec les opérateurs télécoms permettent l'exécution en temps réel des recharges via les paiements de portefeuille. Les clients évitent les files d'attente pour la recharge de crédit."
+      },
+      "billPayments": {
+        "title": "Paiement de Factures",
+        "description": "La plateforme permet de payer des factures comme l'électricité, la TV, les frais de scolarité, etc. instantanément depuis un portefeuille mobile. Les entreprises et les prestataires de services peuvent facilement intégrer la facturation mobile pour recevoir des paiements numériques des clients. Le paiement de factures mobile sans friction améliore les recouvrements."
+      },
+      "peerToPeer": {
+        "title": "Transferts de Pair à Pair",
+        "description": "Les utilisateurs peuvent envoyer et recevoir de l'argent en toute sécurité depuis n'importe quel portefeuille mobile sur la plateforme. La fonctionnalité de transfert de fonds permet des transactions P2P gratuites entre les clients. Elle facilite les paiements entre individus."
+      },
+      "merchantPayments": {
+        "title": "Paiements Marchands",
+        "description": "Les commerçants physiques et les vendeurs en ligne peuvent accepter le mobile money comme moyen de paiement via des intégrations TPE et des liens de paiement. Les clients scannent simplement un code QR ou entrent un code de paiement pour effectuer des achats sans espèces."
+      },
+      "analyticsReporting": {
+        "title": "Analyses et Rapports",
+        "description": "Des analyses détaillées des transactions fournissent des informations en temps réel sur les modèles d'utilisation des clients, l'activité des agents et d'autres métriques de performance. Les données aident à optimiser les opérations de mobile money et à quantifier l'impact du programme grâce à des rapports exploitables."
+      }
+    },
+    "features": {
+      "title": "Caractéristiques Clés de Notre Plateforme Mobile Money",
+      "mobileWallet": {
+        "title": "Portefeuille Numérique Sécurisé",
+        "description": "Stockez des fonds en toute sécurité dans un portefeuille numérique sur les appareils mobiles. Déposez et retirez de l'argent via un vaste réseau d'agents avec un cryptage avancé protégeant toutes les transactions."
+      },
+      "airtimeTopup": {
+        "title": "Crédit et Données Instantanés",
+        "description": "Achetez du crédit et des données pour n'importe quel réseau mobile instantanément via le mobile money. L'exécution en temps réel grâce aux partenariats télécoms élimine les files d'attente et l'attente."
+      },
+      "billPayments": {
+        "title": "Paiement de Factures Mobile",
+        "description": "Payez des factures instantanément depuis votre portefeuille mobile. Les entreprises peuvent intégrer la facturation mobile pour recevoir des paiements numériques, améliorant les recouvrements et réduisant les frictions."
+      },
+      "peerToPeer": {
+        "title": "Transferts d'Argent P2P",
+        "description": "Envoyez et recevez de l'argent en toute sécurité entre n'importe quels portefeuilles mobiles sur la plateforme. Les transactions de pair à pair gratuites facilitent les paiements entre individus."
+      },
+      "merchantPayments": {
+        "title": "Solutions de Paiement Marchand",
+        "description": "Acceptez les paiements mobile money via des intégrations TPE et des liens de paiement. Les clients scannent des codes QR ou entrent des codes de paiement pour des achats sans espèces."
+      },
+      "analyticsReporting": {
+        "title": "Analyses de Transactions",
+        "description": "Informations en temps réel sur l'utilisation des clients, l'activité des agents et les métriques de performance. Les rapports exploitables aident à optimiser les opérations et à quantifier l'impact du programme."
+      }
+    },
+    "faq": {
+      "title": "Questions Fréquemment Posées",
+      "security": {
+        "question": "Quelle est la sécurité de la plateforme mobile money ?",
+        "answer": "Notre plateforme mobile money utilise un cryptage avancé pour sécuriser toutes les transactions et soldes du portefeuille. Toutes les données financières sont cryptées de bout en bout, et nous mettons en œuvre une authentification multifacteur, des limites de transaction et des systèmes de détection de fraude pour protéger les utilisateurs. La plateforme est conforme aux normes de sécurité financière et subit des audits de sécurité réguliers."
+      },
+      "networkCompatibility": {
+        "question": "La plateforme fonctionne-t-elle sur tous les réseaux mobiles ?",
+        "answer": "Oui, notre solution mobile money utilise les SMS, les messages USSD et les applications smartphone pour fonctionner sur tous les réseaux mobiles et appareils. Que les utilisateurs aient des téléphones basiques ou des smartphones, ils peuvent accéder aux services mobile money. La plateforme est conçue pour être indépendante du réseau et fonctionne avec tous les principaux fournisseurs de télécommunications."
+      },
+      "agentNetwork": {
+        "question": "Comment fonctionne le réseau d'agents pour les dépôts et retraits ?",
+        "answer": "Nous maintenons un vaste réseau d'agents autorisés où les clients peuvent déposer et retirer de l'argent. Les agents sont équipés des outils nécessaires pour traiter les transactions, et toute l'activité des agents est surveillée et rapportée via notre plateforme d'analyse. Les clients peuvent facilement trouver des agents à proximité via l'application mobile ou le menu USSD."
+      },
+      "integration": {
+        "question": "Les entreprises peuvent-elles intégrer les paiements mobile money dans leurs systèmes ?",
+        "answer": "Oui, les entreprises peuvent facilement intégrer les paiements mobile money via nos API et SDK. Nous prenons en charge les intégrations TPE pour les commerçants physiques et les liens de paiement pour les vendeurs en ligne. La plateforme permet également aux entreprises de configurer la facturation mobile pour recevoir des paiements des clients. Notre équipe technique fournit un support d'intégration et une documentation."
+      },
+      "transactionFees": {
+        "question": "Quels sont les frais de transaction ?",
+        "answer": "Les frais de transaction varient selon le type de transaction et sont conçus pour être compétitifs et abordables. Les transferts de pair à pair entre clients sont généralement gratuits. Les frais pour les paiements de factures, les transactions marchandes et les achats de crédit sont affichés de manière transparente avant confirmation. Nous travaillons avec des partenaires pour maintenir des frais bas et accessibles pour les communautés mal desservies."
+      }
+    },
+    "cta": {
+      "title": "Découvrez comment notre solution peut répondre à vos besoins uniques",
+      "description": "Dites à nos experts produits ce que vous recherchez et ils vous fourniront les détails de la solution en quelques minutes.",
+      "button": "Contactez-nous"
+    }
+  },
+  "StaffPersonnelPage": {
+    "hero": {
+      "title": "Gestion du Personnel",
+      "description": "Système Complet de Gestion du Personnel pour les Effectifs Modernes"
+    },
+    "sections": {
+      "employeeManagement": {
+        "title": "Gestion Complète des Employés",
+        "description": "Gérez toute votre main-d'œuvre depuis une plateforme centralisée unique. Notre système fournit des profils d'employés complets avec informations personnelles, détails du poste, historique d'emploi, documents et hiérarchie organisationnelle. Suivez les données des employés incluant informations de contact, contacts d'urgence, qualifications, certifications et dossiers de performance. Le système prend en charge plusieurs départements, rôles et structures organisationnelles. Les workflows automatisés rationalisent les processus d'intégration, de transfert, de promotion et de départ. Générez des annuaires d'employés, organigrammes et rapports détaillés pour maintenir une visibilité complète sur votre main-d'œuvre."
+      },
+      "attendanceTracking": {
+        "title": "Suivi Avancé de la Présence",
+        "description": "Surveillez la présence des employés avec précision en utilisant plusieurs méthodes de suivi incluant dispositifs biométriques, enregistrements mobiles et horloges basées sur le web. Les données de présence en temps réel fournissent une visibilité instantanée sur qui est présent, en retard, absent ou en congé. Les calculs automatisés de présence réduisent les erreurs manuelles et la charge administrative. Le système prend en charge les horaires de travail flexibles, la gestion des équipes, le suivi des heures supplémentaires et la surveillance des pauses. Générez des rapports de présence complets avec analyses détaillées sur la ponctualité, les modèles d'absentéisme et les tendances de présence. L'intégration avec les systèmes de paie assure des calculs précis de compensation basés sur le temps."
+      },
+      "leaveManagement": {
+        "title": "Gestion Rationalisée des Congés",
+        "description": "Simplifiez les workflows de demande et d'approbation de congés avec notre système automatisé de gestion des congés. Les employés peuvent soumettre des demandes de congés via des portails libre-service, et les gestionnaires peuvent approuver ou rejeter les demandes en un clic. Le système suit divers types de congés incluant congés annuels, congés maladie, jours personnels et catégories de congés spéciaux. Les calculs automatisés de solde de congés assurent un suivi précis des congés accumulés et utilisés. Les vues calendrier fournissent une représentation visuelle de la disponibilité de l'équipe et des horaires de congés. Les notifications et rappels informent toutes les parties prenantes sur le statut et les approbations de congés. L'intégration avec les systèmes de présence assure une coordination transparente entre les dossiers de congés et de présence."
+      },
+      "payrollProcessing": {
+        "title": "Traitement Automatisé de la Paie",
+        "description": "Rationalisez les opérations de paie avec des capacités de calcul et de traitement automatisées. Le système intègre les données de présence, de congés et de performance pour calculer une compensation précise incluant salaire de base, heures supplémentaires, primes, allocations et déductions. La prise en charge de multiples structures de paie, calculs fiscaux et exigences de conformité assure un traitement précis de la paie. Les exécutions automatisées de paie réduisent l'effort manuel et minimisent les erreurs. Générez automatiquement les fiches de paie, documents fiscaux et rapports de paie. Le système maintient des pistes d'audit complètes pour toutes les transactions de paie. L'intégration avec les systèmes bancaires permet le dépôt direct et le traitement automatisé des paiements. Les rapports complets fournissent des insights sur les coûts de paie, tendances et métriques de conformité."
+      },
+      "performanceManagement": {
+        "title": "Gestion de la Performance et Analyses",
+        "description": "Activez la gestion de la performance basée sur les données avec des outils d'analyse et de reporting complets. Suivez les métriques de performance des employés, objectifs et indicateurs clés de performance (KPI). Effectuez des évaluations de performance régulières avec formulaires d'évaluation structurés et mécanismes de feedback. Le système prend en charge le feedback à 360 degrés, évaluations par les pairs et évaluations des gestionnaires. Les données de performance aident à identifier les meilleurs performeurs, besoins de formation et domaines d'amélioration. Générez des rapports et analyses de performance pour soutenir les décisions de gestion des talents. L'intégration avec les systèmes de gestion de l'apprentissage permet des programmes de formation et développement ciblés. Les tableaux de bord de performance fournissent une visibilité en temps réel sur les métriques de performance individuelles et d'équipe."
+      },
+      "complianceReporting": {
+        "title": "Conformité et Reporting",
+        "description": "Assurez la conformité réglementaire avec des capacités intégrées de gestion de conformité et de reporting. Le système aide à maintenir la conformité avec les lois du travail, réglementations d'emploi et exigences spécifiques à l'industrie. Les vérifications et alertes de conformité automatisées notifient les administrateurs des problèmes potentiels. Générez des rapports de conformité pour audits et soumissions réglementaires. Maintenez des pistes d'audit complètes pour toutes les actions et changements de personnel. Les politiques de rétention de données assurent une manipulation appropriée des informations des employés selon les exigences légales. Les contrôles d'accès basés sur les rôles protègent les données sensibles des employés tout en assurant que le personnel autorisé ait l'accès nécessaire. Les mises à jour de sécurité régulières et la surveillance protègent contre les violations de données et accès non autorisés."
+      }
+    },
+    "features": {
+      "title": "Fonctionnalités Clés de Notre Système de Gestion du Personnel",
+      "employeeManagement": {
+        "title": "Base de Données des Employés",
+        "description": "Profils d'employés centralisés avec informations complètes incluant détails personnels, informations de poste, documents et hiérarchie organisationnelle. Rationalisez les processus d'intégration, transfert et départ."
+      },
+      "attendanceTracking": {
+        "title": "Suivi de la Présence",
+        "description": "Surveillez la présence avec dispositifs biométriques, enregistrements mobiles et horloges basées sur le web. Visibilité en temps réel et calculs automatisés réduisent les erreurs et la charge administrative."
+      },
+      "leaveManagement": {
+        "title": "Gestion des Congés",
+        "description": "Workflows automatisés de demande et d'approbation de congés avec portails libre-service. Suivez les soldes de congés, gérez les horaires et assurez une coordination transparente avec les systèmes de présence."
+      },
+      "payrollProcessing": {
+        "title": "Traitement de la Paie",
+        "description": "Calcul et traitement automatisés de la paie avec intégration aux données de présence et de congés. Prise en charge de multiples structures de paie, calculs fiscaux et exigences de conformité."
+      },
+      "performanceManagement": {
+        "title": "Analyses de Performance",
+        "description": "Suivi de performance complet, évaluations et analyses. Prise en charge du feedback à 360 degrés, suivi des objectifs et tableaux de bord de performance pour activer la gestion des talents basée sur les données."
+      },
+      "complianceReporting": {
+        "title": "Conformité et Sécurité",
+        "description": "Gestion de conformité intégrée avec vérifications automatisées, pistes d'audit et reporting réglementaire. Contrôles d'accès basés sur les rôles et mesures de sécurité protègent les données sensibles des employés."
+      }
+    },
+    "faq": {
+      "title": "Questions Fréquemment Posées",
+      "integration": {
+        "question": "Le système peut-il s'intégrer avec les systèmes RH et de paie existants ?",
+        "answer": "Oui, notre système de gestion du personnel est conçu pour une intégration transparente avec les systèmes RH existants, logiciels de paie, systèmes comptables et autres applications commerciales. Nous fournissons des API et outils d'intégration pour se connecter avec votre pile technologique actuelle, assurant un flux de données fluide et continuité opérationnelle."
+      },
+      "dataSecurity": {
+        "question": "Comment les données des employés sont-elles sécurisées et protégées ?",
+        "answer": "Nous implémentons des mesures de sécurité de niveau entreprise incluant chiffrement bout en bout, contrôles d'accès basés sur les rôles, transmission sécurisée des données et pistes d'audit complètes. Le système est conforme aux réglementations de protection des données et subit des audits de sécurité réguliers. Toutes les données des employés sont stockées de manière sécurisée avec contrôles d'accès stricts et surveillance pour protéger contre l'accès non autorisé."
+      },
+      "scalability": {
+        "question": "Le système peut-il évoluer avec les organisations en croissance ?",
+        "answer": "Oui, notre système de gestion du personnel est construit pour évoluer avec votre organisation. Il peut gérer des nombres croissants d'employés, départements, emplacements et utilisateurs. L'architecture basée sur le cloud assure des performances optimales à mesure que votre main-d'œuvre grandit. Des fonctionnalités et capacités supplémentaires peuvent être ajoutées selon les besoins pour soutenir les opérations en expansion."
+      },
+      "customization": {
+        "question": "À quel point le système est-il personnalisable pour différents besoins organisationnels ?",
+        "answer": "Notre plateforme est hautement personnalisable pour répondre à diverses exigences organisationnelles. Vous pouvez configurer workflows, processus d'approbation, politiques de congés, structures de paie, métriques de performance et formats de reporting. Le système prend en charge multiples structures organisationnelles, départements et rôles. Nous offrons également un développement personnalisé pour des exigences uniques spécifiques à votre industrie ou organisation."
+      },
+      "support": {
+        "question": "Quel type de support et formation est fourni ?",
+        "answer": "Nous fournissons un support complet incluant assistance à la configuration, guidance de configuration et support technique continu. Les programmes de formation couvrent fonctionnalités du système, meilleures pratiques et workflows utilisateurs. Documentation détaillée, tutoriels vidéo et bases de connaissances aident les utilisateurs à apprendre à leur propre rythme. Notre équipe de support est disponible pour assister avec toute question ou problème pour assurer une implémentation et adoption réussies."
+      }
+    },
+    "cta": {
+      "title": "Découvrez comment notre solution peut répondre à vos besoins uniques",
+      "description": "Dites à nos experts produits ce que vous recherchez et ils vous fourniront les détails de la solution en quelques minutes.",
+      "button": "Contactez-nous"
+    }
+  }
+}

@@ -1,0 +1,1012 @@
+{
+    "HomePage": {
+        "title": "Welcome to our website",
+        "description": "This is a bilingual website in English and French."
+    },
+    "Navigation": {
+        "hardware": "Hardware",
+        "software": "Software",
+        "aboutUs": "About Us",
+        "contactUs": "Contact Us",
+        "surveillanceDrones": "Surveillance Drones",
+        "smartAthleteVest": "Smart Athlete Vest",
+        "accessControl": "Access Control",
+        "smartTrafficMonitoring": "Smart Traffic Monitoring",
+        "cargoParcelManagement": "Cargo & Parcel Management",
+        "eCommerce": "E-Commerce",
+        "mobileMoney": "Mobile Money",
+        "staffPersonnelManagement": "Staff & Personnel Management",
+        "aboutLightBrain": "About Light Brain",
+        "faqs": "FAQs"
+    },
+    "Hero": {
+        "title": "Beyond Boundaries, Within Reach!",
+        "subtitle": "Exploring the Nexus of Hardware and Software Excellence",
+        "description": "While Delivering a Range of Business-Grade Quality Products & Services",
+        "cta": "Have a Question?",
+        "scrollDown": "Scroll to explore",
+        "images": {
+            "drone": {
+                "title": "Drone",
+                "description": "Our drones come equipped with cutting-edge features such as high-definition cameras, thermal imaging, and a variety of sensors, enabling seamless patrolling of areas from optimal aerial viewpoints. These drones extend surveillance to even the most remote, hazardous, or otherwise inaccessible locations, all without putting human operators at risk."
+            },
+            "robot": {
+                "title": "Robot",
+                "description": "Our robots are equipped with a range of advanced sensors and technology, including GPS tracking, heart rate monitoring, motion sensors, and more. This integration of technology with real-time data streaming directly to a dashboard, allows robots to gain valuable insights into their surroundings, track their progress, and identify areas for improvement."
+            },
+            "carGPSTracker": {
+                "title": "Car GPS Tracker",
+                "description": "Our car GPS tracker is a secure and convenient way to track your car. It allows you to know the location of your car at any time, making it a great way to protect your assets. It also allows you to know the speed of your car, the direction it is moving in, and the altitude it is at."
+            },
+            "smartAthleteVest": {
+                "title": "Smart Athlete Vest",
+                "description": "Our athlete smart vests are equipped with a range of advanced sensors and technology, including GPS tracking, heart rate monitoring, motion sensors, and more. This integration of technology with real-time data streaming directly to a dashboard, allows athletes to gain valuable insights into their workouts, track their progress, and identify areas for improvement."
+            },
+            "wirelessTechnologyPayment": {
+                "title": "Wireless Technology Payment",
+                "description": "Our wireless technology payment system is a secure and convenient way to pay for goods and services. It allows customers to pay for their purchases without the need for physical currency or cards, making it a fast and easy way to pay."
+            },
+            "turnstileGate": {
+                "title": "Turnstile Gate",
+                "description": "Our turnstile gate is a secure and convenient way to control access to a premises. It allows only authorized personnel to enter the premises, making it a great way to protect your assets."
+            },
+            "accessControlSystem": {
+                "title": "Access Control System",
+                "description": "Our access control system is a secure and convenient way to control access to a premises. It allows only authorized personnel to enter the premises, making it a great way to protect your assets."
+            },
+            "smartRCCar": {
+                "title": "Smart RC Car",
+                "description": "Our smart RC car is a secure and convenient way to control access to a premises. It allows only authorized personnel to enter the premises, making it a great way to protect your assets."
+            }
+        }
+    },
+    "Technology": {
+        "title": "Our Technology",
+        "subtitle": "Our user-friendly software and innovative hardware improve business efficiency and protect your assets.",
+        "surveillanceDrones": {
+            "title": "Surveillance Drones",
+            "description": "Our drones come equipped with cutting-edge features such as high-definition cameras, thermal imaging, and a variety of sensors, enabling seamless patrolling of areas from optimal aerial viewpoints. These drones extend surveillance to even the most remote, hazardous, or otherwise inaccessible locations, all without putting human operators at risk."
+        },
+        "smartAthleteVest": {
+            "title": "Smart Athlete Vest",
+            "description": "Elevate athlete performance and safety with our cutting-edge Athlete Smart Vests. These intelligent wearables provide real-time data and analytics, giving athletes the edge they need while ensuring their well-being. Our athlete smart vests are equipped with a range of advanced sensors and technology, including GPS tracking, heart rate monitoring, motion sensors, and more."
+        },
+        "accessControl": {
+            "title": "Access Control",
+            "description": "Experience our advanced solutions that provide seamless access management and enhanced security. Designed for unparalleled premises security, our technology ensures only authorized personnel access designated areas. This authentication prevents unauthorized entry and eliminates traditional keys, streamlining processes and minimizing security risks."
+        },
+        "smartTrafficMonitoring": {
+            "title": "Smart Traffic Monitoring",
+            "description": "Experience the future of traffic management with our DAS Smart Traffic Monitoring System. Seamlessly integrated and highly responsive, it optimizes traffic flow, reduces congestion, and enhances urban mobility. Our DAS smart traffic monitoring system utilizes fiber optic cables installed along roadways, transforming them into intelligent sensors."
+        }
+    },
+    "Software": {
+        "title": "Software Solutions",
+        "description": "Our collaborating teams of platform experts take a user-centered approach to building fully customized software. With strategic insight into your ecosystem and users, we craft innovative mobile, web, and desktop applications that all work cohesively together.",
+        "cargoParcelManagement": {
+            "title": "Cargo & Parcel Management",
+            "description": "Streamline your logistics operations with our comprehensive cargo and parcel management solutions."
+        },
+        "eCommerce": {
+            "title": "E-Commerce",
+            "description": "Build powerful online stores with our customizable e-commerce platform tailored to your business needs."
+        },
+        "mobileMoney": {
+            "title": "Mobile Money",
+            "description": "Enable secure and convenient mobile payment solutions for your customers and business operations."
+        },
+        "staffPersonnelManagement": {
+            "title": "Staff & Personnel Management",
+            "description": "Optimize workforce management with our integrated staff and personnel management systems."
+        }
+    },
+    "WhyChooseUs": {
+        "title": "Why Choose Us",
+        "description": "In recent years, we have established ourselves as leaders in providing customized technology solutions for modern businesses. Our agile and collaborative approach enables us to respond rapidly to ever-evolving demands.",
+        "features": {
+            "leadership": "We maintain strong partnerships with innovative startups and leading enterprise vendors to deliver the latest hardware and software capabilities.",
+            "agile": "Our agile and collaborative approach enables us to respond rapidly to ever-evolving demands.",
+            "partnerships": "We maintain strong partnerships with innovative startups and leading enterprise vendors.",
+            "innovation": "Our engineers and developers are at the forefront of emerging tech like AI, edge computing, and cybersecurity.",
+            "services": "Our managed services provide ongoing optimization and adaptation to your changing needs."
+        }
+    },
+    "Testimonials": {
+        "title": "What Our Customers Are Saying",
+        "testimonial1": {
+            "quote": "We were wary of working with such a young company at first. But they have proven themselves time and again with their innovative solutions tailored to our needs, not just generic products. Our systems have never performed better thanks to their management and optimization.",
+            "author": "Golden Gutheman",
+            "role": "CTO"
+        },
+        "testimonial2": {
+            "quote": "As a growing company ourselves, we needed a tech provider that could scale with us. Light Brain understands agility is the key to success today. They are flexible, collaborative, and fast - getting solutions right the first time even on tight timelines.",
+            "author": "Simon Rughie",
+            "role": "Manager"
+        },
+        "testimonial3": {
+            "quote": "We have complex technology infrastructure needs across locations. This company has been invaluable, providing integrated solutions across our diverse hardware and software ecosystem. Their experts are responsive and think outside the box.",
+            "author": "Zhang Yin",
+            "role": "CEO"
+        }
+    },
+    "Projects": {
+        "title": "Latest Projects",
+        "subtitle": "Get a behind-the-scenes look at how we tackle clients' toughest technology problems.",
+        "smartDriving": {
+            "title": "Safer Roads Ahead: Intelligent Collision Avoidance",
+            "description": "Our innovative new Intelligent Collision Avoidance system leverages sophisticated algorithms to detect impending collisions and alert drivers with enough time to react."
+        },
+        "smartRcCar": {
+            "title": "Pushing RC Car Capabilities with AI",
+            "description": "Our team is developing an innovative smart RC car prototype that takes performance to the next level. By integrating it with computer vision and machine learning, we gave the RC car advanced capabilities."
+        },
+        "smartHome": {
+            "title": "Home Automation for Seamless Living",
+            "description": "Our home automation project focuses on creating a centralized intelligent system to control and coordinate connected devices throughout homes."
+        }
+    },
+    "Contact": {
+        "title": "Contact Us",
+        "description": "Discuss your unique needs with our skilled representatives who know our products and services inside and out. Our support team will respond quickly to provide customized solutions!",
+        "form": {
+            "name": "Name",
+            "namePlaceholder": "Your name",
+            "email": "Email",
+            "emailPlaceholder": "your.email@example.com",
+            "phone": "Phone (Optional)",
+            "phonePlaceholder": "+237 6XX XXX XXX",
+            "message": "Message",
+            "messagePlaceholder": "Tell us about your project or question...",
+            "submit": "Send Message",
+            "submitting": "Sending...",
+            "submitted": "Message Sent!",
+            "errors": {
+                "nameMin": "Name must be at least 2 characters",
+                "emailInvalid": "Please enter a valid email address",
+                "messageMin": "Message must be at least 10 characters"
+            }
+        }
+    },
+    "ContactUs": {
+        "hero": {
+            "title": "Contact Us",
+            "subtitle": "We're here to help - let us know how we can assist you!"
+        },
+        "info": {
+            "title": "We Are Here",
+            "address": "Association sportive du Quartier Fouda, 1234, Yaoundé, Cameroon",
+            "callUs": "Call Us",
+            "phone1": "+237 675840531",
+            "phone2": "+237 673352736",
+            "workingHours": "Working Hours",
+            "hours": "Monday - Friday: 8.30am - 4.30pm",
+            "closed": "Closed weekends",
+            "email": "sales@lightbraincm.com"
+        },
+        "conversation": {
+            "title": "Let's Start a Conversation",
+            "description": "At Light Brain, we value communication with our customers and partners above all else. By filling out this contact form, you'll be connected directly with our friendly, knowledgeable support team who are trained to provide excellent customer service for any need",
+            "expertSupport": "Our experts are standing by to provide solutions and answer any questions you may have:",
+            "quickResponse": "Reach out and we'll respond quickly."
+        }
+    },
+    "Footer": {
+        "tagline": "Exploring the Nexus of Hardware and Software Excellence While Delivering a Range of Business-Grade Quality Products & Services.",
+        "hardware": "Hardware",
+        "software": "Software",
+        "contact": "Contact",
+        "surveillanceDrones": "Surveillance Drones",
+        "smartAthleteVest": "Smart Athlete Vest",
+        "accessControl": "Access Control",
+        "smartTrafficMonitoring": "Smart Traffic Monitoring",
+        "cargoParcelManagement": "Cargo & Parcel Management",
+        "eCommerce": "E-Commerce",
+        "mobileMoney": "Mobile Money",
+        "staffPersonnelManagement": "Staff & Personnel Management",
+        "address": "Association sportive du Quartier Fouda, 1234, Yaoundé, Cameroon",
+        "rights": "All rights reserved."
+    },
+    "DronesPage": {
+        "hero": {
+            "title": "Scalable Aerial Monitoring Solutions",
+            "subtitle": "24/7 aerial surveillance and rapid data for informed security operations",
+            "description": "Equipped with HD cameras, thermal cameras, night vision and other sensors, our drones can securely transmit continuous live feeds from ideal vantage points."
+        },
+        "sections": {
+            "advancedMonitoring": {
+                "title": "Advanced Aerial Monitoring",
+                "description": "Outfitted with advanced high-resolution cameras and sensors, our drones enable uninterrupted monitoring from optimal perspectives. By stably hovering hundreds of feet above the ground, our drones can closely monitor large areas in real time. Thermal imaging cameras detect heat signatures and track movements and changes efficiently, even in total darkness or challenging weather conditions. Our drones also utilize object recognition software to automatically identify and follow specific individuals or items. With sophisticated computer vision capabilities, our drones can perform tasks like counting cars in a parking lot or spotting wildlife in dense forests. Our drones expand what is visible and actionable, accessing hard-to-reach locations while reducing the need for manned flights or foot patrols in dangerous areas. Their aerial mobility and advanced sensors make our drones a versatile, low-risk option for surveillance."
+            },
+            "rapidResponse": {
+                "title": "Rapid Response Enabled By Drones",
+                "description": "The live video feeds and data our drones provide allow security teams to make faster, better informed decisions. Our drones can be deployed as first responders to emergencies, scoping out disaster areas and structural damages with their cameras before personnel arrive. For crimes or accidents, our drones can secure aerial views of scenes quickly to capture evidence. Our drones also aid in search and rescue efforts, using thermal imaging to locate missing persons much faster. Our drones are essentially remote sets of eyes in the sky, allowing personnel to assess situations accurately before responding in person. The information our drones gather enhances situational awareness so teams can determine optimal actions. Our drones enable a data-driven approach for responding quickly and appropriately to incidents while keeping personnel out of harm's way until necessary. Their air support strengthens emergency response capabilities."
+            },
+            "continuousSecurity": {
+                "title": "Continuous Wide Area Security",
+                "description": "With flight times typically over 40 minutes, our drones can provide persistent aerial monitoring across expansive areas. By using a network of our drones with alternating flight shifts, surveillance can continue uninterrupted for hours or days over multiple square miles. Our drone cameras trailing suspects can maintain visual contact reliably without tiring unlike human eyes. Programmed flight paths allow our drones to perform repetitive monitoring of fences, pipelines, coastlines, and other large assets. Automated flight and computer vision analysis means our drones can operate reliably for long durations without direct operator oversight. Our drones represent a consistent eye in the sky, providing 24/7 observation over key locations that would be unfeasible for manned crews to monitor constantly."
+            },
+            "safetyRisk": {
+                "title": "Our Drones Enhance Safety and Reduce Risk",
+                "description": "Our drones implement surveillance of hazardous areas so that staff do not have to personally enter risky situations. Our drones can methodically inspect toxic chemical facilities, mining pits, construction sites, or damaged structures without hazard to human inspectors. Thermal and chemical sensors on our drones also allow them to detect threats like gas leaks from a distance. Our drones provide data to identify dangers before they impact personnel. Monitoring drones from our company flying ahead can alert ground teams to security threats or unsafe conditions. Our drones surveying public events can spot crowd issues and guide officers to respond appropriately. By taking on risky surveillance tasks, our drones enhance safety for security teams and the public while reducing liability. Their data empowers smarter decisions."
+            }
+        },
+        "features": {
+            "title": "Key Features of Our Surveillance Drones",
+            "hdVideo": {
+                "title": "High-Definition Video Streaming",
+                "description": "Stream smooth, high-resolution footage to ground stations from the drone's onboard cameras. Multiple HD cameras provide both wide shots and zoomed details in full motion video. Useful for surveillance, inspections, tracking targets, and gathering visual evidence."
+            },
+            "thermalImaging": {
+                "title": "Thermal Imaging Sensors",
+                "description": "Pinpoint heat signatures of people, vehicles, or equipment with our thermal camera sensors. Track movements covertly even in total darkness, fog, or other visual obscurants. Thermal data aids night patrols, rescue operations, equipment monitoring, and more."
+            },
+            "objectRecognition": {
+                "title": "Object Recognition and Tracking",
+                "description": "Our computer vision capabilities allow automatically identifying and tracking specific objects or individuals. Create customized models for the drone to recognize relevant targets like security threats. Useful for tailing suspects, counting inventory, and repetitive observation tasks."
+            },
+            "gpsStabilization": {
+                "title": "GPS and Stabilization Modules",
+                "description": "Maintain steady and precise drone positioning even in windy conditions. GPS and inertia sensors allow smooth tracking shots and prevent drift, while stabilization keeps video footage clean. Ensure clear, consistent surveillance across flight operations."
+            }
+        },
+        "useCases": {
+            "title": "Some Areas of Use",
+            "borderPatrol": {
+                "title": "Border Patrol",
+                "description": "Drones are extremely useful for monitoring national borders, coastlines, and territorial waters continuously. Their extended flight times allow persistent wide area surveillance to detect illegal crossings, smuggling activity, trespassers, and other threats. Drones can trail suspicious vehicles and boats to guide interceptions by patrol units. Equipped with infrared cameras, drones identify illegal border crossings at night when visibility is limited. They can also carry radars and sensors to detect submarine vessels. For patrolling remote areas like deserts and forests, drones provide consistent surveillance without risking lives of border agents. Their aerial monitoring acts as a powerful border security force multiplier."
+            },
+            "trafficSurveillance": {
+                "title": "Traffic Surveillance",
+                "description": "Police departments leverage drones for new perspectives on managing traffic, accident scenes and congestion. Aerial views give responding officers key insights into blocking vehicles, debris, damaged roads or unsafe conditions before arriving on scene. Drones can also identify traffic violators like speeding or reckless drivers from above. During high traffic events, drones monitor vehicle flows to optimize signals, adjust lane usage, and prevent congestion buildups proactively. Transportation agencies deploy drones to inspect busy highway overpasses and scan drainage systems along traffic corridors. Drones enable informed traffic management by gathering intelligence human patrols cannot access cost-effectively from ground level."
+            },
+            "emergencyResponse": {
+                "title": "Emergency Response",
+                "description": "In disasters, drones are invaluable first responder tools for damage assessment and locating survivors. Their cameras visually identify hazards like collapsed buildings, flooded areas, and ravines so rescue teams can plan routes accordingly. Thermal imaging detects body heat signatures guiding rescuers to trapped victims rapidly. Police and fire departments also use drones to quickly inspect accident scenes for situational awareness and evidence before sending in personnel. For fires, aerial views of the blaze trajectory and surrounding areas help commanders make strategic decisions. Drones support faster emergency response by providing aerial perspectives and intelligence unmanned responders cannot physically access themselves."
+            },
+            "privateSecurity": {
+                "title": "Private Security",
+                "description": "Drones are invaluable tools for private security teams protecting corporate campuses, commercial properties, construction sites, and other private assets. Programmed drone patrols can monitor perimeters, yards, parking areas, fences, and restricted zones persistently. Their aerial vantage covers more area than ground teams with fewer personnel needed. Equipped with night vision and infrared, drones maintain surveillance 24/7 regardless of light conditions. Integrated analytics can detect suspicious activity or trespassing and automatically alert guards. For VIP protection, drones scout ahead on routes or around event venues to identify potential threats and ensure the area is secure. Drones also deter criminal activity and assist investigations by capturing high-quality video evidence if incidents occur."
+            }
+        },
+        "faq": {
+            "title": "Frequently Asked Questions",
+            "videoFeeds": {
+                "question": "What kind of video feeds do the drones provide?",
+                "answer": "Our drones capture smooth, high definition video at resolutions up to 4K for highly detailed footage. Multiple cameras provide both wide angle shots as well as closer perspectives. The video feeds are securely transmitted to the provided ground stations in real time."
+            },
+            "softwareFeatures": {
+                "question": "What software features are included?",
+                "answer": "Our drones utilize sophisticated software for flight control, computer vision capabilities like object recognition and tracking, GPS-based autopilot modes, stabilization modules, and advanced analytics to detect people, vehicles, and abnormalities. We provide an intuitive command center software for managing the drone fleet and collected data."
+            },
+            "nightWeather": {
+                "question": "Can the drones operate at night or in bad weather?",
+                "answer": "Yes, our drones utilize thermal imaging cameras and sensors that are effective in low light, darkness, fog, rain and other challenging conditions. The cameras detect heat signatures while proprietary algorithms maintain flight stability even in high winds, rain, and storms."
+            },
+            "regulatoryApproval": {
+                "question": "Do you need regulatory approval to operate drones commercially?",
+                "answer": "Yes, operating drones for commercial purposes requires specific regulatory exemptions and licenses. Our team handles this process fully on behalf of our clients."
+            },
+            "flightTime": {
+                "question": "How long can your drones fly on a single charge?",
+                "answer": "Our commercial drones are designed for long endurance. On a single battery charge, our quadcopter drones can fly for up to 40 minutes while our fixed wing drones can operate for over 60 minutes continuously. For persistent surveillance needs, we have the capability to rotate drones efficiently."
+            }
+        },
+        "cta": {
+            "title": "Learn how our solution can meet your unique needs",
+            "description": "Tell our product experts what you're looking for and they will provide you with solution details in minutes.",
+            "button": "Get in Touch"
+        }
+    },
+    "SmartVestPage": {
+        "hero": {
+            "title": "Train Smarter, Perform Better",
+            "description": "Our revolutionary smart vests empower athletes and coaches with real-time biometric data for optimized training and injury prevention. Embedded sensors track heart rate, breathing, workload, impacts, movement, and more - right on the field or court."
+        },
+        "sections": {
+            "biometricMonitoring": {
+                "title": "Monitor Biometrics in Real Time",
+                "description": "Our smart vests have integrated sensors that track an array of biometrics like heart rate, breathing rate, body temperature, fatigue levels, and more. Athletes get live data during training and competition streamed right to their phones or tablets. Coaches monitor athletes' biometrics in real time to evaluate performance, prevent overexertion, and track health vitals. With real-time metrics from the smart vest, coaches can optimize training programs and substitution patterns tailored to each athlete's physiological state. Athletes can train more efficiently while avoiding risk of injury or exhaustion. Our vests provide a detailed quantified picture of exertion and recovery during activities for smarter training decisions."
+            },
+            "workloadInsights": {
+                "title": "Gain Insights on Workload and Impacts",
+                "description": "The micro sensors woven into our smart vests allow accurately measuring the physical workload and impacts athletes experience. By tracking metrics like force expenditure, torque, and g-forces, we quantify the stresses on muscles, joints, and the cardiovascular system. Coaches use workload insights to balance training schedules and intensity. The impact data helps identify movements and techniques placing undue force on the body to optimize form and prevent injury. Athletes can review detailed data after practices and competitions to understand their effort and how to train most effectively. Our smart vests provide robust data for maximizing performance."
+            },
+            "situationalAwareness": {
+                "title": "Enhance Situational Awareness",
+                "description": "With built-in GPS, accelerometers, and a gyroscope, our smart vests track real-time positional movements and orientation. Athletes and coaches gain advanced situational awareness of factors like speed, distance covered, sprints/cuts, and complex multidirectional movements. The movement tracking data allows analyzing game or race strategies and individual biomechanics. Coaches identify strengths to leverage and inefficiencies to refine. For team sports, the vest data provides insights on coordination, spacing, and positional interactions to improve tactical execution. With greater situational awareness, training can be tailored strategically."
+            },
+            "wellnessMonitoring": {
+                "title": "Monitor Wellness for Injury Prevention",
+                "description": "The biometric monitoring capabilities of our smart vests enable earlier detection of potential injuries. Factors like elevated heart rate, decreased heart rate variability, and imbalance in workload can be indicative of developing issues. By tracking wellness markers over time, our vests help identify optimal individual training thresholds to prevent overuse and burnout. The data aids developing personalized recovery and strength training programs. For returning athletes recovering from injuries, our vests provide quantified metrics on their progress and readiness to advance rehabilitation. With deeper insights into athlete wellness, injuries can be avoided proactively."
+            }
+        },
+        "features": {
+            "title": "Key Features of Our Smart Vests",
+            "realTimeBiometric": {
+                "title": "Real-Time Biometric Tracking",
+                "description": "Embedded sensors in the vest continuously monitor and transmit critical biometrics like heart and breathing rate, body temperature, fatigue levels, workload, and more. Data is streamed in real-time for live insights."
+            },
+            "gpsTracking": {
+                "title": "GPS Location Tracking",
+                "description": "Built-in GPS provides accurate speed, distance, position, and movement tracking both indoors and outdoors. Analyze distances covered, sprints, cuts, jumps and more."
+            },
+            "impactMeasurement": {
+                "title": "Impact Force Measurement",
+                "description": "Advanced microsensors precisely quantify impacts and forces experienced across the body, measuring metrics like g-forces and torque to optimize technique and prevent injury."
+            },
+            "machineLearning": {
+                "title": "Machine Learning Analytics",
+                "description": "Smart analytics engines process biometric, positional, and impact data to generate optimized training insights and provide predictive risk analysis for injury prevention."
+            }
+        },
+        "faq": {
+            "title": "Frequently Asked Questions",
+            "batteryLife": {
+                "question": "How long does the battery last?",
+                "answer": "Our smart vest battery lasts up to 8 hours on a single charge, enough for weeks of regular training. It recharges fully in under 2 hours."
+            },
+            "dataCollection": {
+                "question": "How is the biometric data collected?",
+                "answer": "The vest contains tiny, flexible sensors that track biometrics through direct skin contact. The sensors are woven into the fabric for seamless, non-invasive data collection."
+            },
+            "waterproof": {
+                "question": "Can the vest get wet?",
+                "answer": "Yes, our smart vest is fully waterproof and sweat-proof. It can be worn in all weather conditions and washed normally."
+            },
+            "dataSecurity": {
+                "question": "Is the data secure?",
+                "answer": "All data transmission is encrypted end-to-end and stored on secured cloud servers. Only authorized coaches and athletes can access the data profiles."
+            },
+            "sizes": {
+                "question": "What sizes do the vests come in?",
+                "answer": "To ensure optimum fit, we offer small, medium, large, and extra large sizes. The vests are designed to conform comfortably to the athlete's body shape."
+            }
+        },
+        "cta": {
+            "title": "Learn how our solution can meet your unique needs",
+            "description": "Tell our product experts what you're looking for and they will provide you with solution details in minutes.",
+            "button": "Get in Touch"
+        }
+    },
+    "AboutUs": {
+        "hero": {
+            "title": "About Us",
+            "subtitle": "We're here to help - let us know how we can assist you!"
+        },
+        "content": {
+            "title": "About Light Brain",
+            "paragraph1": "Light Brain is a technology company dedicated to delivering business-grade hardware and software solutions that enhance operational efficiency and asset protection. Our user-friendly tools help businesses manage operations, track data, and generate reports, all designed to boost productivity through advanced devices and intuitive dashboards.",
+            "paragraph2": "We specialize in creating integrated solutions that combine cutting-edge hardware with intelligent software. Our team of engineers and developers work at the forefront of emerging technologies like AI, edge computing, and cybersecurity, continuously integrating breakthrough innovations into solutions tailored for each client.",
+            "paragraph3": "In recent years, we have established ourselves as leaders in providing customized technology solutions for modern businesses. Our agile and collaborative approach enables us to respond rapidly to ever-evolving demands, maintaining strong partnerships with innovative startups and leading enterprise vendors to deliver the latest hardware and software capabilities."
+        },
+        "whatWeDo": {
+            "title": "What We Do",
+            "description": "Our collaborating teams of platform experts take a user-centered approach to building fully customized software. With strategic insight into your ecosystem and users, we craft innovative mobile, web, and desktop applications that all work cohesively together. You get a unified user experience across devices along with the specialized capabilities tailored to each platform. With some of the top software architects and developers in the industry, we leverage the latest techniques to craft secure, high-performance applications with intuitive interfaces. Our agile approach means we can respond rapidly as your software needs evolve."
+        },
+        "ourApproach": {
+            "title": "Our Approach",
+            "description": "Our managed services provide ongoing optimization and adaptation to your changing needs. We maintain strong partnerships with innovative startups and leading enterprise vendors to deliver the latest hardware and software capabilities. Trust us to bring your digital future into focus by building software specifically for your mobile, web, and desktop users."
+        },
+        "team": {
+            "title": "Key Members",
+            "subtitle": "Meet the talented individuals driving innovation at Light Brain",
+            "member1": {
+                "name": "Ava Ava Lionel",
+                "role": "Associate Member",
+                "description": "Passionate about technology and innovation, bringing fresh perspectives to our team."
+            },
+            "member2": {
+                "name": "Blessing Onuoha",
+                "role": "Project Manager",
+                "description": "Expert in coordinating complex projects and ensuring seamless delivery of solutions."
+            },
+            "member3": {
+                "name": "Michael Johnson",
+                "role": "Head of Engineering",
+                "description": "Leading our engineering efforts with years of experience in cutting-edge technology."
+            },
+            "member4": {
+                "name": "Sarah Williams",
+                "role": "Head of Software Development",
+                "description": "Driving software excellence and innovation across our development teams."
+            }
+        },
+        "contact": {
+            "title": "Contact Us",
+            "subtitle": "We are here to help - let us know how we can assist you!",
+            "description": "Our experts are standing by to provide solutions and answer any questions you may have. Reach out and we'll respond quickly.",
+            "phone": "+237 675840531",
+            "weAreHere": {
+                "title": "We Are Here",
+                "content": "Association sportive du Quartier Fouda,\n1234, Yaoundé, Cameroon"
+            },
+            "callUs": {
+                "title": "Call Us",
+                "content": "Phone: +237 675840531\nPhone: +237 673352736"
+            },
+            "workingHours": {
+                "title": "Working Hours",
+                "content": "Monday - Friday: 8.30am - 4.30pm\nClosed weekends"
+            }
+        }
+    },
+    "FAQ": {
+        "hero": {
+            "title": "FAQ",
+            "subtitle": "Frequently Asked Questions"
+        },
+        "questions": {
+            "productsListed": {
+                "question": "Do you only provide the products that are listed on your website?",
+                "answer": "No, we offer many additional hardware and software solutions beyond what is listed on our site. Our core competencies allow us to develop customized products and platforms to meet clients' specific needs. If you don't see a solution you require, just contact us and we can discuss building a tailored system using our full range of in-house engineering and development capabilities across hardware, embedded systems, and software. We pride ourselves on our ability to deliver complete solutions from initial concept to deployment and support."
+            },
+            "industries": {
+                "question": "What industries do you serve with your hardware and software solutions?",
+                "answer": "We serve a wide variety of industries including transportation, logistics, sports, security, finance, retail, and more. Our solutions are tailored to improve operations across many sectors."
+            },
+            "iotUnique": {
+                "question": "What makes your IoT and embedded systems unique?",
+                "answer": "Our hardware stands out for its energy efficiency, durability, and seamless connectivity. We use proprietary algorithms and communication protocols to optimize performance."
+            },
+            "orderQuote": {
+                "question": "How can I order your products or get a quote?",
+                "answer": "Please fill out the contact form on our website with details on your requirements and our sales team will get back to you with pricing and lead times."
+            },
+            "customDevelopment": {
+                "question": "Do you provide custom hardware and software development?",
+                "answer": "Yes, one of our key strengths is building tailored solutions to meet clients' specific needs. Just let us know your requirements."
+            },
+            "cybersecurity": {
+                "question": "How do you ensure cybersecurity in your products?",
+                "answer": "We utilize encryption, access controls, data redundancy, and other protections to secure devices, communications, and data. Security is designed in from the start."
+            },
+            "technicalSupport": {
+                "question": "What level of technical support do you offer?",
+                "answer": "We provide comprehensive in-house technical support via phone, email, and remote access. Support plans can be customized as needed."
+            },
+            "companyMission": {
+                "question": "What is your company's mission?",
+                "answer": "Our mission is to empower organizations through cutting-edge technology engineered to improve efficiency, safety, and intelligence."
+            },
+            "manufacturing": {
+                "question": "Do you manufacture and assemble products in-house?",
+                "answer": "Yes, we have our own manufacturing and assembly facilities equipped for prototyping and production of our entire product range. This gives us quality control and the ability to scale efficiently."
+            },
+            "trainingSupport": {
+                "question": "What training and support do you provide?",
+                "answer": "We offer user training, technical documentation, video tutorials, knowledge bases, and onboarding assistance for all our products and platforms. Support is available 24/7 by phone, email, and chat."
+            },
+            "customization": {
+                "question": "Can your products be customized?",
+                "answer": "Absolutely, customization is one of our strengths. We routinely tailor our hardware and software to meet the specific requirements of clients' projects and workflows."
+            },
+            "partnerships": {
+                "question": "Do you partner with other technology companies?",
+                "answer": "Yes, we have a strong partner program and strategically collaborate with other leading tech companies to enhance our offerings with cutting-edge components and functionality. This allows us to deliver the best possible solutions."
+            }
+        }
+    },
+    "AccessControlPage": {
+        "hero": {
+            "title": "Secure and Seamless Access Solutions",
+            "description": "Our state-of-the-art access control systems leverage RFID and biometrics to make entering restricted areas fast and hassle-free while maintaining airtight security. Authorized employees and visitors can quickly badge or fingerprint in without fussing with keys or codes."
+        },
+        "sections": {
+            "secureConvenient": {
+                "title": "Secure and Convenient Access",
+                "description": "Our access control systems allow employees and authorized visitors to seamlessly enter restricted areas using RFID badges or fingerprint biometrics. Advanced encryption prevents badge spoofing or duplication. The system integrates with existing employee databases for smooth authorization while tightly controlling access. Door sensors detect authorized attempts to enter and automatically unlock, eliminating fumbling with keys or codes. The process is secure yet quick, allowing efficient passage into offices, production facilities, labs, and other sensitive locations. Activity logs provide full auditing and compliance reporting on access."
+            },
+            "versatileIntegration": {
+                "title": "Versatile Integration and Management",
+                "description": "Our access systems are designed for straightforward integration with various door hardware mechanisms like electric strikes and maglocks. The modular components install non-disruptively into your existing infrastructure. Access permissions and schedules can be updated for individuals or departments in real time by administrators through the central software. Robust configuration options allow customizing sensitivity, sensors, and unlock timing. Detailed usage reports and notifications provide insights to refine access policies and identify anomalies for investigation. We make central management and ongoing optimization of your access system simple and efficient."
+            },
+            "flexibleFailsafe": {
+                "title": "Flexible and Failsafe Technology",
+                "description": "While providing automated convenience, our systems retain essential failsafe protections. Authorized staff can still override the system and gain entry using backup keys if needed. The electronics contain battery backups to continue operation during power failures. We offer a choice of RFID or advanced fingerprint biometrics for access verification. RFID badges work through clothing and bags while fingerprint readers identify individuals precisely and prevent lost credential abuse. The right technology can be applied based on your facility's requirements and sensitivity. Our systems provide the optimal balance of security, convenience and adaptability."
+            },
+            "scalablePlatform": {
+                "title": "Scalable Platform for the Future",
+                "description": "Our access infrastructure integrates smoothly with additional layers of security like video monitoring and intrusion detection if desired. As your organization grows, additional access points, users, and capabilities can be incorporated easily while retaining centralized control. New technologies like facial recognition and mobile credentials can be integrated seamlessly when ready to take advantage of advanced capabilities. We help plan and deploy solutions tailored for your access control needs today and into the future. Our systems provide a foundation to add additional security layers on top."
+            }
+        },
+        "features": {
+            "title": "Key Features of Our Access Control System",
+            "encryptedCredentials": {
+                "title": "Encrypted RFID and Biometric Credentials",
+                "description": "Encrypted RFID badges and fingerprint biometrics verify authorized individuals. Credentials are impossible to duplicate or spoof, preventing unauthorized system access."
+            },
+            "doorSensors": {
+                "title": "Door Position Sensors",
+                "description": "Integrated door position sensors detect authorized access attempts and automatically unlock doors in milliseconds. Eliminates access bottlenecks while maintaining security."
+            },
+            "customRules": {
+                "title": "Customized Access Rules",
+                "description": "Admins can configure customized access rules, schedules, and restrictions for individual users or departments. Settings can be updated in real time through central software."
+            },
+            "auditReporting": {
+                "title": "Detailed Audit Reporting",
+                "description": "Access logs provide rich data like users, timestamps, doors, entry allowed/denied, and exceptions for audits. Provides transparency and supports access policy refinement."
+            }
+        },
+        "faq": {
+            "title": "Frequently Asked Questions",
+            "powerOutage": {
+                "question": "What happens if the power goes out?",
+                "answer": "The system continues uninterrupted during power failures thanks to battery backups on key components. Access is unaffected."
+            },
+            "schedulesPermissions": {
+                "question": "Can access schedules and permissions be changed?",
+                "answer": "Yes, authorized admins can update individual access schedules and permissions in real-time through the central management software."
+            },
+            "integration": {
+                "question": "Does the system integrate with other security layers?",
+                "answer": "We can seamlessly integrate with additional systems like video surveillance, intrusion detection, fire protection, and more."
+            },
+            "reportingAnalytics": {
+                "question": "What reporting and analytics are provided?",
+                "answer": "Robust audit logs provide access activity reporting with filtering and analytics for usage patterns, trends, and optimizations."
+            },
+            "accessPoints": {
+                "question": "How many access points can the system support?",
+                "answer": "Our commercial RFID-based access control system can support up to 128 doors/access points per controller, and up to 32 controllers per network. That enables management of up to 4,096 access points from a single software interface. We can scale systems up for even very large facilities and users."
+            }
+        },
+        "cta": {
+            "title": "Learn how our solution can meet your unique needs",
+            "description": "Tell our product experts what you're looking for and they will provide you with solution details in minutes.",
+            "button": "Get in Touch"
+        }
+    },
+    "SmartTrafficPage": {
+        "hero": {
+            "title": "Traffic Monitoring using Distributed Acoustic Sensing (DAS)",
+            "subtitle": "Smarter Traffic Insights Through Sound",
+            "description": "Distributed acoustic sensing (DAS) is an innovative sensing technology that uses fiber optic cables to detect sound and vibration. For traffic monitoring, DAS turns common telecom fiber optic cables installed along roadways into dense arrays of virtual microphones."
+        },
+        "sections": {
+            "dasIntroduction": {
+                "title": "An Introduction to Distributed Acoustic Sensing",
+                "description": "Distributed acoustic sensing (DAS) is an innovative sensing technology that uses fiber optic cables to detect sound and vibration. For traffic monitoring, DAS turns common telecom fiber optic cables installed along roadways into dense arrays of virtual microphones. For traffic monitoring, DAS analyzes acoustic signatures generated by passing vehicles. Factors like vehicle speed, classification, and direction can be derived by the system. Congestion and traffic flow is also assessed by monitoring noise patterns. With comprehensive capabilities for vehicle detection, classification, and flow analysis, DAS fiber sensing unlocks game-changing traffic analytics. Transportation agencies are adopting DAS to revolutionize intelligent transportation systems and traffic management."
+            },
+            "trafficAnalytics": {
+                "title": "Cutting-Edge Capabilities for Traffic Insights",
+                "description": "DAS systems generate thousands of virtual acoustic sensors along fiber cables. This provides dense, distributed sensing coverage for every meter of roadway - far more than achievable with physical sensors. A single fiber strand can generate up to 50,000 sensing points per kilometer. This virtual sensor array monitors the entire length of a road in great detail. The ultra-dense coverage also provides redundancy. If one virtual sensor is compromised, thousands of others ensure continuity."
+            }
+        },
+        "features": {
+            "title": "Key Capabilities of DAS Traffic Monitoring",
+            "virtualSensing": {
+                "title": "Virtual Sensing Coverage",
+                "description": "DAS systems generate thousands of virtual acoustic sensors along fiber cables. This provides dense, distributed sensing coverage for every meter of roadway - far more than achievable with physical sensors. A single fiber strand can generate up to 50,000 sensing points per kilometer."
+            },
+            "softwareDefined": {
+                "title": "Software-Defined Monitoring",
+                "description": "Machine learning algorithms identify and classify acoustic patterns. DAS monitoring zones, sensitivity, and other parameters are defined through software, enabling adaptive and optimized remote traffic monitoring."
+            },
+            "denseCoverage": {
+                "title": "Ultra-Dense Coverage",
+                "description": "This virtual sensor array monitors the entire length of a road in great detail. The ultra-dense coverage also provides redundancy. If one virtual sensor is compromised, thousands of others ensure continuity."
+            },
+            "realTimeProcessing": {
+                "title": "Real-Time Processing",
+                "description": "Since DAS acquires raw acoustic data, new capabilities and intelligence can be unlocked from the same data streams with software updates. No hardware changes are required to harness new algorithms as they emerge for traffic analytics, noise filtering, and parameter optimization."
+            }
+        },
+        "useCases": {
+            "title": "The Versatility of Distributed Acoustic Sensing",
+            "subtitle": "Beyond traffic monitoring, DAS technology can be applied across various industries and use cases.",
+            "pipelineMonitoring": {
+                "title": "Pipeline Monitoring",
+                "description": "Monitor oil, gas, and water pipelines for leaks, intrusions, and structural integrity using fiber optic sensing along the entire pipeline route."
+            },
+            "perimeterIntrusion": {
+                "title": "Perimeter Intrusion Detection",
+                "description": "Detect unauthorized access and intrusions along fences, borders, and secured perimeters with continuous acoustic monitoring."
+            },
+            "powerCable": {
+                "title": "Power Cable Monitoring",
+                "description": "Monitor high-voltage power cables for faults, damage, and unauthorized interference to ensure grid reliability and security."
+            },
+            "dataCenter": {
+                "title": "Data Center Physical Security",
+                "description": "Enhance physical security of data centers by detecting vibrations, movements, and potential threats in and around the facility."
+            },
+            "underwater": {
+                "title": "Underwater Surveillance",
+                "description": "Deploy DAS for underwater acoustic sensing to monitor marine environments, detect vessels, and secure underwater infrastructure."
+            }
+        },
+        "benefits": {
+            "title": "The Benefits of Distributed Acoustic Sensing",
+            "subtitle": "Distributed acoustic sensing (DAS) offers significant advantages over conventional sensing methods for acoustic detection and monitoring.",
+            "denseSpatial": {
+                "title": "Dense Spatial Coverage",
+                "description": "DAS can generate thousands of virtual sensing points per kilometer of fiber cable, enabling acoustic monitoring with very high spatial resolution. This dense coverage provides comprehensive insights."
+            },
+            "realTimeData": {
+                "title": "Real-Time Data",
+                "description": "DAS continuously analyzes acoustic signals in real time. This enables dynamic and responsive monitoring unlike intermittent or offline sensing methods."
+            },
+            "operationalLongevity": {
+                "title": "Operational Longevity",
+                "description": "Fiber optic cables are durable and require minimal maintenance. DAS systems can operate continuously for years without the need for sensor replacement or recalibration."
+            }
+        },
+        "faq": {
+            "title": "Frequently Asked Questions",
+            "howDasWorks": {
+                "question": "How does DAS technology work for traffic monitoring?",
+                "answer": "DAS uses laser pulses sent through fiber optic cables to detect acoustic vibrations along the cable's length. When vehicles pass, they create unique acoustic signatures that the system captures and analyzes to determine vehicle speed, type, direction, and traffic flow patterns."
+            },
+            "existingInfrastructure": {
+                "question": "Can DAS use existing fiber optic infrastructure?",
+                "answer": "Yes, one of the major advantages of DAS is that it can utilize existing telecom fiber optic cables already installed along roadways. This significantly reduces deployment costs and time compared to installing new sensors."
+            },
+            "vehicleClassification": {
+                "question": "What types of vehicles can the system classify?",
+                "answer": "Our DAS system can distinguish between motorcycles, cars, trucks, buses, and heavy vehicles based on their unique acoustic signatures. Machine learning algorithms continuously improve classification accuracy."
+            },
+            "weatherConditions": {
+                "question": "Does weather affect DAS performance?",
+                "answer": "DAS is highly resilient to weather conditions. Unlike camera-based systems, fiber optic sensing works reliably in rain, fog, snow, and darkness. The system maintains consistent performance regardless of visibility conditions."
+            },
+            "dataAnalytics": {
+                "question": "What analytics and reporting capabilities are included?",
+                "answer": "Our DAS platform provides comprehensive traffic analytics including real-time congestion monitoring, historical trend analysis, vehicle counting, speed analysis, and customizable reports. Data can be integrated with existing traffic management systems via standard APIs."
+            }
+        },
+        "cta": {
+            "title": "Learn how our solution can meet your unique needs",
+            "description": "Tell our product experts what you're looking for and they will provide you with solution details in minutes.",
+            "button": "Get in Touch"
+        }
+    },
+    "CargoManagementPage": {
+        "hero": {
+            "title": "Cargo & Parcel Management",
+            "description": "Efficient cargo and parcel management solutions. Streamline your logistics operations with real-time tracking, centralized inventory, customs management, and comprehensive analytics."
+        },
+        "sections": {
+            "realTimeTracking": {
+                "title": "Real-Time Tracking and Visibility",
+                "description": "Our cargo and parcel management system provides real-time tracking and visibility throughout the entire supply chain. Track shipments from origin to destination with detailed status updates, location information, and delivery confirmations. Receive instant notifications for important events like departures, arrivals, delays, or exceptions. The system integrates with GPS and RFID technologies to provide accurate, up-to-the-minute information about your cargo's location and status. This real-time visibility enables proactive management, allowing you to address issues quickly and keep customers informed about their shipments."
+            },
+            "centralizedInventory": {
+                "title": "Centralized Inventory",
+                "description": "Manage all your inventory from a single, centralized platform. Our system provides comprehensive inventory management capabilities including stock levels, warehouse locations, item details, and movement history. Track inventory across multiple warehouses and distribution centers in real-time. Automated inventory updates ensure accuracy and reduce manual errors. The centralized system enables efficient stock allocation, prevents overstocking or stockouts, and provides complete visibility into your inventory assets. Generate detailed inventory reports and analytics to optimize stock levels and improve operational efficiency."
+            },
+            "customsManagement": {
+                "title": "Customs Management",
+                "description": "Streamline customs clearance processes with our integrated customs management module. The system helps manage documentation, declarations, and compliance requirements for international shipments. Automate the preparation of customs forms and declarations, reducing paperwork and processing time. Track customs status and receive alerts for any issues or delays. The system maintains compliance with international trade regulations and helps prevent costly delays or penalties. Integration with customs authorities and brokers enables faster clearance and smoother cross-border operations."
+            },
+            "analyticsReporting": {
+                "title": "Analytics and Reporting",
+                "description": "Gain valuable insights into your logistics operations with comprehensive analytics and reporting tools. Generate detailed reports on shipping performance, delivery times, inventory levels, costs, and customer satisfaction. Customizable dashboards provide real-time visibility into key performance indicators. Analyze trends, identify bottlenecks, and make data-driven decisions to optimize your supply chain. Export reports in various formats for sharing with stakeholders. Advanced analytics help predict demand, optimize routes, reduce costs, and improve overall operational efficiency."
+            },
+            "security": {
+                "title": "Security",
+                "description": "Protect your cargo and sensitive information with enterprise-grade security features. The system includes access controls, encryption, audit trails, and compliance with industry security standards. Secure data transmission and storage ensure that your shipment information remains confidential. Role-based access controls allow you to manage who can view or modify different types of information. Comprehensive audit logs track all system activities for security and compliance purposes. Regular security updates and monitoring help protect against threats and ensure the integrity of your logistics data."
+            },
+            "supportTraining": {
+                "title": "Support and Training",
+                "description": "We provide comprehensive support and training to ensure your team can effectively use the cargo and parcel management system. Our support team is available to assist with setup, configuration, and ongoing operations. Training programs cover system features, best practices, and troubleshooting. Detailed documentation and video tutorials help users learn at their own pace. Regular updates and new feature announcements keep you informed about system improvements. Our commitment to customer success ensures you get the most value from your logistics management solution."
+            }
+        },
+        "features": {
+            "title": "Key Features of Our Cargo & Parcel Management System",
+            "realTimeTracking": {
+                "title": "Real-Time Tracking",
+                "description": "Track shipments in real-time with GPS and RFID integration. Receive instant notifications and updates on shipment status, location, and delivery confirmations."
+            },
+            "inventoryManagement": {
+                "title": "Centralized Inventory Management",
+                "description": "Manage inventory across multiple warehouses from a single platform. Track stock levels, locations, and movements with automated updates and comprehensive reporting."
+            },
+            "customsCompliance": {
+                "title": "Customs Compliance",
+                "description": "Streamline customs clearance with automated documentation, declarations, and compliance management. Ensure smooth cross-border operations and regulatory compliance."
+            },
+            "analyticsReporting": {
+                "title": "Advanced Analytics & Reporting",
+                "description": "Generate comprehensive reports and analytics on shipping performance, costs, inventory, and operations. Make data-driven decisions with customizable dashboards and insights."
+            },
+            "security": {
+                "title": "Enterprise Security",
+                "description": "Protect your data with encryption, access controls, and audit trails. Ensure compliance with industry security standards and maintain the confidentiality of shipment information."
+            },
+            "support": {
+                "title": "Comprehensive Support",
+                "description": "Get expert support, training, and documentation to maximize the value of your logistics management system. Our team ensures smooth operations and continuous improvement."
+            }
+        },
+        "faq": {
+            "title": "Frequently Asked Questions",
+            "trackingAccuracy": {
+                "question": "How accurate is the real-time tracking?",
+                "answer": "Our real-time tracking system provides highly accurate location information using GPS and RFID technologies. Tracking updates are provided in near real-time, typically within seconds of location changes. The system integrates with multiple tracking technologies to ensure reliable and accurate shipment visibility throughout the supply chain."
+            },
+            "integration": {
+                "question": "Can the system integrate with existing logistics software?",
+                "answer": "Yes, our cargo and parcel management system is designed for seamless integration with existing logistics software, ERP systems, warehouse management systems, and shipping carriers. We provide APIs and integration tools to connect with your current technology stack, ensuring smooth data flow and operational continuity."
+            },
+            "customsCompliance": {
+                "question": "How does the customs management feature ensure compliance?",
+                "answer": "Our customs management module maintains up-to-date information on international trade regulations and requirements. The system automates documentation preparation, validates declarations, and tracks compliance status. It integrates with customs authorities and brokers to ensure accurate submissions and faster clearance, helping prevent delays and penalties."
+            },
+            "dataSecurity": {
+                "question": "What security measures are in place to protect shipment data?",
+                "answer": "We implement enterprise-grade security including end-to-end encryption, role-based access controls, secure data transmission, and comprehensive audit trails. The system complies with industry security standards and undergoes regular security audits. All data is stored securely and access is strictly controlled and monitored."
+            },
+            "scalability": {
+                "question": "Can the system scale with growing business needs?",
+                "answer": "Yes, our cargo and parcel management system is built to scale with your business. It can handle increasing volumes of shipments, inventory items, users, and warehouses. The cloud-based architecture ensures performance remains optimal as your operations grow. Additional features and capacity can be added as needed to support your expanding logistics requirements."
+            }
+        },
+        "cta": {
+            "title": "Learn how our solution can meet your unique needs",
+            "description": "Tell our product experts what you're looking for and they will provide you with solution details in minutes.",
+            "button": "Get in Touch"
+        }
+    },
+    "ECommercePage": {
+        "hero": {
+            "title": "E-Commerce",
+            "description": "Scalable E-Commerce Platform for Multi-Vendor Marketplaces"
+        },
+        "sections": {
+            "digitalPayments": {
+                "title": "Digital Payments",
+                "description": "The platform offers integrated payment solutions for domestic and cross-border transactions. Vendors can get payouts automatically based on configurable schedules. The marketplace also handles payment collection, escrow services and fraud protection to simplify financial operations."
+            },
+            "vendorRating": {
+                "title": "Vendor Rating System",
+                "description": "Customers can rate and review sellers to enable transparency and build trust. Ratings are aggregated across channels to provide vendors a comprehensive view of performance. The marketplace can benchmark vendors and identify areas needing improvement through the rating system."
+            },
+            "searchRecommendations": {
+                "title": "Search and Recommendations",
+                "description": "Using advanced algorithms, the platform delivers relevant search results and recommendations to optimize product discoverability. Customers can easily find products across a vast catalog. Personalized recommendations increase cross-selling between vendors."
+            },
+            "modularArchitecture": {
+                "title": "Modular Architecture",
+                "description": "Our platform has a modular architecture that allows easily scaling capabilities as the marketplace grows. Core modules for managing catalog, vendors, orders and fulfillment can be activated based on current needs. Additional modules for promotions, analytics, logistics etc. can be added to expand functionality. The flexible architecture adapts to evolving business requirements."
+            },
+            "centralizedInventory": {
+                "title": "Centralized Inventory",
+                "description": "The system aggregates inventory across all vendors into a unified catalog. Customers can search and discover products from different sellers in one place. Vendors manage their own SKUs and inventory quantities which sync in real-time with the centralized catalog. This simplifies inventory management while exposing products to higher traffic."
+            },
+            "vendorDashboard": {
+                "title": "Vendor Dashboard",
+                "description": "Vendors have access to a dedicated dashboard to manage operations for all sales channels. Key features include order processing, inventory management, shipping, reports and more. The self-service model minimizes marketplace overhead. Vendors have the tools needed to efficiently run their business."
+            }
+        },
+        "features": {
+            "title": "Key Features of Our E-Commerce Platform",
+            "digitalPayments": {
+                "title": "Integrated Payment Solutions",
+                "description": "Comprehensive payment processing for domestic and cross-border transactions with automatic vendor payouts, escrow services, and fraud protection."
+            },
+            "vendorRating": {
+                "title": "Vendor Rating & Reviews",
+                "description": "Transparent rating system that builds trust and enables vendors to benchmark performance and improve their service quality."
+            },
+            "searchRecommendations": {
+                "title": "Advanced Search & Recommendations",
+                "description": "Intelligent algorithms deliver relevant search results and personalized product recommendations to enhance discoverability and cross-selling."
+            },
+            "modularArchitecture": {
+                "title": "Modular & Scalable Platform",
+                "description": "Flexible modular architecture that scales with your business. Add or activate modules as needed for catalog, orders, analytics, and more."
+            },
+            "centralizedInventory": {
+                "title": "Unified Inventory Management",
+                "description": "Centralized catalog aggregating inventory from all vendors with real-time synchronization. Simplify management while maximizing product visibility."
+            },
+            "vendorDashboard": {
+                "title": "Self-Service Vendor Portal",
+                "description": "Comprehensive dashboard for vendors to manage orders, inventory, shipping, and reports independently, reducing marketplace overhead."
+            }
+        },
+        "faq": {
+            "title": "Frequently Asked Questions",
+            "paymentMethods": {
+                "question": "What payment methods are supported?",
+                "answer": "Our platform supports multiple payment methods including credit cards, debit cards, mobile money, bank transfers, and digital wallets. We also support domestic and cross-border transactions with integrated escrow services and fraud protection."
+            },
+            "vendorOnboarding": {
+                "question": "How do vendors join the marketplace?",
+                "answer": "Vendors can easily register through our self-service portal. The onboarding process includes account setup, product catalog upload, payment configuration, and verification. Our team provides support throughout the process to ensure smooth integration."
+            },
+            "scalability": {
+                "question": "Can the platform scale with growing business needs?",
+                "answer": "Yes, our modular architecture is designed to scale seamlessly. You can start with core modules and add additional capabilities like advanced analytics, logistics integration, and promotional tools as your marketplace grows. The platform handles increasing numbers of vendors, products, and transactions efficiently."
+            },
+            "integration": {
+                "question": "Can the platform integrate with existing systems?",
+                "answer": "Yes, our e-commerce platform offers APIs and integration capabilities to connect with existing ERP systems, inventory management software, shipping providers, payment gateways, and other business tools. We provide comprehensive documentation and support for seamless integration."
+            },
+            "customization": {
+                "question": "How customizable is the platform?",
+                "answer": "Our platform is highly customizable. You can configure payment schedules, access controls, branding, product categories, vendor permissions, and more. The modular architecture allows you to activate or deactivate features based on your specific needs. We also offer custom development for unique requirements."
+            }
+        },
+        "cta": {
+            "title": "Learn how our solution can meet your unique needs",
+            "description": "Tell our product experts what you're looking for and they will provide you with solution details in minutes.",
+            "button": "Get in Touch"
+        }
+    },
+    "MobileMoneyPage": {
+        "hero": {
+            "title": "Mobile Money",
+            "description": "Secure Mobile Money Platform for Cashless Payments"
+        },
+        "sections": {
+            "mobileWallet": {
+                "title": "Mobile Wallet",
+                "description": "Customers can securely store funds in a digital wallet on their mobile device. They can deposit and withdraw cash from a vast network of agents to topping up their wallet for cashless payments and transfers. Advanced encryption secures all wallet transactions and balances."
+            },
+            "airtimeTopup": {
+                "title": "Airtime Top-up",
+                "description": "Users can easily purchase airtime and data for any mobile network instantly with mobile money. Partnerships with telecoms allow real-time airtime fulfillment via wallet payments. Customers avoid queues for airtime top-up."
+            },
+            "billPayments": {
+                "title": "Bill Payments",
+                "description": "The platform enables paying bills like electricity, TV, school fees etc. instantly from a mobile wallet. Businesses and service providers can easily integrate mobile billing to receive digital payments from customers. Frictionless mobile bill pay improves collections."
+            },
+            "peerToPeer": {
+                "title": "Peer-to-Peer Transfers",
+                "description": "Users can securely send and receive money from any mobile wallet on the platform. The funds transfer functionality allows free P2P transactions between customers. It facilitates payments between individuals."
+            },
+            "merchantPayments": {
+                "title": "Merchant Payments",
+                "description": "Brick-and-mortar merchants and online sellers can accept mobile money as payment through POS integrations and payment links. Customers simply scan a QR code or enter a payment code to make cashless purchases."
+            },
+            "analyticsReporting": {
+                "title": "Analytics and Reporting",
+                "description": "Detailed transaction analytics provide real-time insights on customer usage patterns, agent activity and other performance metrics. The data helps optimize mobile money operations and quantify program impact through actionable reporting."
+            }
+        },
+        "features": {
+            "title": "Key Features of Our Mobile Money Platform",
+            "mobileWallet": {
+                "title": "Secure Digital Wallet",
+                "description": "Store funds securely in a digital wallet on mobile devices. Deposit and withdraw cash through a vast network of agents with advanced encryption protecting all transactions."
+            },
+            "airtimeTopup": {
+                "title": "Instant Airtime & Data",
+                "description": "Purchase airtime and data for any mobile network instantly via mobile money. Real-time fulfillment through telecom partnerships eliminates queues and waiting."
+            },
+            "billPayments": {
+                "title": "Mobile Bill Payments",
+                "description": "Pay bills instantly from your mobile wallet. Businesses can integrate mobile billing to receive digital payments, improving collections and reducing friction."
+            },
+            "peerToPeer": {
+                "title": "P2P Money Transfers",
+                "description": "Securely send and receive money between any mobile wallets on the platform. Free peer-to-peer transactions facilitate payments between individuals."
+            },
+            "merchantPayments": {
+                "title": "Merchant Payment Solutions",
+                "description": "Accept mobile money payments through POS integrations and payment links. Customers scan QR codes or enter payment codes for cashless purchases."
+            },
+            "analyticsReporting": {
+                "title": "Transaction Analytics",
+                "description": "Real-time insights on customer usage, agent activity, and performance metrics. Actionable reporting helps optimize operations and quantify program impact."
+            }
+        },
+        "faq": {
+            "title": "Frequently Asked Questions",
+            "security": {
+                "question": "How secure is the mobile money platform?",
+                "answer": "Our mobile money platform uses advanced encryption to secure all wallet transactions and balances. All financial data is encrypted end-to-end, and we implement multi-factor authentication, transaction limits, and fraud detection systems to protect users. The platform complies with financial security standards and undergoes regular security audits."
+            },
+            "networkCompatibility": {
+                "question": "Does the platform work across all mobile networks?",
+                "answer": "Yes, our mobile money solution utilizes SMS, USSD messaging, and smartphone apps to work across all mobile networks and devices. Whether users have basic feature phones or smartphones, they can access mobile money services. The platform is designed to be network-agnostic and works with all major telecom providers."
+            },
+            "agentNetwork": {
+                "question": "How does the agent network work for deposits and withdrawals?",
+                "answer": "We maintain a vast network of authorized agents where customers can deposit and withdraw cash. Agents are equipped with the necessary tools to process transactions, and all agent activity is monitored and reported through our analytics platform. Customers can easily find nearby agents through the mobile app or USSD menu."
+            },
+            "integration": {
+                "question": "Can businesses integrate mobile money payments into their systems?",
+                "answer": "Yes, businesses can easily integrate mobile money payments through our APIs and SDKs. We support POS integrations for brick-and-mortar merchants and payment links for online sellers. The platform also enables businesses to set up mobile billing to receive payments from customers. Our technical team provides integration support and documentation."
+            },
+            "transactionFees": {
+                "question": "What are the transaction fees?",
+                "answer": "Transaction fees vary depending on the type of transaction and are designed to be competitive and affordable. Peer-to-peer transfers between customers are typically free. Fees for bill payments, merchant transactions, and airtime purchases are transparently displayed before confirmation. We work with partners to keep fees low and accessible for underserved communities."
+            }
+        },
+        "cta": {
+            "title": "Learn how our solution can meet your unique needs",
+            "description": "Tell our product experts what you're looking for and they will provide you with solution details in minutes.",
+            "button": "Get in Touch"
+        }
+    },
+    "StaffPersonnelPage": {
+        "hero": {
+            "title": "Staff & Personnel Management",
+            "description": "Comprehensive Staff and Personnel Management System for Modern Workforces"
+        },
+        "sections": {
+            "employeeManagement": {
+                "title": "Comprehensive Employee Management",
+                "description": "Manage your entire workforce from a single, centralized platform. Our system provides complete employee profiles with personal information, job details, employment history, documents, and organizational hierarchy. Track employee data including contact information, emergency contacts, qualifications, certifications, and performance records. The system supports multiple departments, roles, and organizational structures. Automated workflows streamline onboarding, transfers, promotions, and offboarding processes. Generate employee directories, organizational charts, and detailed reports to maintain complete visibility into your workforce."
+            },
+            "attendanceTracking": {
+                "title": "Advanced Attendance Tracking",
+                "description": "Monitor employee attendance with precision using multiple tracking methods including biometric devices, mobile check-ins, and web-based time clocks. Real-time attendance data provides instant visibility into who is present, late, absent, or on leave. Automated attendance calculations reduce manual errors and administrative overhead. The system supports flexible work schedules, shift management, overtime tracking, and break time monitoring. Generate comprehensive attendance reports with detailed analytics on punctuality, absenteeism patterns, and attendance trends. Integration with payroll systems ensures accurate time-based compensation calculations."
+            },
+            "leaveManagement": {
+                "title": "Streamlined Leave Management",
+                "description": "Simplify leave request and approval workflows with our automated leave management system. Employees can submit leave requests through self-service portals, and managers can approve or reject requests with a single click. The system tracks various leave types including annual leave, sick leave, personal days, and special leave categories. Automated leave balance calculations ensure accurate tracking of accrued and used leave. Calendar views provide visual representation of team availability and leave schedules. Notifications and reminders keep all stakeholders informed about leave status and approvals. Integration with attendance systems ensures seamless coordination between leave and attendance records."
+            },
+            "payrollProcessing": {
+                "title": "Automated Payroll Processing",
+                "description": "Streamline payroll operations with automated calculation and processing capabilities. The system integrates attendance, leave, and performance data to calculate accurate compensation including base salary, overtime, bonuses, allowances, and deductions. Support for multiple pay structures, tax calculations, and compliance requirements ensures accurate payroll processing. Automated payroll runs reduce manual effort and minimize errors. Generate payslips, tax documents, and payroll reports automatically. The system maintains complete audit trails for all payroll transactions. Integration with banking systems enables direct deposit and automated payment processing. Comprehensive reporting provides insights into payroll costs, trends, and compliance metrics."
+            },
+            "performanceManagement": {
+                "title": "Performance Management & Analytics",
+                "description": "Enable data-driven performance management with comprehensive analytics and reporting tools. Track employee performance metrics, goals, and key performance indicators (KPIs). Conduct regular performance reviews with structured evaluation forms and feedback mechanisms. The system supports 360-degree feedback, peer reviews, and manager assessments. Performance data helps identify top performers, training needs, and areas for improvement. Generate performance reports and analytics to support talent management decisions. Integration with learning management systems enables targeted training and development programs. Performance dashboards provide real-time visibility into individual and team performance metrics."
+            },
+            "complianceReporting": {
+                "title": "Compliance & Reporting",
+                "description": "Ensure regulatory compliance with built-in compliance management and reporting capabilities. The system helps maintain compliance with labor laws, employment regulations, and industry-specific requirements. Automated compliance checks and alerts notify administrators of potential issues. Generate compliance reports for audits and regulatory submissions. Maintain complete audit trails for all personnel actions and changes. Data retention policies ensure proper handling of employee information according to legal requirements. Role-based access controls protect sensitive employee data while ensuring authorized personnel have necessary access. Regular security updates and monitoring protect against data breaches and unauthorized access."
+            }
+        },
+        "features": {
+            "title": "Key Features of Our Staff & Personnel Management System",
+            "employeeManagement": {
+                "title": "Employee Database",
+                "description": "Centralized employee profiles with complete information including personal details, job information, documents, and organizational hierarchy. Streamline onboarding, transfers, and offboarding processes."
+            },
+            "attendanceTracking": {
+                "title": "Attendance Tracking",
+                "description": "Monitor attendance with biometric devices, mobile check-ins, and web-based time clocks. Real-time visibility and automated calculations reduce errors and administrative overhead."
+            },
+            "leaveManagement": {
+                "title": "Leave Management",
+                "description": "Automated leave request and approval workflows with self-service portals. Track leave balances, manage schedules, and ensure seamless coordination with attendance systems."
+            },
+            "payrollProcessing": {
+                "title": "Payroll Processing",
+                "description": "Automated payroll calculation and processing with integration to attendance and leave data. Support for multiple pay structures, tax calculations, and compliance requirements."
+            },
+            "performanceManagement": {
+                "title": "Performance Analytics",
+                "description": "Comprehensive performance tracking, reviews, and analytics. Support for 360-degree feedback, goal tracking, and performance dashboards to enable data-driven talent management."
+            },
+            "complianceReporting": {
+                "title": "Compliance & Security",
+                "description": "Built-in compliance management with automated checks, audit trails, and regulatory reporting. Role-based access controls and security measures protect sensitive employee data."
+            }
+        },
+        "faq": {
+            "title": "Frequently Asked Questions",
+            "integration": {
+                "question": "Can the system integrate with existing HR and payroll systems?",
+                "answer": "Yes, our staff and personnel management system is designed for seamless integration with existing HR systems, payroll software, accounting systems, and other business applications. We provide APIs and integration tools to connect with your current technology stack, ensuring smooth data flow and operational continuity."
+            },
+            "dataSecurity": {
+                "question": "How is employee data secured and protected?",
+                "answer": "We implement enterprise-grade security measures including end-to-end encryption, role-based access controls, secure data transmission, and comprehensive audit trails. The system complies with data protection regulations and undergoes regular security audits. All employee data is stored securely with strict access controls and monitoring to protect against unauthorized access."
+            },
+            "scalability": {
+                "question": "Can the system scale with growing organizations?",
+                "answer": "Yes, our staff management system is built to scale with your organization. It can handle increasing numbers of employees, departments, locations, and users. The cloud-based architecture ensures optimal performance as your workforce grows. Additional features and capacity can be added as needed to support expanding operations."
+            },
+            "customization": {
+                "question": "How customizable is the system for different organizational needs?",
+                "answer": "Our platform is highly customizable to meet diverse organizational requirements. You can configure workflows, approval processes, leave policies, pay structures, performance metrics, and reporting formats. The system supports multiple organizational structures, departments, and roles. We also offer custom development for unique requirements specific to your industry or organization."
+            },
+            "support": {
+                "question": "What kind of support and training is provided?",
+                "answer": "We provide comprehensive support including setup assistance, configuration guidance, and ongoing technical support. Training programs cover system features, best practices, and user workflows. Detailed documentation, video tutorials, and knowledge bases help users learn at their own pace. Our support team is available to assist with any questions or issues to ensure successful implementation and adoption."
+            }
+        },
+        "cta": {
+            "title": "Learn how our solution can meet your unique needs",
+            "description": "Tell our product experts what you're looking for and they will provide you with solution details in minutes.",
+            "button": "Get in Touch"
+        }
+    }
+}
