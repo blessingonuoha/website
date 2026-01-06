@@ -48,7 +48,7 @@ export function SmartTrafficBenefits() {
     ];
 
     return (
-        <section className='py-20 lg:py-32'>
+        <section className='py-20 lg:py-32 bg-gradient-to-br from-orange-900 via-orange-400 to-orange-900'>
             <div className='container mx-auto px-4 sm:px-6 lg:px-8'>
                 <motion.div
                     initial={{ opacity: 0, y: 30 }}
@@ -57,8 +57,8 @@ export function SmartTrafficBenefits() {
                     transition={{ duration: 0.6 }}
                     className='text-center mb-16'
                 >
-                    <h2 className='text-3xl sm:text-4xl lg:text-5xl font-bold mb-4'>{t('benefits.title')}</h2>
-                    <p className='text-lg text-muted-foreground max-w-3xl mx-auto'>{t('benefits.subtitle')}</p>
+                    <h2 className='text-3xl sm:text-4xl lg:text-5xl font-bold mb-4 text-white'>{t('benefits.title')}</h2>
+                    <p className='text-lg text-white/80 max-w-3xl mx-auto'>{t('benefits.subtitle')}</p>
                 </motion.div>
 
                 <motion.div
@@ -81,4 +81,3 @@ export function SmartTrafficBenefits() {
         </section>
     );
 }
-

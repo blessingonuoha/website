@@ -5,22 +5,14 @@ import { SmartTrafficFeatures } from '@/components/smart-traffic-monitoring/smar
 import { SmartTrafficUseCases } from '@/components/smart-traffic-monitoring/smart-traffic-use-cases';
 import { SmartTrafficBenefits } from '@/components/smart-traffic-monitoring/smart-traffic-benefits';
 import { SmartTrafficFAQ } from '@/components/smart-traffic-monitoring/smart-traffic-faq';
-import { SmartTrafficCTA } from '@/components/smart-traffic-monitoring/smart-traffic-cta';
+import { CTASection } from '@/components/cta-section';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
     title: 'Smart Traffic Monitoring',
     description:
         'Traffic monitoring using Distributed Acoustic Sensing (DAS). Smarter traffic insights through sound with fiber optic technology for real-time vehicle detection, classification, and flow analysis.',
-    keywords: [
-        'traffic monitoring',
-        'DAS',
-        'distributed acoustic sensing',
-        'fiber optic sensors',
-        'smart traffic',
-        'vehicle detection',
-        'traffic analytics',
-    ],
+    keywords: ['traffic monitoring', 'DAS', 'distributed acoustic sensing', 'fiber optic sensors', 'smart traffic', 'vehicle detection', 'traffic analytics'],
     openGraph: {
         title: 'Smart Traffic Monitoring - Light Brain',
         description: 'Smarter Traffic Insights Through Sound with DAS Technology',
@@ -38,10 +30,9 @@ export default function SmartTrafficMonitoringPage() {
                 <SmartTrafficUseCases />
                 <SmartTrafficBenefits />
                 <SmartTrafficFAQ />
-                <SmartTrafficCTA />
+                <CTASection />
             </main>
             <Footer />
         </div>
     );
 }
-

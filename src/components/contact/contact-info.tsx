@@ -3,7 +3,7 @@
 import { motion } from 'framer-motion';
 import { useTranslations } from 'next-intl';
 import { MapPin, Phone, Clock } from 'lucide-react';
-import { SectionBackground } from '@/components/ui/section-background';
+import { StyledCard } from '@/components/ui/styled-card';
 
 export function ContactInfo() {
     const t = useTranslations('ContactUs');
@@ -20,10 +20,10 @@ export function ContactInfo() {
             title: t('info.callUs'),
             content: (
                 <div className='flex flex-col space-y-1'>
-                    <a href='tel:+237675840531' className='hover:text-primary transition-colors'>
+                    <a href='tel:+237675840531' className='text-white/80 hover:text-white transition-colors'>
                         {t('info.phone1')}
                     </a>
-                    <a href='tel:+237673352736' className='hover:text-primary transition-colors'>
+                    <a href='tel:+237673352736' className='text-white/80 hover:text-white transition-colors'>
                         {t('info.phone2')}
                     </a>
                 </div>
@@ -35,8 +35,8 @@ export function ContactInfo() {
             title: t('info.workingHours'),
             content: (
                 <div className='flex flex-col space-y-1'>
-                    <span>{t('info.hours')}</span>
-                    <span>{t('info.closed')}</span>
+                    <span className='text-white/80'>{t('info.hours')}</span>
+                    <span className='text-white/80'>{t('info.closed')}</span>
                 </div>
             ),
             link: null,
@@ -44,11 +44,10 @@ export function ContactInfo() {
     ];
 
     return (
-        <section className='relative py-20 lg:py-32 overflow-hidden'>
+        <section className='relative py-20 lg:py-32 overflow-hidden bg-gradient-to-br from-orange-900 via-orange-400 to-orange-900'>
             <div className='container mx-auto px-4 sm:px-6 lg:px-8 relative z-10'>
                 <div className='grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12'>
                     {contactItems.map((item, index) => {
-                        const Icon = item.icon;
                         return (
                             <motion.div
                                 key={index}
@@ -56,15 +55,10 @@ export function ContactInfo() {
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: true }}
                                 transition={{ duration: 0.6, delay: index * 0.1 }}
-                                className='text-center'
                             >
-                                <div className='flex justify-center mb-4'>
-                                    <div className='p-4 rounded-full bg-primary/10 border border-primary/20'>
-                                        <Icon className='h-8 w-8 text-primary' />
-                                    </div>
-                                </div>
-                                <h3 className='text-xl font-semibold mb-3 text-black'>{item.title}</h3>
-                                <div className='text-black'>{typeof item.content === 'string' ? <p>{item.content}</p> : item.content}</div>
+                                <StyledCard icon={item.icon} title={item.title} description={typeof item.content === 'string' ? item.content : ''}>
+                                    {typeof item.content !== 'string' ? item.content : null}
+                                </StyledCard>
                             </motion.div>
                         );
                     })}

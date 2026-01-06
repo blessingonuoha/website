@@ -3,7 +3,7 @@ import { Footer } from '@/components/footer';
 import { SmartVestHero } from '@/components/smart-vest/smart-vest-hero';
 import { SmartVestFeatures } from '@/components/smart-vest/smart-vest-features';
 import { SmartVestFAQ } from '@/components/smart-vest/smart-vest-faq';
-import { SmartVestCTA } from '@/components/smart-vest/smart-vest-cta';
+import { CTASection } from '@/components/cta-section';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -26,7 +26,7 @@ export default function SmartVestPage() {
                 <SmartVestHero />
                 <SmartVestFeatures />
                 <SmartVestFAQ />
-                <SmartVestCTA />
+                <CTASection />
             </main>
             <Footer />
         </div>

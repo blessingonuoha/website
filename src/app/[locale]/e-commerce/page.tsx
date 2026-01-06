@@ -3,7 +3,7 @@ import { Footer } from '@/components/footer';
 import { ECommerceHero } from '@/components/e-commerce/e-commerce-hero';
 import { ECommerceFeatures } from '@/components/e-commerce/e-commerce-features';
 import { ECommerceFAQ } from '@/components/e-commerce/e-commerce-faq';
-import { ECommerceCTA } from '@/components/e-commerce/e-commerce-cta';
+import { CTASection } from '@/components/cta-section';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -26,10 +26,9 @@ export default function ECommercePage() {
                 <ECommerceHero />
                 <ECommerceFeatures />
                 <ECommerceFAQ />
-                <ECommerceCTA />
+                <CTASection />
             </main>
             <Footer />
         </div>
     );
 }
-

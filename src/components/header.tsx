@@ -127,7 +127,7 @@ export function Header() {
                                             <div className='relative' onMouseEnter={() => setActiveSubmenu(index)} onMouseLeave={() => setActiveSubmenu(null)}>
                                                 <NavigationMenuLink
                                                     onClick={() => handleNavigation(item.href)}
-                                                    className='px-4 py-2 text-sm font-medium text-white  rounded-md transition-colors cursor-pointer'
+                                                    className='px-4 py-2 text-sm font-medium text-white hover:text-white hover:bg-black/80 rounded-md transition-colors cursor-pointer'
                                                 >
                                                     {item.label}
                                                 </NavigationMenuLink>
@@ -137,12 +137,12 @@ export function Header() {
                                                         activeSubmenu === index ? 'opacity-100 visible' : 'opacity-0 invisible pointer-events-none'
                                                     )}
                                                 >
-                                                    <div className='bg-popover border border-border rounded-lg shadow-lg p-2'>
+                                                    <div className='bg-black/95 rounded-lg shadow-lg p-2'>
                                                         {item.submenu.map((subItem, subIndex) => (
                                                             <Link
                                                                 key={subIndex}
                                                                 href={subItem.href}
-                                                                className='block w-full text-left px-4 py-2 text-sm text-foreground/80 hover:text-foreground hover:bg-accent rounded-md transition-colors'
+                                                                className='block w-full text-left px-4 py-2 text-sm text-white/80 hover:text-black hover:bg-white rounded-md transition-colors'
                                                             >
                                                                 {subItem.label}
                                                             </Link>
@@ -153,7 +153,7 @@ export function Header() {
                                         ) : (
                                             <NavigationMenuLink
                                                 onClick={() => handleNavigation(item.href, item.isPage)}
-                                                className='px-4 py-2 text-sm font-medium text-white  rounded-md transition-colors cursor-pointer'
+                                                className='px-4 py-2 text-sm font-medium text-white hover:bg-black/80 hover:text-white rounded-md transition-colors cursor-pointer'
                                             >
                                                 {item.label}
                                             </NavigationMenuLink>
@@ -181,7 +181,7 @@ export function Header() {
                                     initial={{ opacity: 0, y: -10 }}
                                     animate={{ opacity: 1, y: 0 }}
                                     exit={{ opacity: 0, y: -10 }}
-                                    className='absolute right-0 mt-2 w-32 bg-popover border border-border rounded-lg shadow-lg z-50'
+                                    className='absolute right-0 mt-2 w-32 bg-black/95  rounded-lg shadow-lg z-50'
                                 >
                                     <div className='p-1'>
                                         {languages.map((lang) => (
@@ -190,10 +190,8 @@ export function Header() {
                                                 href={pathname}
                                                 locale={lang.code}
                                                 onClick={() => setIsLanguageDropdownOpen(false)}
-                                                className={`block w-full text-left px-3 py-2 text-sm rounded-md transition-colors ${
-                                                    locale === lang.code
-                                                        ? 'bg-accent text-accent-foreground font-medium'
-                                                        : 'text-foreground/80 hover:text-foreground hover:bg-accent'
+                                                className={`block w-full text-left px-3 py-2 text-sm rounded-md transition-colors hover:text-black hover:bg-white ${
+                                                    locale === lang.code ? 'bg-black/80 text-white font-medium' : 'text-white/80 hover:bg-black/80'
                                                 }`}
                                             >
                                                 {lang.label}

@@ -96,14 +96,14 @@ export function ECommerceFeatures() {
     ];
 
     return (
-        <div className='py-20 lg:py-32'>
+        <div className='py-20 lg:py-32 bg-gradient-to-br from-orange-900 via-orange-400 to-orange-900 relative overflow-hidden'>
             <div className='container mx-auto px-4 sm:px-6 lg:px-8'>
                 {/* Main Sections */}
                 <motion.div variants={containerVariants} initial='hidden' whileInView='visible' viewport={{ once: true }} className='space-y-16 mb-20'>
                     {sections.map((section, index) => (
                         <motion.div key={section.id} variants={itemVariants} className='max-w-4xl mx-auto'>
-                            <h2 className='text-3xl sm:text-4xl font-bold mb-6'>{section.title}</h2>
-                            <p className='text-lg text-muted-foreground leading-relaxed'>{section.description}</p>
+                            <h2 className='text-3xl sm:text-4xl font-bold mb-6 text-white'>{section.title}</h2>
+                            <p className='text-lg text-white/80 leading-relaxed'>{section.description}</p>
                         </motion.div>
                     ))}
                 </motion.div>
@@ -116,7 +116,7 @@ export function ECommerceFeatures() {
                     transition={{ duration: 0.6 }}
                     className='text-center mb-12'
                 >
-                    <h2 className='text-3xl sm:text-4xl lg:text-5xl font-bold mb-4'>{t('features.title')}</h2>
+                    <h2 className='text-3xl sm:text-4xl lg:text-5xl font-bold mb-4 text-white'>{t('features.title')}</h2>
                 </motion.div>
 
                 <div className='relative overflow-hidden rounded-lg'>
@@ -141,4 +141,3 @@ export function ECommerceFeatures() {
         </div>
     );
 }
-

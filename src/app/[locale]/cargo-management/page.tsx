@@ -3,7 +3,7 @@ import { Footer } from '@/components/footer';
 import { CargoManagementHero } from '@/components/cargo-management/cargo-management-hero';
 import { CargoManagementFeatures } from '@/components/cargo-management/cargo-management-features';
 import { CargoManagementFAQ } from '@/components/cargo-management/cargo-management-faq';
-import { CargoManagementCTA } from '@/components/cargo-management/cargo-management-cta';
+import { CTASection } from '@/components/cta-section';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -26,10 +26,9 @@ export default function CargoManagementPage() {
                 <CargoManagementHero />
                 <CargoManagementFeatures />
                 <CargoManagementFAQ />
-                <CargoManagementCTA />
+                <CTASection />
             </main>
             <Footer />
         </div>
     );
 }
-
