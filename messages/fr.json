@@ -12,6 +12,7 @@
         "smartAthleteVest": "Gilet Intelligent pour Athlètes",
         "accessControl": "Contrôle d'Accès",
         "smartTrafficMonitoring": "Surveillance Intelligente du Trafic",
+        "turnstileGate": "Portillon de Contrôle d'Accès",
         "cargoParcelManagement": "Gestion de Cargaison et Colis",
         "eCommerce": "E-Commerce",
         "mobileMoney": "Mobile Money",
@@ -204,6 +205,7 @@
         "smartAthleteVest": "Gilet Intelligent pour Athlètes",
         "accessControl": "Contrôle d'Accès",
         "smartTrafficMonitoring": "Surveillance Intelligente du Trafic",
+        "turnstileGate": "Portillon de Contrôle d'Accès",
         "cargoParcelManagement": "Gestion de Cargaison et Colis",
         "eCommerce": "E-Commerce",
         "mobileMoney": "Mobile Money",
@@ -1006,6 +1008,77 @@
             "support": {
                 "question": "Quel type de support et formation est fourni ?",
                 "answer": "Nous fournissons un support complet incluant assistance à la configuration, guidance de configuration et support technique continu. Les programmes de formation couvrent fonctionnalités du système, meilleures pratiques et workflows utilisateurs. Documentation détaillée, tutoriels vidéo et bases de connaissances aident les utilisateurs à apprendre à leur propre rythme. Notre équipe de support est disponible pour assister avec toute question ou problème pour assurer une implémentation et adoption réussies."
+            }
+        },
+        "cta": {
+            "title": "Découvrez comment notre solution peut répondre à vos besoins uniques",
+            "description": "Dites à nos experts produits ce que vous recherchez et ils vous fourniront les détails de la solution en quelques minutes.",
+            "button": "Contactez-nous"
+        }
+    },
+    "TurnstileGatePage": {
+        "hero": {
+            "title": "Contrôle d'Accès Sécurisé avec Portillons",
+            "description": "Nos systèmes de portillons avancés offrent un contrôle d'accès sécurisé et efficace pour les zones à fort trafic. Combinant des barrières physiques robustes avec une gestion d'accès intelligente, nos portillons garantissent que seuls le personnel autorisé peut entrer tout en maintenant un flux fluide et une sécurité renforcée."
+        },
+        "sections": {
+            "secureAccess": {
+                "title": "Accès Sécurisé et Contrôlé",
+                "description": "Nos systèmes de portillons fournissent une barrière physique qui garantit que seuls les individus autorisés peuvent accéder aux zones restreintes. Intégrés avec des systèmes de contrôle d'accès RFID, biométriques ou à base de cartes, les portillons vérifient les identifiants avant d'autoriser le passage. La construction robuste et la conception résistante aux manipulations empêchent les tentatives d'entrée non autorisées tout en maintenant une apparence professionnelle. Qu'ils soient déployés aux entrées de bureaux, lieux d'événements ou installations sécurisées, nos portillons offrent un contrôle d'accès fiable qui protège vos actifs et votre personnel."
+            },
+            "highTrafficFlow": {
+                "title": "Optimisé pour un Flux de Trafic Élevé",
+                "description": "Conçus pour gérer efficacement de grands volumes de trafic piétonnier, nos portillons traitent les entrées autorisées rapidement sans créer de goulots d'étranglement. Le fonctionnement fluide et les temps de réponse rapides garantissent une attente minimale, ce qui les rend idéaux pour les entrées fréquentées pendant les heures de pointe. Les capteurs avancés détectent les tentatives d'accès valides et déclenchent la libération immédiate du portillon, tandis que les fonctionnalités anti-suivi empêchent les individus non autorisés de suivre le personnel autorisé. Le système maintient les normes de sécurité même pendant les périodes de pointe, garantissant un contrôle d'accès sans compromettre la commodité."
+            },
+            "versatileIntegration": {
+                "title": "Capacités d'Intégration Polyvalentes",
+                "description": "Nos systèmes de portillons s'intègrent parfaitement avec diverses technologies de contrôle d'accès incluant lecteurs de cartes RFID, scanners biométriques, systèmes d'identifiants mobiles et plateformes de gestion des visiteurs. La conception modulaire permet une intégration facile avec l'infrastructure de sécurité existante et les systèmes de gestion de bâtiments. Les administrateurs peuvent configurer les règles d'accès, horaires et permissions via un logiciel centralisé, permettant une gestion flexible des politiques d'entrée. L'intégration avec la vidéosurveillance et les systèmes d'alarme fournit une couverture de sécurité complète, créant une solution de contrôle d'accès unifiée."
+            },
+            "durableReliable": {
+                "title": "Fonctionnement Durable et Fiable",
+                "description": "Construits pour résister à une utilisation continue dans des environnements exigeants, nos portillons présentent une construction robuste avec des matériaux et composants de haute qualité. Les systèmes sont conçus pour fonctionner 24/7 avec des exigences de maintenance minimales. Des modèles résistants aux intempéries sont disponibles pour les installations extérieures, garantissant des performances fiables dans diverses conditions environnementales. Les mécanismes de libération d'urgence permettent une évacuation rapide pendant les urgences tout en maintenant la sécurité pendant les opérations normales. La conception durable garantit une fiabilité à long terme et un fonctionnement rentable."
+            }
+        },
+        "features": {
+            "title": "Fonctionnalités Clés de Nos Systèmes de Portillons",
+            "accessControl": {
+                "title": "Contrôle d'Accès Multi-Technologies",
+                "description": "Support pour cartes RFID, biométrie, identifiants mobiles et codes PIN. Intégration flexible avec divers systèmes de contrôle d'accès et plateformes de gestion des visiteurs."
+            },
+            "antiTailgating": {
+                "title": "Détection Anti-Suivi",
+                "description": "Les capteurs avancés détectent et empêchent les individus non autorisés de suivre le personnel autorisé à travers le portillon, maintenant un contrôle d'accès strict."
+            },
+            "highThroughput": {
+                "title": "Traitement à Haut Débit",
+                "description": "Temps de traitement rapides et fonctionnement fluide gèrent efficacement de grands volumes de trafic sans créer de goulots d'étranglement ou de retards."
+            },
+            "emergencyRelease": {
+                "title": "Mécanismes de Libération d'Urgence",
+                "description": "Les fonctionnalités de libération d'urgence intégrées permettent une évacuation rapide pendant les urgences tout en maintenant la sécurité pendant les opérations normales."
+            }
+        },
+        "faq": {
+            "title": "Questions Fréquemment Posées",
+            "installation": {
+                "question": "Quelle est la difficulté du processus d'installation ?",
+                "answer": "Nos systèmes de portillons sont conçus pour une installation simple. Nous fournissons des services d'installation professionnels et une documentation détaillée. La conception modulaire permet l'intégration avec l'infrastructure existante, minimisant les perturbations pendant la configuration."
+            },
+            "accessMethods": {
+                "question": "Quelles méthodes de contrôle d'accès sont prises en charge ?",
+                "answer": "Nos portillons prennent en charge plusieurs méthodes de contrôle d'accès incluant cartes RFID, scanners biométriques (empreinte digitale, reconnaissance faciale), identifiants mobiles, codes PIN et intégration avec systèmes de gestion des visiteurs. Le système peut être configuré pour utiliser une ou plusieurs méthodes simultanément."
+            },
+            "outdoorInstallation": {
+                "question": "Les portillons peuvent-ils être installés à l'extérieur ?",
+                "answer": "Oui, nous offrons des modèles de portillons résistants aux intempéries spécialement conçus pour les installations extérieures. Ces modèles présentent une protection renforcée contre les facteurs environnementaux incluant pluie, températures extrêmes et exposition aux UV, garantissant un fonctionnement fiable dans diverses conditions météorologiques."
+            },
+            "maintenance": {
+                "question": "Quelle maintenance est requise ?",
+                "answer": "Nos portillons sont conçus pour une maintenance minimale. Un nettoyage régulier et une inspection périodique des composants mécaniques sont recommandés. Les systèmes incluent des fonctionnalités d'auto-diagnostic qui alertent les administrateurs de tout problème. Nous fournissons des horaires de maintenance et services de support pour assurer des performances optimales."
+            },
+            "integration": {
+                "question": "Le système peut-il s'intégrer avec les systèmes de sécurité existants ?",
+                "answer": "Oui, nos systèmes de portillons sont conçus pour une intégration transparente avec l'infrastructure de sécurité existante incluant systèmes de vidéosurveillance, systèmes d'alarme, systèmes de gestion de bâtiments et plateformes de contrôle d'accès. Nous fournissons des API et support d'intégration pour se connecter avec votre pile technologique actuelle."
             }
         },
         "cta": {

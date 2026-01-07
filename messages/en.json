@@ -12,6 +12,7 @@
         "smartAthleteVest": "Smart Athlete Vest",
         "accessControl": "Access Control",
         "smartTrafficMonitoring": "Smart Traffic Monitoring",
+        "turnstileGate": "Turnstile Gate",
         "cargoParcelManagement": "Cargo & Parcel Management",
         "eCommerce": "E-Commerce",
         "mobileMoney": "Mobile Money",
@@ -204,6 +205,7 @@
         "smartAthleteVest": "Smart Athlete Vest",
         "accessControl": "Access Control",
         "smartTrafficMonitoring": "Smart Traffic Monitoring",
+        "turnstileGate": "Turnstile Gate",
         "cargoParcelManagement": "Cargo & Parcel Management",
         "eCommerce": "E-Commerce",
         "mobileMoney": "Mobile Money",
@@ -1006,6 +1008,77 @@
             "support": {
                 "question": "What kind of support and training is provided?",
                 "answer": "We provide comprehensive support including setup assistance, configuration guidance, and ongoing technical support. Training programs cover system features, best practices, and user workflows. Detailed documentation, video tutorials, and knowledge bases help users learn at their own pace. Our support team is available to assist with any questions or issues to ensure successful implementation and adoption."
+            }
+        },
+        "cta": {
+            "title": "Learn how our solution can meet your unique needs",
+            "description": "Tell our product experts what you're looking for and they will provide you with solution details in minutes.",
+            "button": "Get in Touch"
+        }
+    },
+    "TurnstileGatePage": {
+        "hero": {
+            "title": "Secure Access Control with Turnstile Gates",
+            "description": "Our advanced turnstile gate systems provide secure and efficient access control for high-traffic areas. Combining robust physical barriers with intelligent access management, our turnstile gates ensure only authorized personnel can enter while maintaining smooth flow and enhanced security."
+        },
+        "sections": {
+            "secureAccess": {
+                "title": "Secure and Controlled Access",
+                "description": "Our turnstile gate systems provide a physical barrier that ensures only authorized individuals can access restricted areas. Integrated with RFID, biometric, or card-based access control systems, the gates verify credentials before allowing passage. The robust construction and tamper-resistant design prevent unauthorized entry attempts while maintaining a professional appearance. Whether deployed at office entrances, event venues, or secure facilities, our turnstile gates offer reliable access control that protects your assets and personnel."
+            },
+            "highTrafficFlow": {
+                "title": "Optimized for High Traffic Flow",
+                "description": "Designed to handle high volumes of foot traffic efficiently, our turnstile gates process authorized entries quickly without creating bottlenecks. The smooth operation and fast response times ensure minimal waiting, making them ideal for busy entrances during peak hours. Advanced sensors detect valid access attempts and trigger immediate gate release, while anti-tailgating features prevent unauthorized individuals from following authorized personnel. The system maintains security standards even during rush periods, ensuring controlled access without compromising convenience."
+            },
+            "versatileIntegration": {
+                "title": "Versatile Integration Capabilities",
+                "description": "Our turnstile gate systems integrate seamlessly with various access control technologies including RFID card readers, biometric scanners, mobile credential systems, and visitor management platforms. The modular design allows for easy integration with existing security infrastructure and building management systems. Administrators can configure access rules, schedules, and permissions through centralized software, enabling flexible management of entry policies. Integration with video surveillance and alarm systems provides comprehensive security coverage, creating a unified access control solution."
+            },
+            "durableReliable": {
+                "title": "Durable and Reliable Operation",
+                "description": "Built to withstand continuous use in demanding environments, our turnstile gates feature robust construction with high-quality materials and components. The systems are designed for 24/7 operation with minimal maintenance requirements. Weather-resistant models are available for outdoor installations, ensuring reliable performance in various environmental conditions. Emergency release mechanisms allow quick evacuation during emergencies while maintaining security during normal operations. The durable design ensures long-term reliability and cost-effective operation."
+            }
+        },
+        "features": {
+            "title": "Key Features of Our Turnstile Gate Systems",
+            "accessControl": {
+                "title": "Multi-Technology Access Control",
+                "description": "Support for RFID cards, biometrics, mobile credentials, and PIN codes. Flexible integration with various access control systems and visitor management platforms."
+            },
+            "antiTailgating": {
+                "title": "Anti-Tailgating Detection",
+                "description": "Advanced sensors detect and prevent unauthorized individuals from following authorized personnel through the gate, maintaining strict access control."
+            },
+            "highThroughput": {
+                "title": "High Throughput Processing",
+                "description": "Fast processing times and smooth operation handle high volumes of traffic efficiently without creating bottlenecks or delays."
+            },
+            "emergencyRelease": {
+                "title": "Emergency Release Mechanisms",
+                "description": "Built-in emergency release features allow quick evacuation during emergencies while maintaining security during normal operations."
+            }
+        },
+        "faq": {
+            "title": "Frequently Asked Questions",
+            "installation": {
+                "question": "How difficult is the installation process?",
+                "answer": "Our turnstile gate systems are designed for straightforward installation. We provide professional installation services and detailed documentation. The modular design allows for integration with existing infrastructure, minimizing disruption during setup."
+            },
+            "accessMethods": {
+                "question": "What access control methods are supported?",
+                "answer": "Our turnstile gates support multiple access control methods including RFID cards, biometric scanners (fingerprint, facial recognition), mobile credentials, PIN codes, and integration with visitor management systems. The system can be configured to use one or multiple methods simultaneously."
+            },
+            "outdoorInstallation": {
+                "question": "Can the gates be installed outdoors?",
+                "answer": "Yes, we offer weather-resistant turnstile gate models specifically designed for outdoor installations. These models feature enhanced protection against environmental factors including rain, extreme temperatures, and UV exposure, ensuring reliable operation in various weather conditions."
+            },
+            "maintenance": {
+                "question": "What maintenance is required?",
+                "answer": "Our turnstile gates are designed for minimal maintenance. Regular cleaning and periodic inspection of mechanical components are recommended. The systems include self-diagnostic features that alert administrators to any issues. We provide maintenance schedules and support services to ensure optimal performance."
+            },
+            "integration": {
+                "question": "Can the system integrate with existing security systems?",
+                "answer": "Yes, our turnstile gate systems are designed for seamless integration with existing security infrastructure including video surveillance systems, alarm systems, building management systems, and access control platforms. We provide APIs and integration support to connect with your current technology stack."
             }
         },
         "cta": {
