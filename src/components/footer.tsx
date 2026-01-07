@@ -22,6 +22,7 @@ export function Footer() {
                     href: '/smart-traffic-monitoring',
                     isPage: true,
                 },
+                { label: t('turnstileGate'), href: '/turnstile-gate', isPage: true },
             ],
         },
         {
