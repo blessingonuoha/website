@@ -34,14 +34,14 @@ export function SmartVestHero() {
                         transition={{ duration: 0.8, delay: 0.2 }}
                         className='text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight'
                     >
-                        <span className='text-white'>{t('hero.title')}</span>
+                        <span className='text-gray-500'>{t('hero.title')}</span>
                     </motion.h1>
 
                     <motion.p
                         initial={{ opacity: 0, y: 30 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.8, delay: 0.4 }}
-                        className='text-lg sm:text-xl md:text-2xl text-white max-w-3xl mx-auto leading-relaxed'
+                        className='text-lg sm:text-xl md:text-2xl text-gray-500 max-w-3xl mx-auto leading-relaxed'
                     >
                         {t('hero.description')}
                     </motion.p>

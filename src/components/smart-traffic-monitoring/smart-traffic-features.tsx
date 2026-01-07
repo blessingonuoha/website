@@ -4,6 +4,7 @@ import { motion } from 'framer-motion';
 import { useTranslations } from 'next-intl';
 import { Radio, Settings, Network, Cpu } from 'lucide-react';
 import { StyledCard } from '@/components/ui/styled-card';
+import { SectionComponent } from '../ui/section-component';
 
 const containerVariants = {
     hidden: { opacity: 0 },
@@ -66,9 +67,8 @@ export function SmartTrafficFeatures() {
     ];
 
     return (
-        <div className='py-20 lg:py-32 bg-gradient-to-br from-orange-900 via-orange-400 to-orange-900'>
-            <div className='container mx-auto px-4 sm:px-6 lg:px-8'>
-                {/* Main Sections */}
+        <>
+            <SectionComponent>
                 <motion.div variants={containerVariants} initial='hidden' whileInView='visible' viewport={{ once: true }} className='space-y-16 mb-20'>
                     {sections.map((section) => (
                         <motion.div key={section.id} variants={itemVariants} className='max-w-4xl mx-auto'>
@@ -77,8 +77,8 @@ export function SmartTrafficFeatures() {
                         </motion.div>
                     ))}
                 </motion.div>
-
-                {/* Key Features */}
+            </SectionComponent>
+            <SectionComponent>
                 <motion.div
                     initial={{ opacity: 0, y: 30 }}
                     whileInView={{ opacity: 1, y: 0 }}
@@ -107,7 +107,7 @@ export function SmartTrafficFeatures() {
                         })}
                     </motion.div>
                 </div>
-            </div>
-        </div>
+            </SectionComponent>
+        </>
     );
 }

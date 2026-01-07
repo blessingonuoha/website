@@ -12,7 +12,7 @@ export function TurnstileGateHero() {
         <section className='relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-background via-background to-muted/20 pt-20'>
             <div className='absolute inset-0 z-0'>
                 <div className='absolute inset-0 bg-gradient-to-b from-primary/20 via-transparent to-background' />
-                <Image src='/smart-vest-hero(1).jpeg' alt='Turnstile Gate Hero Background' fill className='object-cover' priority />
+                <Image src='/product-images/turnstile-gate2.jpg' alt='Turnstile Gate Hero Background' fill className='object-cover' priority />
             </div>
 
             <div className='container mx-auto px-4 sm:px-6 lg:px-8 relative z-10'>
@@ -50,4 +50,3 @@ export function TurnstileGateHero() {
         </section>
     );
 }
-

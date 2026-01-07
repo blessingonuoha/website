@@ -1,8 +1,7 @@
 'use client';
 
-import { motion } from 'framer-motion';
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import { useTranslations } from 'next-intl';
+import { FAQSection } from '../ui/faq-section';
 
 export function FAQList() {
     const t = useTranslations('FAQ');
@@ -59,25 +58,8 @@ export function FAQList() {
     ];
 
     return (
-        <section className='py-20 lg:py-32 bg-gradient-to-br from-orange-900 via-orange-400 to-orange-900 relative overflow-hidden'>
-            <div className='container mx-auto px-4 sm:px-6 lg:px-8'>
-                <motion.div
-                    initial={{ opacity: 0, y: 30 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true }}
-                    transition={{ duration: 0.6, delay: 0.2 }}
-                    className='max-w-4xl mx-auto'
-                >
-                    <Accordion type='single' collapsible className='w-full'>
-                        {faqs.map((faq, index) => (
-                            <AccordionItem key={index} value={`item-${index}`}>
-                                <AccordionTrigger className='text-left text-lg font-semibold text-white py-8'>{faq.question}</AccordionTrigger>
-                                <AccordionContent className='text-white/80 leading-relaxed'>{faq.answer}</AccordionContent>
-                            </AccordionItem>
-                        ))}
-                    </Accordion>
-                </motion.div>
-            </div>
+        <section className='bg-gradient-to-br from-orange-900 via-orange-400 to-orange-900 relative overflow-hidden'>
+            <FAQSection faqs={faqs} />
         </section>
     );
 }

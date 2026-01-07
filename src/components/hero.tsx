@@ -31,10 +31,16 @@ export function Hero() {
             description: t('images.robot.description'),
         },
         {
-            src: '/product-images/car-gps1.jpg',
-            alt: 'Car GPS Tracker',
-            title: t('images.carGPSTracker.title'),
-            description: t('images.carGPSTracker.description'),
+            src: '/product-images/robot5.jpg',
+            alt: 'Robot',
+            title: t('images.robot.title'),
+            description: t('images.robot.description'),
+        },
+        {
+            src: '/product-images/gps.jpg',
+            alt: 'GPS Tracker',
+            title: t('images.gpsTracker.title'),
+            description: t('images.gpsTracker.description'),
         },
         {
             src: '/product-images/SMVI1-cropped.png',
@@ -49,10 +55,17 @@ export function Hero() {
             description: t('images.smartAthleteVest.description'),
         },
         {
-            src: '/product-images/wireless-technology-payment.jpg',
+            src: '/product-images/contactless-payment-coffee-shop.jpg',
             alt: 'Wireless Technology Payment',
             title: t('images.wirelessTechnologyPayment.title'),
             description: t('images.wirelessTechnologyPayment.description'),
+        },
+
+        {
+            src: '/product-images/turnstile-gate6.jpeg',
+            alt: 'Turnstile Gate',
+            title: t('images.turnstileGate.title'),
+            description: t('images.turnstileGate.description'),
         },
         {
             src: '/product-images/turnstile-gate5.jpg',
@@ -61,23 +74,12 @@ export function Hero() {
             description: t('images.turnstileGate.description'),
         },
         {
-            src: '/product-images/turnstile-gate6.jpeg',
-            alt: 'Turnstile Gate',
-            title: t('images.turnstileGate.title'),
-            description: t('images.turnstileGate.description'),
-        },
-        {
-            src: '/product-images/access-control-system1.jpg',
+            src: '/product-images/access-control.jpeg',
             alt: 'Access Control System',
             title: t('images.accessControlSystem.title'),
             description: t('images.accessControlSystem.description'),
         },
-        {
-            src: '/product-images/smart-rc-car.jpeg',
-            alt: 'Smart RC Car',
-            title: t('images.smartRCCar.title'),
-            description: t('images.smartRCCar.description'),
-        },
+
         {
             src: '/product-images/child-making-robot-close-up.jpg',
             alt: 'Smart RC Car',
@@ -101,18 +103,8 @@ export function Hero() {
             <div className='container mx-auto px-4 sm:px-6 lg:px-8 relative z-10 h-full'>
                 <div className='flex flex-col lg:flex-row items-center lg:items-center justify-between h-full min-h-[calc(100vh-5rem)] gap-12 lg:gap-8'>
                     {/* Left Content */}
-                    <div className='text-center mt-20 lg:text-left max-w-4xl mx-auto lg:mx-0 flex-1 relative z-20'>
+                    <div className='text-center lg:mt-20 mt-10 lg:text-left max-w-4xl mx-auto lg:mx-0 flex-1 relative z-20'>
                         {/* Badge */}
-                        <motion.div
-                            initial={{ opacity: 0, y: 20 }}
-                            animate={{ opacity: 1, y: 0 }}
-                            transition={{ duration: 0.6 }}
-                            whileHover={{ scale: 1.05, y: -2 }}
-                            className='group inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 shadow-lg shadow-primary/10 mb-6 lg:mb-8 transition-all duration-300 hover:bg-white/15 hover:border-primary/40 hover:shadow-xl hover:shadow-primary/20 cursor-default'
-                        >
-                            <Sparkles className='h-4 w-4 text-orange-500 group-hover:rotate-12 transition-transform duration-200' />
-                            <span className='text-sm font-semibold text-white  transition-colors duration-200'>{t('subtitle')}</span>
-                        </motion.div>
 
                         {/* Main Title */}
                         <motion.h1
@@ -159,14 +151,8 @@ export function Hero() {
                         </motion.div>
                     </div>
 
-                    <div className='shrink-0 lg:self-center flex flex-col items-center justify-center gap-8 relative z-10 h-[70vh] lg:h-[80vh] w-full lg:w-auto'>
-                        <motion.div
-                            initial={{ opacity: 0, scale: 0.8, rotateY: -15 }}
-                            animate={{ opacity: 1, scale: 1, rotateY: 0 }}
-                            transition={{ duration: 1, delay: 0.4 }}
-                        >
-                            <ImageSlideshow images={images} />
-                        </motion.div>
+                    <div className='shrink-0 lg:self-center flex flex-col items-center justify-center gap-8 relative z-10 w-full max-w-[500px] h-[300px] sm:h-[400px] md:h-[500px] px-0 lg:px-0 mb-16 lg:mb-0 lg:bg-black rounded-3xl overflow-hidden'>
+                        <ImageSlideshow images={images} />
                     </div>
                 </div>
             </div>

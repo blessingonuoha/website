@@ -114,7 +114,14 @@ export function Header() {
                     {/* Logo */}
                     <Link href='/' className='flex items-center'>
                         <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
-                            <Image src='/lightbrain-logo-text.png' alt='Light Brain' width={150} height={32} className='h-14 w-auto object-contain' priority />
+                            <Image
+                                src='/lightbrain-logo-text.png'
+                                alt='Light Brain'
+                                width={150}
+                                height={32}
+                                className='h-10 md:h-14 w-auto object-contain'
+                                priority
+                            />
                         </motion.div>
                     </Link>
 
@@ -205,16 +212,16 @@ export function Header() {
 
                         {/* Mobile Menu */}
                         <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
-                            <SheetTrigger asChild className='lg:hidden bg-white text-black'>
+                            <SheetTrigger asChild className='lg:hidden bg-black/80 border border-white/10 rounded-md text-white'>
                                 <Button variant='ghost' size='icon'>
-                                    <Menu className='h-6 w-6 text-black' />
+                                    <Menu className='h-6 w-6 text-white' />
                                 </Button>
                             </SheetTrigger>
                             <SheetContent
                                 side='right'
-                                className='w-[300px] sm:w-[400px] bg-sidebar text-sidebar-foreground border-sidebar-border p-0 flex flex-col'
+                                className='w-[300px] sm:w-[400px] bg-black/95 backdrop-blur-sm text-white p-0 flex flex-col border-l border-white/10'
                             >
-                                <SheetHeader className='px-6 py-4 border-b border-sidebar-border'>
+                                <SheetHeader className='px-6 py-4 border-b border-white/10'>
                                     <div className='flex items-center'>
                                         <Image
                                             src='/lightbrain-logo-text.png'
@@ -231,19 +238,19 @@ export function Header() {
                                             <div key={index} className='space-y-1'>
                                                 <button
                                                     onClick={() => handleNavigation(item.href, item.isPage)}
-                                                    className='w-full text-left px-3 py-2.5 text-base font-medium text-sidebar-foreground rounded-md transition-colors hover:bg-sidebar-accent hover:text-sidebar-accent-foreground focus:bg-sidebar-accent focus:text-sidebar-accent-foreground focus:outline-none focus:ring-2 focus:ring-sidebar-ring focus:ring-offset-2 focus:ring-offset-sidebar'
+                                                    className='w-full text-left px-3 py-2.5 text-base font-medium text-white hover:bg-black/80 hover:text-white rounded-md transition-colors focus:bg-black/80 focus:text-white focus:outline-none focus:ring-2 focus:ring-white/50 focus:ring-offset-2 focus:ring-offset-black/95'
                                                 >
                                                     {item.label}
                                                 </button>
                                                 {item.submenu && (
-                                                    <div className='ml-4 space-y-0.5 border-l border-sidebar-border pl-4'>
+                                                    <div className='ml-4 space-y-0.5 border-l border-white/10 pl-4'>
                                                         {item.submenu.map((subItem, subIndex) =>
                                                             subItem.isPage ? (
                                                                 <Link
                                                                     key={subIndex}
                                                                     href={subItem.href}
                                                                     onClick={() => setIsMobileMenuOpen(false)}
-                                                                    className='block w-full text-left px-3 py-2 text-sm text-sidebar-foreground/80 rounded-md transition-colors hover:bg-sidebar-accent hover:text-sidebar-accent-foreground focus:bg-sidebar-accent focus:text-sidebar-accent-foreground focus:outline-none'
+                                                                    className='block w-full text-left px-3 py-2 text-sm text-white/80 rounded-md transition-colors hover:text-black hover:bg-white focus:text-black focus:bg-white focus:outline-none'
                                                                 >
                                                                     {subItem.label}
                                                                 </Link>
@@ -251,7 +258,7 @@ export function Header() {
                                                                 <button
                                                                     key={subIndex}
                                                                     onClick={() => handleNavigation(subItem.href)}
-                                                                    className='w-full text-left px-3 py-2 text-sm text-sidebar-foreground/80 rounded-md transition-colors hover:bg-sidebar-accent hover:text-sidebar-accent-foreground focus:bg-sidebar-accent focus:text-sidebar-accent-foreground focus:outline-none'
+                                                                    className='w-full text-left px-3 py-2 text-sm text-white/80 rounded-md transition-colors hover:text-black hover:bg-white focus:text-black focus:bg-white focus:outline-none'
                                                                 >
                                                                     {subItem.label}
                                                                 </button>
@@ -263,10 +270,10 @@ export function Header() {
                                         ))}
                                     </nav>
                                 </div>
-                                <SheetFooter className='px-6 py-4 border-t border-sidebar-border flex-row justify-start gap-2'>
+                                <SheetFooter className='px-6 py-4 border-t border-white/10 flex-row justify-start gap-2'>
                                     <Link href={pathname} locale='en' onClick={() => setIsMobileMenuOpen(false)}>
                                         <Button
-                                            variant={locale === 'en' ? 'default' : 'outline'}
+                                            variant={locale === 'en' ? 'outline' : 'default'}
                                             size='sm'
                                             className={locale === 'en' ? 'bg-sidebar-primary text-sidebar-primary-foreground hover:bg-sidebar-primary/90' : ''}
                                         >
@@ -275,7 +282,7 @@ export function Header() {
                                     </Link>
                                     <Link href={pathname} locale='fr' onClick={() => setIsMobileMenuOpen(false)}>
                                         <Button
-                                            variant={locale === 'fr' ? 'default' : 'outline'}
+                                            variant={locale === 'fr' ? 'outline' : 'default'}
                                             size='sm'
                                             className={locale === 'fr' ? 'bg-sidebar-primary text-sidebar-primary-foreground hover:bg-sidebar-primary/90' : ''}
                                         >

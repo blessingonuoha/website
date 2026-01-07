@@ -29,35 +29,35 @@
         "images": {
             "drone": {
                 "title": "Drone",
-                "description": "Our drones come equipped with cutting-edge features such as high-definition cameras, thermal imaging, and a variety of sensors, enabling seamless patrolling of areas from optimal aerial viewpoints. These drones extend surveillance to even the most remote, hazardous, or otherwise inaccessible locations, all without putting human operators at risk."
+                "description": "Advanced aerial surveillance drones"
             },
             "robot": {
                 "title": "Robot",
-                "description": "Our robots are equipped with a range of advanced sensors and technology, including GPS tracking, heart rate monitoring, motion sensors, and more. This integration of technology with real-time data streaming directly to a dashboard, allows robots to gain valuable insights into their surroundings, track their progress, and identify areas for improvement."
+                "description": "Smart autonomous monitoring robots"
             },
-            "carGPSTracker": {
-                "title": "Car GPS Tracker",
-                "description": "Our car GPS tracker is a secure and convenient way to track your car. It allows you to know the location of your car at any time, making it a great way to protect your assets. It also allows you to know the speed of your car, the direction it is moving in, and the altitude it is at."
+            "gpsTracker": {
+                "title": "GPS Tracker",
+                "description": "Real-time tracking system"
             },
             "smartAthleteVest": {
                 "title": "Smart Athlete Vest",
-                "description": "Our athlete smart vests are equipped with a range of advanced sensors and technology, including GPS tracking, heart rate monitoring, motion sensors, and more. This integration of technology with real-time data streaming directly to a dashboard, allows athletes to gain valuable insights into their workouts, track their progress, and identify areas for improvement."
+                "description": "Performance monitoring wearables"
             },
             "wirelessTechnologyPayment": {
                 "title": "Wireless Technology Payment",
-                "description": "Our wireless technology payment system is a secure and convenient way to pay for goods and services. It allows customers to pay for their purchases without the need for physical currency or cards, making it a fast and easy way to pay."
+                "description": "Contactless payment solutions"
             },
             "turnstileGate": {
                 "title": "Turnstile Gate",
-                "description": "Our turnstile gate is a secure and convenient way to control access to a premises. It allows only authorized personnel to enter the premises, making it a great way to protect your assets."
+                "description": "Secure access control barriers"
             },
             "accessControlSystem": {
                 "title": "Access Control System",
-                "description": "Our access control system is a secure and convenient way to control access to a premises. It allows only authorized personnel to enter the premises, making it a great way to protect your assets."
+                "description": "Advanced security management"
             },
             "smartRCCar": {
                 "title": "Smart RC Car",
-                "description": "Our smart RC car is a secure and convenient way to control access to a premises. It allows only authorized personnel to enter the premises, making it a great way to protect your assets."
+                "description": "Intelligent remote controlled vehicles"
             }
         }
     },
@@ -222,19 +222,19 @@
         "sections": {
             "advancedMonitoring": {
                 "title": "Advanced Aerial Monitoring",
-                "description": "Outfitted with advanced high-resolution cameras and sensors, our drones enable uninterrupted monitoring from optimal perspectives. By stably hovering hundreds of feet above the ground, our drones can closely monitor large areas in real time. Thermal imaging cameras detect heat signatures and track movements and changes efficiently, even in total darkness or challenging weather conditions. Our drones also utilize object recognition software to automatically identify and follow specific individuals or items. With sophisticated computer vision capabilities, our drones can perform tasks like counting cars in a parking lot or spotting wildlife in dense forests. Our drones expand what is visible and actionable, accessing hard-to-reach locations while reducing the need for manned flights or foot patrols in dangerous areas. Their aerial mobility and advanced sensors make our drones a versatile, low-risk option for surveillance."
+                "description": "Equipped with high-resolution and thermal imaging cameras, our drones provide stable, real-time surveillance from optimal aerial perspectives. Advanced object recognition and computer vision enable automatic tracking of targets and analytical tasks like vehicle or wildlife counts. They safely access hard-to-reach areas, reducing the need for manned patrols in dangerous conditions. This combination of mobility and advanced sensors makes our drones a versatile, low-risk surveillance solution."
             },
             "rapidResponse": {
                 "title": "Rapid Response Enabled By Drones",
-                "description": "The live video feeds and data our drones provide allow security teams to make faster, better informed decisions. Our drones can be deployed as first responders to emergencies, scoping out disaster areas and structural damages with their cameras before personnel arrive. For crimes or accidents, our drones can secure aerial views of scenes quickly to capture evidence. Our drones also aid in search and rescue efforts, using thermal imaging to locate missing persons much faster. Our drones are essentially remote sets of eyes in the sky, allowing personnel to assess situations accurately before responding in person. The information our drones gather enhances situational awareness so teams can determine optimal actions. Our drones enable a data-driven approach for responding quickly and appropriately to incidents while keeping personnel out of harm's way until necessary. Their air support strengthens emergency response capabilities."
+                "description": "Providing live video feeds and data, our drones enhance security decisions and act as rapid first responders. They quickly scope disaster areas, capture aerial evidence, and accelerate search-and-rescue with thermal imaging. This capability offers remote situational awareness, allowing teams to assess risks accurately before personal intervention. Ultimately, our drones enable a data-driven, safer approach to emergency response, keeping personnel out of harm's way."
             },
             "continuousSecurity": {
                 "title": "Continuous Wide Area Security",
-                "description": "With flight times typically over 40 minutes, our drones can provide persistent aerial monitoring across expansive areas. By using a network of our drones with alternating flight shifts, surveillance can continue uninterrupted for hours or days over multiple square miles. Our drone cameras trailing suspects can maintain visual contact reliably without tiring unlike human eyes. Programmed flight paths allow our drones to perform repetitive monitoring of fences, pipelines, coastlines, and other large assets. Automated flight and computer vision analysis means our drones can operate reliably for long durations without direct operator oversight. Our drones represent a consistent eye in the sky, providing 24/7 observation over key locations that would be unfeasible for manned crews to monitor constantly."
+                "description": "Offering over 40 minutes of flight time, our drones enable persistent, large-scale aerial surveillance. Through networked shifts, they deliver uninterrupted, 24/7 monitoring of expansive areas like borders and infrastructure. They reliably track subjects and patrol programmed routes without fatigue. This automated operation provides a constant, unblinking eye-in-the-sky, offering coverage that is unfeasible for manned teams to maintain."
             },
             "safetyRisk": {
                 "title": "Our Drones Enhance Safety and Reduce Risk",
-                "description": "Our drones implement surveillance of hazardous areas so that staff do not have to personally enter risky situations. Our drones can methodically inspect toxic chemical facilities, mining pits, construction sites, or damaged structures without hazard to human inspectors. Thermal and chemical sensors on our drones also allow them to detect threats like gas leaks from a distance. Our drones provide data to identify dangers before they impact personnel. Monitoring drones from our company flying ahead can alert ground teams to security threats or unsafe conditions. Our drones surveying public events can spot crowd issues and guide officers to respond appropriately. By taking on risky surveillance tasks, our drones enhance safety for security teams and the public while reducing liability. Their data empowers smarter decisions."
+                "description": "Our drones inspect hazardous environments—like chemical sites or damaged structures—keeping personnel safely at a distance. Equipped with thermal and chemical sensors, they detect threats such as gas leaks remotely, alerting teams to dangers ahead of time. They also monitor public events, identifying crowd issues to guide rapid response. By assuming high-risk surveillance, our drones enhance safety, reduce liability, and enable smarter, data‑driven decisions."
             }
         },
         "features": {
@@ -260,19 +260,19 @@
             "title": "Some Areas of Use",
             "borderPatrol": {
                 "title": "Border Patrol",
-                "description": "Drones are extremely useful for monitoring national borders, coastlines, and territorial waters continuously. Their extended flight times allow persistent wide area surveillance to detect illegal crossings, smuggling activity, trespassers, and other threats. Drones can trail suspicious vehicles and boats to guide interceptions by patrol units. Equipped with infrared cameras, drones identify illegal border crossings at night when visibility is limited. They can also carry radars and sensors to detect submarine vessels. For patrolling remote areas like deserts and forests, drones provide consistent surveillance without risking lives of border agents. Their aerial monitoring acts as a powerful border security force multiplier."
+                "description": "Drones conduct continuous surveillance of borders and coastlines, detecting illegal activity day and night with infrared and radar sensors. They track suspicious movements, guiding ground and marine units to interceptions. By monitoring remote areas without risking personnel, they serve as a powerful force multiplier for border security."
             },
             "trafficSurveillance": {
                 "title": "Traffic Surveillance",
-                "description": "Police departments leverage drones for new perspectives on managing traffic, accident scenes and congestion. Aerial views give responding officers key insights into blocking vehicles, debris, damaged roads or unsafe conditions before arriving on scene. Drones can also identify traffic violators like speeding or reckless drivers from above. During high traffic events, drones monitor vehicle flows to optimize signals, adjust lane usage, and prevent congestion buildups proactively. Transportation agencies deploy drones to inspect busy highway overpasses and scan drainage systems along traffic corridors. Drones enable informed traffic management by gathering intelligence human patrols cannot access cost-effectively from ground level."
+                "description": "Police and transportation agencies deploy drones for aerial traffic management and accident analysis. They provide real-time views of roadblocks, hazards, and violators, while optimizing traffic flow during high-volume events. Drones inspect infrastructure like bridges and drainage systems, delivering cost-effective intelligence."
             },
             "emergencyResponse": {
                 "title": "Emergency Response",
-                "description": "In disasters, drones are invaluable first responder tools for damage assessment and locating survivors. Their cameras visually identify hazards like collapsed buildings, flooded areas, and ravines so rescue teams can plan routes accordingly. Thermal imaging detects body heat signatures guiding rescuers to trapped victims rapidly. Police and fire departments also use drones to quickly inspect accident scenes for situational awareness and evidence before sending in personnel. For fires, aerial views of the blaze trajectory and surrounding areas help commanders make strategic decisions. Drones support faster emergency response by providing aerial perspectives and intelligence unmanned responders cannot physically access themselves."
+                "description": "In disaster response, drones serve as vital first responders, conducting aerial damage assessment and identifying hazards for safe route planning. Using thermal imaging, they rapidly detect survivors and provide police and fire teams with immediate situational awareness. By delivering critical intelligence from inaccessible perspectives, drones accelerate decision-making and keep personnel safe."
             },
             "privateSecurity": {
                 "title": "Private Security",
-                "description": "Drones are invaluable tools for private security teams protecting corporate campuses, commercial properties, construction sites, and other private assets. Programmed drone patrols can monitor perimeters, yards, parking areas, fences, and restricted zones persistently. Their aerial vantage covers more area than ground teams with fewer personnel needed. Equipped with night vision and infrared, drones maintain surveillance 24/7 regardless of light conditions. Integrated analytics can detect suspicious activity or trespassing and automatically alert guards. For VIP protection, drones scout ahead on routes or around event venues to identify potential threats and ensure the area is secure. Drones also deter criminal activity and assist investigations by capturing high-quality video evidence if incidents occur."
+                "description": "Drones provide persistent, 24/7 surveillance for private security, monitoring perimeters and large areas more efficiently than ground teams. Equipped with night vision and analytics, they detect intruders and automatically alert personnel, while scouting ahead for VIP protection. This capability deters crime and delivers high-quality video evidence."
             }
         },
         "faq": {
@@ -312,19 +312,19 @@
         "sections": {
             "biometricMonitoring": {
                 "title": "Monitor Biometrics in Real Time",
-                "description": "Our smart vests have integrated sensors that track an array of biometrics like heart rate, breathing rate, body temperature, fatigue levels, and more. Athletes get live data during training and competition streamed right to their phones or tablets. Coaches monitor athletes' biometrics in real time to evaluate performance, prevent overexertion, and track health vitals. With real-time metrics from the smart vest, coaches can optimize training programs and substitution patterns tailored to each athlete's physiological state. Athletes can train more efficiently while avoiding risk of injury or exhaustion. Our vests provide a detailed quantified picture of exertion and recovery during activities for smarter training decisions."
+                "description": "Integrated sensors track heart rate, breathing, body temperature, and fatigue in real time. Athletes receive live data on devices during training. Coaches monitor biometrics to evaluate performance and prevent overexertion. Metrics enable optimized training programs tailored to individual states."
             },
             "workloadInsights": {
                 "title": "Gain Insights on Workload and Impacts",
-                "description": "The micro sensors woven into our smart vests allow accurately measuring the physical workload and impacts athletes experience. By tracking metrics like force expenditure, torque, and g-forces, we quantify the stresses on muscles, joints, and the cardiovascular system. Coaches use workload insights to balance training schedules and intensity. The impact data helps identify movements and techniques placing undue force on the body to optimize form and prevent injury. Athletes can review detailed data after practices and competitions to understand their effort and how to train most effectively. Our smart vests provide robust data for maximizing performance."
+                "description": "Micro sensors measure physical workload and impacts during training. Tracking force, torque, and g-forces quantifies stresses on muscles, joints, and cardiovascular system. Coaches use insights to balance training schedules and intensity. Impact data identifies movements placing undue force."
             },
             "situationalAwareness": {
                 "title": "Enhance Situational Awareness",
-                "description": "With built-in GPS, accelerometers, and a gyroscope, our smart vests track real-time positional movements and orientation. Athletes and coaches gain advanced situational awareness of factors like speed, distance covered, sprints/cuts, and complex multidirectional movements. The movement tracking data allows analyzing game or race strategies and individual biomechanics. Coaches identify strengths to leverage and inefficiencies to refine. For team sports, the vest data provides insights on coordination, spacing, and positional interactions to improve tactical execution. With greater situational awareness, training can be tailored strategically."
+                "description": "Built-in GPS, accelerometers, and gyroscope track real-time movements and multidirectional motion. Athletes and coaches gain awareness of speed, distance, sprints, and movement patterns. Tracking enables analysis of game strategies and biomechanics. Team sports data provides coordination insights."
             },
             "wellnessMonitoring": {
                 "title": "Monitor Wellness for Injury Prevention",
-                "description": "The biometric monitoring capabilities of our smart vests enable earlier detection of potential injuries. Factors like elevated heart rate, decreased heart rate variability, and imbalance in workload can be indicative of developing issues. By tracking wellness markers over time, our vests help identify optimal individual training thresholds to prevent overuse and burnout. The data aids developing personalized recovery and strength training programs. For returning athletes recovering from injuries, our vests provide quantified metrics on their progress and readiness to advance rehabilitation. With deeper insights into athlete wellness, injuries can be avoided proactively."
+                "description": "Biometric monitoring enables earlier injury detection by tracking elevated heart rate, decreased variability, and workload imbalances. Monitoring wellness markers identifies optimal training thresholds to prevent overuse and injury. Data aids in developing recovery plans. Vests track rehabilitation."
             }
         },
         "features": {
@@ -501,19 +501,19 @@
         "sections": {
             "secureConvenient": {
                 "title": "Secure and Convenient Access",
-                "description": "Our access control systems allow employees and authorized visitors to seamlessly enter restricted areas using RFID badges or fingerprint biometrics. Advanced encryption prevents badge spoofing or duplication. The system integrates with existing employee databases for smooth authorization while tightly controlling access. Door sensors detect authorized attempts to enter and automatically unlock, eliminating fumbling with keys or codes. The process is secure yet quick, allowing efficient passage into offices, production facilities, labs, and other sensitive locations. Activity logs provide full auditing and compliance reporting on access."
+                "description": "Employees and authorized visitors enter restricted areas using RFID badges or fingerprint biometrics. Advanced encryption prevents spoofing. Door sensors automatically unlock for authorized access. Activity logs provide full auditing and compliance reporting."
             },
             "versatileIntegration": {
                 "title": "Versatile Integration and Management",
-                "description": "Our access systems are designed for straightforward integration with various door hardware mechanisms like electric strikes and maglocks. The modular components install non-disruptively into your existing infrastructure. Access permissions and schedules can be updated for individuals or departments in real time by administrators through the central software. Robust configuration options allow customizing sensitivity, sensors, and unlock timing. Detailed usage reports and notifications provide insights to refine access policies and identify anomalies for investigation. We make central management and ongoing optimization of your access system simple and efficient."
+                "description": "Seamlessly integrates with door hardware like electric strikes and maglocks. Modular components install non-disruptively. Update permissions and schedules in real time through central software. Detailed reports help refine policies and identify anomalies."
             },
             "flexibleFailsafe": {
                 "title": "Flexible and Failsafe Technology",
-                "description": "While providing automated convenience, our systems retain essential failsafe protections. Authorized staff can still override the system and gain entry using backup keys if needed. The electronics contain battery backups to continue operation during power failures. We offer a choice of RFID or advanced fingerprint biometrics for access verification. RFID badges work through clothing and bags while fingerprint readers identify individuals precisely and prevent lost credential abuse. The right technology can be applied based on your facility's requirements and sensitivity. Our systems provide the optimal balance of security, convenience and adaptability."
+                "description": "Automated convenience with failsafe protections. Backup keys allow manual override. Battery backups ensure operation during power failures. Choose RFID badges or fingerprint biometrics based on your facility's security needs."
             },
             "scalablePlatform": {
                 "title": "Scalable Platform for the Future",
-                "description": "Our access infrastructure integrates smoothly with additional layers of security like video monitoring and intrusion detection if desired. As your organization grows, additional access points, users, and capabilities can be incorporated easily while retaining centralized control. New technologies like facial recognition and mobile credentials can be integrated seamlessly when ready to take advantage of advanced capabilities. We help plan and deploy solutions tailored for your access control needs today and into the future. Our systems provide a foundation to add additional security layers on top."
+                "description": "Integrates with video monitoring and intrusion detection. Easily add access points and users as you grow while maintaining centralized control. Future-ready for facial recognition and mobile credentials when needed."
             }
         },
         "features": {
@@ -573,11 +573,11 @@
         "sections": {
             "dasIntroduction": {
                 "title": "An Introduction to Distributed Acoustic Sensing",
-                "description": "Distributed acoustic sensing (DAS) is an innovative sensing technology that uses fiber optic cables to detect sound and vibration. For traffic monitoring, DAS turns common telecom fiber optic cables installed along roadways into dense arrays of virtual microphones. For traffic monitoring, DAS analyzes acoustic signatures generated by passing vehicles. Factors like vehicle speed, classification, and direction can be derived by the system. Congestion and traffic flow is also assessed by monitoring noise patterns. With comprehensive capabilities for vehicle detection, classification, and flow analysis, DAS fiber sensing unlocks game-changing traffic analytics. Transportation agencies are adopting DAS to revolutionize intelligent transportation systems and traffic management."
+                "description": "Distributed acoustic sensing (DAS) uses fiber optic cables to detect sound and vibration. For traffic monitoring, DAS turns cables into virtual microphones. It analyzes signatures from vehicles to derive speed, classification, and direction. Congestion and flow are assessed by monitoring noise."
             },
             "trafficAnalytics": {
                 "title": "Cutting-Edge Capabilities for Traffic Insights",
-                "description": "DAS systems generate thousands of virtual acoustic sensors along fiber cables. This provides dense, distributed sensing coverage for every meter of roadway - far more than achievable with physical sensors. A single fiber strand can generate up to 50,000 sensing points per kilometer. This virtual sensor array monitors the entire length of a road in great detail. The ultra-dense coverage also provides redundancy. If one virtual sensor is compromised, thousands of others ensure continuity."
+                "description": "DAS systems generate thousands of virtual acoustic sensors along fiber cables, providing dense sensing coverage for every meter of roadway. A single fiber strand generates up to 50,000 sensing points per kilometer. This virtual array monitors entire roads. Ultra-dense coverage ensures redundancy."
             }
         },
         "features": {
@@ -676,27 +676,27 @@
         "sections": {
             "realTimeTracking": {
                 "title": "Real-Time Tracking and Visibility",
-                "description": "Our cargo and parcel management system provides real-time tracking and visibility throughout the entire supply chain. Track shipments from origin to destination with detailed status updates, location information, and delivery confirmations. Receive instant notifications for important events like departures, arrivals, delays, or exceptions. The system integrates with GPS and RFID technologies to provide accurate, up-to-the-minute information about your cargo's location and status. This real-time visibility enables proactive management, allowing you to address issues quickly and keep customers informed about their shipments."
+                "description": "Track shipments from origin to destination with GPS and RFID integration. Get instant notifications for departures, arrivals, delays, or exceptions. Real-time visibility enables proactive management and keeps customers informed about their shipments."
             },
             "centralizedInventory": {
                 "title": "Centralized Inventory",
-                "description": "Manage all your inventory from a single, centralized platform. Our system provides comprehensive inventory management capabilities including stock levels, warehouse locations, item details, and movement history. Track inventory across multiple warehouses and distribution centers in real-time. Automated inventory updates ensure accuracy and reduce manual errors. The centralized system enables efficient stock allocation, prevents overstocking or stockouts, and provides complete visibility into your inventory assets. Generate detailed inventory reports and analytics to optimize stock levels and improve operational efficiency."
+                "description": "Manage inventory across multiple warehouses from a single platform. Track stock levels, locations, and movement history in real-time. Automated updates ensure accuracy, prevent stockouts, and optimize operational efficiency."
             },
             "customsManagement": {
                 "title": "Customs Management",
-                "description": "Streamline customs clearance processes with our integrated customs management module. The system helps manage documentation, declarations, and compliance requirements for international shipments. Automate the preparation of customs forms and declarations, reducing paperwork and processing time. Track customs status and receive alerts for any issues or delays. The system maintains compliance with international trade regulations and helps prevent costly delays or penalties. Integration with customs authorities and brokers enables faster clearance and smoother cross-border operations."
+                "description": "Streamline customs clearance with automated forms and declarations. Track customs status with alerts for issues. Maintain compliance with international regulations and integrate with customs authorities for faster cross-border operations."
             },
             "analyticsReporting": {
                 "title": "Analytics and Reporting",
-                "description": "Gain valuable insights into your logistics operations with comprehensive analytics and reporting tools. Generate detailed reports on shipping performance, delivery times, inventory levels, costs, and customer satisfaction. Customizable dashboards provide real-time visibility into key performance indicators. Analyze trends, identify bottlenecks, and make data-driven decisions to optimize your supply chain. Export reports in various formats for sharing with stakeholders. Advanced analytics help predict demand, optimize routes, reduce costs, and improve overall operational efficiency."
+                "description": "Generate detailed reports on shipping performance, delivery times, inventory, and costs. Customizable dashboards display key metrics. Analyze trends, identify bottlenecks, and make data-driven decisions to optimize your supply chain."
             },
             "security": {
                 "title": "Security",
-                "description": "Protect your cargo and sensitive information with enterprise-grade security features. The system includes access controls, encryption, audit trails, and compliance with industry security standards. Secure data transmission and storage ensure that your shipment information remains confidential. Role-based access controls allow you to manage who can view or modify different types of information. Comprehensive audit logs track all system activities for security and compliance purposes. Regular security updates and monitoring help protect against threats and ensure the integrity of your logistics data."
+                "description": "Enterprise-grade security with access controls, encryption, and audit trails. Role-based permissions manage information access. Comprehensive logs track all activities. Regular updates protect against threats and ensure data integrity."
             },
             "supportTraining": {
                 "title": "Support and Training",
-                "description": "We provide comprehensive support and training to ensure your team can effectively use the cargo and parcel management system. Our support team is available to assist with setup, configuration, and ongoing operations. Training programs cover system features, best practices, and troubleshooting. Detailed documentation and video tutorials help users learn at their own pace. Regular updates and new feature announcements keep you informed about system improvements. Our commitment to customer success ensures you get the most value from your logistics management solution."
+                "description": "Comprehensive support for setup, configuration, and operations. Training programs cover features and best practices. Detailed documentation and video tutorials enable self-paced learning. Regular updates keep you informed of improvements."
             }
         },
         "features": {
@@ -937,27 +937,27 @@
         "sections": {
             "employeeManagement": {
                 "title": "Comprehensive Employee Management",
-                "description": "Manage your entire workforce from a single, centralized platform. Our system provides complete employee profiles with personal information, job details, employment history, documents, and organizational hierarchy. Track employee data including contact information, emergency contacts, qualifications, certifications, and performance records. The system supports multiple departments, roles, and organizational structures. Automated workflows streamline onboarding, transfers, promotions, and offboarding processes. Generate employee directories, organizational charts, and detailed reports to maintain complete visibility into your workforce."
+                "description": "Centralized workforce management with complete employee profiles, organizational hierarchy, and automated workflows for onboarding, transfers, and offboarding. Track contact info, qualifications, and performance records across all departments."
             },
             "attendanceTracking": {
                 "title": "Advanced Attendance Tracking",
-                "description": "Monitor employee attendance with precision using multiple tracking methods including biometric devices, mobile check-ins, and web-based time clocks. Real-time attendance data provides instant visibility into who is present, late, absent, or on leave. Automated attendance calculations reduce manual errors and administrative overhead. The system supports flexible work schedules, shift management, overtime tracking, and break time monitoring. Generate comprehensive attendance reports with detailed analytics on punctuality, absenteeism patterns, and attendance trends. Integration with payroll systems ensures accurate time-based compensation calculations."
+                "description": "Real-time attendance monitoring via biometric devices, mobile check-ins, and web clocks. Supports flexible schedules, shift management, and overtime tracking. Automated reports and payroll integration ensure accurate compensation."
             },
             "leaveManagement": {
                 "title": "Streamlined Leave Management",
-                "description": "Simplify leave request and approval workflows with our automated leave management system. Employees can submit leave requests through self-service portals, and managers can approve or reject requests with a single click. The system tracks various leave types including annual leave, sick leave, personal days, and special leave categories. Automated leave balance calculations ensure accurate tracking of accrued and used leave. Calendar views provide visual representation of team availability and leave schedules. Notifications and reminders keep all stakeholders informed about leave status and approvals. Integration with attendance systems ensures seamless coordination between leave and attendance records."
+                "description": "Automated leave request and approval workflows with self-service portals. Track multiple leave types, automated balance calculations, calendar views, and notifications. Seamlessly integrates with attendance systems."
             },
             "payrollProcessing": {
                 "title": "Automated Payroll Processing",
-                "description": "Streamline payroll operations with automated calculation and processing capabilities. The system integrates attendance, leave, and performance data to calculate accurate compensation including base salary, overtime, bonuses, allowances, and deductions. Support for multiple pay structures, tax calculations, and compliance requirements ensures accurate payroll processing. Automated payroll runs reduce manual effort and minimize errors. Generate payslips, tax documents, and payroll reports automatically. The system maintains complete audit trails for all payroll transactions. Integration with banking systems enables direct deposit and automated payment processing. Comprehensive reporting provides insights into payroll costs, trends, and compliance metrics."
+                "description": "Automated payroll with integrated attendance, leave, and performance data. Calculates salary, overtime, bonuses, deductions, and taxes. Direct deposit, complete audit trails, and comprehensive cost reporting included."
             },
             "performanceManagement": {
                 "title": "Performance Management & Analytics",
-                "description": "Enable data-driven performance management with comprehensive analytics and reporting tools. Track employee performance metrics, goals, and key performance indicators (KPIs). Conduct regular performance reviews with structured evaluation forms and feedback mechanisms. The system supports 360-degree feedback, peer reviews, and manager assessments. Performance data helps identify top performers, training needs, and areas for improvement. Generate performance reports and analytics to support talent management decisions. Integration with learning management systems enables targeted training and development programs. Performance dashboards provide real-time visibility into individual and team performance metrics."
+                "description": "Data-driven performance tracking with KPIs, structured reviews, and 360-degree feedback. Identify top performers and training needs. Real-time dashboards and integration with learning management systems."
             },
             "complianceReporting": {
                 "title": "Compliance & Reporting",
-                "description": "Ensure regulatory compliance with built-in compliance management and reporting capabilities. The system helps maintain compliance with labor laws, employment regulations, and industry-specific requirements. Automated compliance checks and alerts notify administrators of potential issues. Generate compliance reports for audits and regulatory submissions. Maintain complete audit trails for all personnel actions and changes. Data retention policies ensure proper handling of employee information according to legal requirements. Role-based access controls protect sensitive employee data while ensuring authorized personnel have necessary access. Regular security updates and monitoring protect against data breaches and unauthorized access."
+                "description": "Maintain regulatory compliance with automated checks, audit trails, and compliance reports. Role-based access controls protect employee data. Supports labor laws, employment regulations, and industry requirements."
             }
         },
         "features": {
@@ -1024,19 +1024,19 @@
         "sections": {
             "secureAccess": {
                 "title": "Secure and Controlled Access",
-                "description": "Our turnstile gate systems provide a physical barrier that ensures only authorized individuals can access restricted areas. Integrated with RFID, biometric, or card-based access control systems, the gates verify credentials before allowing passage. The robust construction and tamper-resistant design prevent unauthorized entry attempts while maintaining a professional appearance. Whether deployed at office entrances, event venues, or secure facilities, our turnstile gates offer reliable access control that protects your assets and personnel."
+                "description": "Physical barrier with RFID, biometric, or card-based access control. Tamper-resistant design verifies credentials before passage. Ideal for offices, events, and secure facilities to protect assets and personnel."
             },
             "highTrafficFlow": {
                 "title": "Optimized for High Traffic Flow",
-                "description": "Designed to handle high volumes of foot traffic efficiently, our turnstile gates process authorized entries quickly without creating bottlenecks. The smooth operation and fast response times ensure minimal waiting, making them ideal for busy entrances during peak hours. Advanced sensors detect valid access attempts and trigger immediate gate release, while anti-tailgating features prevent unauthorized individuals from following authorized personnel. The system maintains security standards even during rush periods, ensuring controlled access without compromising convenience."
+                "description": "Efficiently handles high volumes with fast response times and minimal waiting. Advanced sensors enable immediate gate release while anti-tailgating features prevent unauthorized following during peak hours."
             },
             "versatileIntegration": {
                 "title": "Versatile Integration Capabilities",
-                "description": "Our turnstile gate systems integrate seamlessly with various access control technologies including RFID card readers, biometric scanners, mobile credential systems, and visitor management platforms. The modular design allows for easy integration with existing security infrastructure and building management systems. Administrators can configure access rules, schedules, and permissions through centralized software, enabling flexible management of entry policies. Integration with video surveillance and alarm systems provides comprehensive security coverage, creating a unified access control solution."
+                "description": "Seamlessly integrates with RFID, biometric scanners, mobile credentials, and visitor management. Modular design connects with security infrastructure, video surveillance, and alarm systems via centralized software."
             },
             "durableReliable": {
                 "title": "Durable and Reliable Operation",
-                "description": "Built to withstand continuous use in demanding environments, our turnstile gates feature robust construction with high-quality materials and components. The systems are designed for 24/7 operation with minimal maintenance requirements. Weather-resistant models are available for outdoor installations, ensuring reliable performance in various environmental conditions. Emergency release mechanisms allow quick evacuation during emergencies while maintaining security during normal operations. The durable design ensures long-term reliability and cost-effective operation."
+                "description": "Robust construction for 24/7 operation with minimal maintenance. Weather-resistant models available for outdoor use. Emergency release mechanisms ensure quick evacuation while maintaining security."
             }
         },
         "features": {

@@ -29,35 +29,35 @@
         "images": {
             "drone": {
                 "title": "Drone",
-                "description": "Nos drones sont équipés de fonctionnalités de pointe telles que des caméras haute définition, l'imagerie thermique et une variété de capteurs, permettant une patrouille fluide des zones depuis des points de vue aériens optimaux. Ces drones étendent la surveillance même aux endroits les plus éloignés, dangereux ou autrement inaccessibles, le tout sans mettre en danger les opérateurs humains."
+                "description": "Drones de surveillance aérienne avancés"
             },
             "robot": {
                 "title": "Robot",
-                "description": "Nos robots sont équipés d'une gamme de capteurs et technologies avancés, notamment le suivi GPS, la surveillance de la fréquence cardiaque, les capteurs de mouvement, et plus encore. Cette intégration de technologie avec diffusion de données en temps réel directement vers un tableau de bord permet aux robots d'obtenir des informations précieuses sur leur environnement, de suivre leurs progrès et d'identifier les domaines d'amélioration."
+                "description": "Robots autonomes de surveillance intelligents"
             },
-            "carGPSTracker": {
-                "title": "Traceur GPS pour Voiture",
-                "description": "Notre traceur GPS pour voiture est un moyen sûr et pratique de suivre votre voiture. Il vous permet de connaître l'emplacement de votre voiture à tout moment, ce qui en fait un excellent moyen de protéger vos actifs. Il vous permet également de connaître la vitesse de votre voiture, la direction dans laquelle elle se déplace et l'altitude à laquelle elle se trouve."
+            "gpsTracker": {
+                "title": "Tracker GPS",
+                "description": "Système de suivi temps réel"
             },
             "smartAthleteVest": {
                 "title": "Gilet Intelligent pour Athlètes",
-                "description": "Nos gilets intelligents pour athlètes sont équipés d'une gamme de capteurs et technologies avancés, notamment le suivi GPS, la surveillance de la fréquence cardiaque, les capteurs de mouvement, et plus encore. Cette intégration de technologie avec diffusion de données en temps réel directement vers un tableau de bord permet aux athlètes d'obtenir des informations précieuses sur leurs entraînements, de suivre leurs progrès et d'identifier les domaines d'amélioration."
+                "description": "Vêtements de monitoring performance"
             },
             "wirelessTechnologyPayment": {
                 "title": "Paiement par Technologie Sans Fil",
-                "description": "Notre système de paiement par technologie sans fil est un moyen sûr et pratique de payer des biens et services. Il permet aux clients de payer leurs achats sans avoir besoin de monnaie physique ou de cartes, ce qui en fait un moyen rapide et facile de payer."
+                "description": "Solutions de paiement sans contact"
             },
             "turnstileGate": {
                 "title": "Portillon",
-                "description": "Notre portillon est un moyen sûr et pratique de contrôler l'accès à un local. Il permet uniquement au personnel autorisé d'entrer dans les locaux, ce qui en fait un excellent moyen de protéger vos actifs."
+                "description": "Barrières de contrôle d'accès sécurisé"
             },
             "accessControlSystem": {
                 "title": "Système de Contrôle d'Accès",
-                "description": "Notre système de contrôle d'accès est un moyen sûr et pratique de contrôler l'accès à un local. Il permet uniquement au personnel autorisé d'entrer dans les locaux, ce qui en fait un excellent moyen de protéger vos actifs."
+                "description": "Gestion de sécurité avancée"
             },
             "smartRCCar": {
                 "title": "Voiture RC Intelligente",
-                "description": "Notre voiture RC intelligente est un moyen sûr et pratique de contrôler l'accès à un local. Il permet uniquement au personnel autorisé d'entrer dans les locaux, ce qui en fait un excellent moyen de protéger vos actifs."
+                "description": "Véhicules télécommandés intelligents"
             }
         }
     },
@@ -398,13 +398,13 @@
             "title": "Membres Clés",
             "subtitle": "Rencontrez les talents qui propulsent l'innovation chez Light Brain",
             "member1": {
-                "name": "John Doe",
-                "role": "Directeur Général",
+                "name": "Ava Ava Lionel",
+                "role": "Membre Associé",
                 "description": "Passionné par la technologie et l'innovation, apportant de nouvelles perspectives à notre équipe."
             },
             "member2": {
-                "name": "Jane Smith",
-                "role": "Directeur Technique",
+                "name": "Blessing Onuoha",
+                "role": "Chef de Projet",
                 "description": "Experte en coordination de projets complexes et en assurance de livraison transparente de solutions."
             },
             "member3": {
