@@ -10,13 +10,7 @@ export function CTASection() {
     const router = useRouter();
 
     const scrollToContact = () => {
-        router.push('/');
-        setTimeout(() => {
-            const element = document.querySelector('#contact');
-            if (element) {
-                element.scrollIntoView({ behavior: 'smooth', block: 'start' });
-            }
-        }, 100);
+        router.push('/#contact');
     };
 
     return (

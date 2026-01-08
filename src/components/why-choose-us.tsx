@@ -42,13 +42,7 @@ export function WhyChooseUs() {
                         className='relative'
                     >
                         <div className='aspect-square bg-gradient-to-br from-primary/20 to-primary/5 rounded-2xl p-8 flex items-center justify-center'>
-                            <Image
-                                src='/black-person-working-on-robot.jpeg'
-                                alt='Why Choose Us'
-                                width={500}
-                                height={500}
-                                className='w-full h-full object-cover rounded-2xl'
-                            />
+                            <Image src='/why-choose.png' alt='Why Choose Us' width={500} height={500} className='w-full h-full object-cover rounded-2xl' />
                         </div>
                     </motion.div>
                 </div>
