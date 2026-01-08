@@ -75,7 +75,7 @@ export function ContactInfo() {
                     <h3 className='text-2xl sm:text-3xl font-bold text-white mb-6 text-center'>{t('info.findUs')}</h3>
                     <div className='rounded-xl overflow-hidden shadow-2xl aspect-video'>
                         <iframe
-                            src='https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1sAssociation+sportive+du+Quartier+Fouda,+1234,+Yaound%C3%A9,+Cameroon!6i14!3m1!1sen!5m1!1sen'
+                            src='https://www.google.com/maps/embed/v1/place?key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8&q=Rd+1299,+Yaoundé,+Cameroon'
                             width='100%'
                             height='100%'
                             style={{ border: 0 }}

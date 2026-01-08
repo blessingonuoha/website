@@ -7,27 +7,6 @@ import { StyledCard } from '@/components/ui/styled-card';
 import { Link } from '@/i18n/routing';
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel';
 
-const containerVariants = {
-    hidden: { opacity: 0 },
-    visible: {
-        opacity: 1,
-        transition: {
-            staggerChildren: 0.2,
-        },
-    },
-};
-
-const itemVariants = {
-    hidden: { opacity: 0, y: 30 },
-    visible: {
-        opacity: 1,
-        y: 0,
-        transition: {
-            duration: 0.6,
-        },
-    },
-};
-
 export function TechnologySection() {
     const t = useTranslations('Technology');
 
@@ -89,19 +68,7 @@ export function TechnologySection() {
                 </motion.div>
 
                 {/* Carousel for All Screen Sizes */}
-                <Carousel
-                    // opts={{
-                    //     align: 'start',
-                    //     loop: true,
-                    // }}
-                    // plugins={[
-                    //     Autoplay({
-                    //         delay: 3000,
-                    //         stopOnInteraction: true,
-                    //     }),
-                    // ]}
-                    className='w-full'
-                >
+                <Carousel className='w-full'>
                     <CarouselContent>
                         {technologies.map((tech) => (
                             <CarouselItem key={tech.id} className='md:basis-1/2 lg:basis-1/3 xl:basis-1/4'>
