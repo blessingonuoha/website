@@ -88,7 +88,7 @@ export function SmartVestFeatures() {
                     ))}
                 </motion.div>
             </SectionComponent>
-            <SectionComponent>
+            <SectionComponent imgSrc='/product-images/SMVI2.png'>
                 <motion.div
                     initial={{ opacity: 0, y: 30 }}
                     whileInView={{ opacity: 1, y: 0 }}

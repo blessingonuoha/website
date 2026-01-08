@@ -91,7 +91,7 @@ export function DronesFeatures() {
 
                 {/* Key Features */}
             </SectionComponent>
-            <SectionComponent>
+            <SectionComponent imgSrc='/product-images/drone1.jpg'>
                 <motion.div
                     initial={{ opacity: 0, y: 30 }}
                     whileInView={{ opacity: 1, y: 0 }}

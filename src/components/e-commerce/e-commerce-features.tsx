@@ -108,7 +108,7 @@ export function ECommerceFeatures() {
                     ))}
                 </motion.div>
             </SectionComponent>
-            <SectionComponent>
+            <SectionComponent imgSrc='/ecommerce-feature.jpg'>
                 <motion.div
                     initial={{ opacity: 0, y: 30 }}
                     whileInView={{ opacity: 1, y: 0 }}
@@ -116,7 +116,7 @@ export function ECommerceFeatures() {
                     transition={{ duration: 0.6 }}
                     className='text-center mb-12'
                 >
-                    <h2 className='text-3xl sm:text-4xl lg:text-5xl font-bold mb-4 text-white'>{t('features.title')}</h2>
+                    <h2 className='text-3xl sm:text-4xl lg:text-5xl font-bold mb-4 text-black'>{t('features.title')}</h2>
                 </motion.div>
                 <div className='relative overflow-hidden rounded-lg'>
                     <motion.div

@@ -108,7 +108,7 @@ export function MobileMoneyFeatures() {
                     ))}
                 </motion.div>
             </SectionComponent>
-            <SectionComponent>
+            <SectionComponent imgSrc='/mobile-money-feature.jpg'>
                 <motion.div
                     initial={{ opacity: 0, y: 30 }}
                     whileInView={{ opacity: 1, y: 0 }}

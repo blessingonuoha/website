@@ -63,6 +63,29 @@ export function ContactInfo() {
                         );
                     })}
                 </div>
+
+                {/* Google Map Section */}
+                <motion.div
+                    initial={{ opacity: 0, y: 30 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ duration: 0.6, delay: 0.3 }}
+                    className='mt-16 max-w-4xl mx-auto'
+                >
+                    <h3 className='text-2xl sm:text-3xl font-bold text-white mb-6 text-center'>{t('info.findUs')}</h3>
+                    <div className='rounded-xl overflow-hidden shadow-2xl aspect-video'>
+                        <iframe
+                            src='https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1sAssociation+sportive+du+Quartier+Fouda,+1234,+Yaound%C3%A9,+Cameroon!6i14!3m1!1sen!5m1!1sen'
+                            width='100%'
+                            height='100%'
+                            style={{ border: 0 }}
+                            allowFullScreen
+                            loading='lazy'
+                            referrerPolicy='no-referrer-when-downgrade'
+                            title='Office Location - Rd 1299, Yaoundé, Cameroon'
+                        />
+                    </div>
+                </motion.div>
             </div>
         </section>
     );

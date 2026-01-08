@@ -108,7 +108,7 @@ export function StaffManagementFeatures() {
                     ))}
                 </motion.div>
             </SectionComponent>
-            <SectionComponent>
+            <SectionComponent imgSrc='/staff-feature.jpg'>
                 <motion.div
                     initial={{ opacity: 0, y: 30 }}
                     whileInView={{ opacity: 1, y: 0 }}

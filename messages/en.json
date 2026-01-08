@@ -182,7 +182,8 @@
             "workingHours": "Working Hours",
             "hours": "Monday - Friday: 8.30am - 4.30pm",
             "closed": "Closed weekends",
-            "email": "sales@lightbraincm.com"
+            "email": "sales@lightbraincm.com",
+            "findUs": "Location of Our Office"
         },
         "conversation": {
             "title": "Let's Start a Conversation",
@@ -404,8 +405,8 @@
             },
             "member2": {
                 "name": "Blessing Onuoha",
-                "role": "Project Manager",
-                "description": "Expert in coordinating complex projects and ensuring seamless delivery of solutions."
+                "role": "Project Manager & Software Developer",
+                "description": "Expert in building customized software and coordinating complex projects and ensuring seamless delivery of solutions."
             },
             "member3": {
                 "name": "Michael Johnson",

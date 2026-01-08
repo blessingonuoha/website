@@ -12,7 +12,7 @@ export function SmartVestHero() {
         <section className='relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-background via-background to-muted/20 pt-20'>
             <div className='absolute inset-0 z-0'>
                 <div className='absolute inset-0 bg-gradient-to-b from-primary/20 via-transparent to-background' />
-                <Image src='/smart-vest-hero(1).jpeg' alt='Smart Vest Hero Background' fill className='object-cover' priority />
+                <Image src='/product-images/SMVI1.png' alt='Smart Vest Hero Background' fill className='object-cover' priority />
             </div>
 
             <div className='container mx-auto px-4 sm:px-6 lg:px-8 relative z-10'>
@@ -34,14 +34,14 @@ export function SmartVestHero() {
                         transition={{ duration: 0.8, delay: 0.2 }}
                         className='text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight'
                     >
-                        <span className='text-gray-500'>{t('hero.title')}</span>
+                        <span className='text-white'>{t('hero.title')}</span>
                     </motion.h1>
 
                     <motion.p
                         initial={{ opacity: 0, y: 30 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.8, delay: 0.4 }}
-                        className='text-lg sm:text-xl md:text-2xl text-gray-500 max-w-3xl mx-auto leading-relaxed'
+                        className='text-lg sm:text-xl md:text-2xl text-white max-w-3xl mx-auto leading-relaxed'
                     >
                         {t('hero.description')}
                     </motion.p>

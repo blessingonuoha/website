@@ -88,7 +88,7 @@ export function TurnstileGateFeatures() {
                     ))}
                 </motion.div>
             </SectionComponent>
-            <SectionComponent>
+            <SectionComponent imgSrc='/product-images/turnstile-gate2.jpg'>
                 <motion.div
                     initial={{ opacity: 0, y: 30 }}
                     whileInView={{ opacity: 1, y: 0 }}
