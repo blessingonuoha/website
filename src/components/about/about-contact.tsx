@@ -65,7 +65,7 @@ export function AboutContact() {
                 >
                     <p className='text-lg text-white/80 mb-6'>{t('contact.description')}</p>
                     <div className='flex flex-col sm:flex-row items-center justify-center gap-4'>
-                        <a href='tel:+237675840531' className='text-xl font-semibold text-white hover:text-white/80 transition-colors'>
+                        <a href='tel:+234 816 843 4225' className='text-xl font-semibold text-white hover:text-white/80 transition-colors'>
                             {t('contact.phone')}
                         </a>
                         <span className='text-white/80 hidden sm:inline'>|</span>

@@ -12,7 +12,7 @@ export function AccessControlHero() {
         <section className='relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-background via-background to-muted/20 pt-20'>
             <div className='absolute inset-0 z-0'>
                 <div className='absolute inset-0 bg-gradient-to-b from-primary/20 via-transparent to-background' />
-                <Image src='/product-images/access-control2.jpg' alt='Access Control Hero Background' fill className='object-cover' priority />
+                <Image src='/access-features-bg.jpg' alt='Access Control Hero Background' fill className='object-cover' priority />
             </div>
 
             <div className='container mx-auto px-4 sm:px-6 lg:px-8 relative z-10'>

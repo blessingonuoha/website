@@ -25,11 +25,11 @@ export function ContactConversation() {
                             <p className='text-lg font-semibold text-white'>{t('conversation.expertSupport')}</p>
                             <br />
                             <a
-                                href='tel:+237675840531'
+                                href='tel:+2348168434225'
                                 className='flex items-center justify-center gap-2 text-white hover:text-white/80 transition-colors font-semibold text-center'
                             >
                                 <Phone className='h-5 w-5' />
-                                <span>+237 675840531</span>
+                                <span>+234 816 843 4225</span>
                             </a>
                         </div>
                         <p className='text-white/80'>{t('conversation.quickResponse')}</p>

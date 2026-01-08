@@ -135,11 +135,11 @@ export function Footer() {
                             <div className='flex items-center space-x-3'>
                                 <Phone className='h-5 w-5 text-white flex-shrink-0' />
                                 <div className='flex flex-col space-y-1'>
-                                    <a href='tel:+237675840531' className='text-white hover:text-white/80 transition-colors'>
-                                        +237 675840531
+                                    <a href='tel:+2348168434225' className='text-white hover:text-white/80 transition-colors'>
+                                        +234 816 843 4225
                                     </a>
                                     <a href='tel:+237673352736' className='text-white hover:text-white/80 transition-colors'>
-                                        +237 673352736
+                                        +237 673 352 736
                                     </a>
                                 </div>
                             </div>

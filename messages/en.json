@@ -175,10 +175,10 @@
         },
         "info": {
             "title": "We Are Here",
-            "address": "Association sportive du Quartier Fouda, 1234, Yaoundé, Cameroon",
+            "address": "Rd 1299, Yaoundé, Cameroon",
             "callUs": "Call Us",
-            "phone1": "+237 675840531",
-            "phone2": "+237 673352736",
+            "phone1": "+234 816 843 4225",
+            "phone2": "+237 673 352 736",
             "workingHours": "Working Hours",
             "hours": "Monday - Friday: 8.30am - 4.30pm",
             "closed": "Closed weekends",
@@ -210,7 +210,7 @@
         "eCommerce": "E-Commerce",
         "mobileMoney": "Mobile Money",
         "staffPersonnelManagement": "Staff & Personnel Management",
-        "address": "Association sportive du Quartier Fouda, 1234, Yaoundé, Cameroon",
+        "address": "Rd 1299, Yaoundé, Cameroon",
         "rights": "All rights reserved."
     },
     "DronesPage": {
@@ -422,14 +422,14 @@
             "title": "Contact Us",
             "subtitle": "We are here to help - let us know how we can assist you!",
             "description": "Our experts are standing by to provide solutions and answer any questions you may have. Reach out and we'll respond quickly.",
-            "phone": "+237 675840531",
+            "phone": "+234 816 843 4225",
             "weAreHere": {
                 "title": "We Are Here",
-                "content": "Association sportive du Quartier Fouda,\n1234, Yaoundé, Cameroon"
+                "content": "Rd 1299, Yaoundé, Cameroon"
             },
             "callUs": {
                 "title": "Call Us",
-                "content": "Phone: +237 675840531\nPhone: +237 673352736"
+                "content": "Phone: +234 816 843 4225\nPhone: +237 673 352 736"
             },
             "workingHours": {
                 "title": "Working Hours",

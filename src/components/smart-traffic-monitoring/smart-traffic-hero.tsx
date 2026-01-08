@@ -11,7 +11,7 @@ export function SmartTrafficHero() {
     return (
         <section className='relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-background via-background to-muted/20 pt-20'>
             <div className='absolute inset-0 z-0'>
-                <Image src='/gps-system-smart-car.jpg' alt='Smart Traffic Monitoring Background' fill className='object-cover' priority />
+                <Image src='/das.jpeg' alt='Smart Traffic Monitoring Background' fill className='object-cover' priority />
                 <div className='absolute inset-0 bg-black/50' />
             </div>
 

@@ -20,10 +20,10 @@ export function ContactInfo() {
             title: t('info.callUs'),
             content: (
                 <div className='flex flex-col space-y-1'>
-                    <a href='tel:+237675840531' className='text-white/80 hover:text-white transition-colors'>
+                    <a href='tel:+234 816 843 4225' className='text-white/80 hover:text-white transition-colors'>
                         {t('info.phone1')}
                     </a>
-                    <a href='tel:+237673352736' className='text-white/80 hover:text-white transition-colors'>
+                    <a href='tel:+237 673 352 736' className='text-white/80 hover:text-white transition-colors'>
                         {t('info.phone2')}
                     </a>
                 </div>
