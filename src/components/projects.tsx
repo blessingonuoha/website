@@ -14,18 +14,21 @@ export function Projects() {
             icon: Car,
             title: t('smartDriving.title'),
             description: t('smartDriving.description'),
+            image: '/smart-driving.jpg',
         },
         {
             id: 'smart-rc-car',
             icon: CarFront,
             title: t('smartRcCar.title'),
             description: t('smartRcCar.description'),
+            image: '/product-images/robot-style-car-with-joystick.jpg',
         },
         {
             id: 'smart-home',
             icon: Home,
             title: t('smartHome.title'),
             description: t('smartHome.description'),
+            image: '/smart-home.jpg',
         },
     ];
 
@@ -53,7 +56,13 @@ export function Projects() {
                                 viewport={{ once: true }}
                                 transition={{ duration: 0.6, delay: index * 0.1 }}
                             >
-                                <StyledCard icon={project.icon} title={project.title} description={project.description} />
+                                <StyledCard
+                                    className='pt-0!'
+                                    icon={project.icon}
+                                    title={project.title}
+                                    description={project.description}
+                                    imageSrc={project.image}
+                                />
                             </motion.div>
                         );
                     })}

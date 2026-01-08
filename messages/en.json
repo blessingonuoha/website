@@ -79,6 +79,10 @@
         "smartTrafficMonitoring": {
             "title": "Smart Traffic Monitoring",
             "description": "Experience the future of traffic management with our DAS Smart Traffic Monitoring System. Seamlessly integrated and highly responsive, it optimizes traffic flow, reduces congestion, and enhances urban mobility. Our DAS smart traffic monitoring system utilizes fiber optic cables installed along roadways, transforming them into intelligent sensors."
+        },
+        "turnstileGate": {
+            "title": "Turnstile Gate",
+            "description": "Control pedestrian access with our advanced turnstile gate systems. Featuring multi-technology access control, anti-tailgating detection, and seamless integration capabilities, our turnstile gates provide robust security while maintaining smooth traffic flow in high-security environments."
         }
     },
     "Software": {

@@ -5,6 +5,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { useTranslations } from 'next-intl';
 import { Package, ShoppingCart, Wallet, Users } from 'lucide-react';
 import { SectionBackground } from '@/components/ui/section-background';
+import { Link } from '@/i18n/routing';
 
 export function SoftwareSection() {
     const t = useTranslations('Software');
@@ -15,24 +16,32 @@ export function SoftwareSection() {
             icon: Package,
             title: t('cargoParcelManagement.title'),
             description: t('cargoParcelManagement.description'),
+            image: '/cargo-hero1.jpg',
+            link: '/cargo-management',
         },
         {
             id: 'ecommerce',
             icon: ShoppingCart,
             title: t('eCommerce.title'),
             description: t('eCommerce.description'),
+            bgImg: '/ecommerce-feature.jpg',
+            link: '/e-commerce',
         },
         {
             id: 'mobile-money',
             icon: Wallet,
             title: t('mobileMoney.title'),
             description: t('mobileMoney.description'),
+            bgImg: '/mobile-money-feature.jpg',
+            link: '/mobile-money',
         },
         {
             id: 'staff-management',
             icon: Users,
             title: t('staffPersonnelManagement.title'),
             description: t('staffPersonnelManagement.description'),
+            bgImg: '/staff-feature.jpg',
+            link: '/staff-management',
         },
     ];
 
@@ -64,17 +73,27 @@ export function SoftwareSection() {
                                 viewport={{ once: true }}
                                 transition={{ duration: 0.6, delay: index * 0.1 }}
                             >
-                                <Card className='h-full hover:shadow-lg transition-all duration-300 border border-white/10 bg-white/5 backdrop-blur-md hover:bg-white/10 hover:border-white/20'>
-                                    <CardHeader>
-                                        <div className='p-3 bg-white/5 backdrop-blur-sm border border-white/10 rounded-lg w-fit mb-4'>
-                                            <Icon className='h-8 w-8 text-white' />
-                                        </div>
-                                        <CardTitle className='text-xl text-white'>{solution.title}</CardTitle>
-                                    </CardHeader>
-                                    <CardContent>
-                                        <CardDescription className='text-sm leading-relaxed text-gray-300'>{solution.description}</CardDescription>
-                                    </CardContent>
-                                </Card>
+                                <Link href={solution.link} className='block h-full'>
+                                    <Card
+                                        className='h-full border-0 overflow-hidden relative group cursor-pointer'
+                                        style={{
+                                            backgroundImage: `url(${solution.image || solution.bgImg})`,
+                                            backgroundSize: 'cover',
+                                            backgroundPosition: 'center',
+                                        }}
+                                    >
+                                        <div className='absolute inset-0 bg-black/60 group-hover:bg-black/50 transition-colors duration-300' />
+                                        <CardHeader className='relative z-10'>
+                                            <div className='p-3 bg-white/10 backdrop-blur-sm border border-white/20 rounded-lg w-fit mb-4'>
+                                                <Icon className='h-8 w-8 text-white' />
+                                            </div>
+                                            <CardTitle className='text-xl text-white'>{solution.title}</CardTitle>
+                                        </CardHeader>
+                                        <CardContent className='relative z-10'>
+                                            <CardDescription className='text-sm leading-relaxed text-gray-200'>{solution.description}</CardDescription>
+                                        </CardContent>
+                                    </Card>
+                                </Link>
                             </motion.div>
                         );
                     })}

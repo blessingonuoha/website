@@ -2,8 +2,10 @@
 
 import { motion } from 'framer-motion';
 import { useTranslations } from 'next-intl';
-import { Drone, Shirt, Shield, TrafficCone } from 'lucide-react';
+import { Drone, Shirt, Shield, TrafficCone, DoorOpen } from 'lucide-react';
 import { StyledCard } from '@/components/ui/styled-card';
+import { Link } from '@/i18n/routing';
+import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel';
 
 const containerVariants = {
     hidden: { opacity: 0 },
@@ -35,28 +37,40 @@ export function TechnologySection() {
             icon: Drone,
             title: t('surveillanceDrones.title'),
             description: t('surveillanceDrones.description'),
-            image: '/product-images/drone1.jpg',
+            image: '/drone-680x669.jpg',
+            link: '/drones',
         },
         {
             id: 'smart-athlete-vest',
             icon: Shirt,
             title: t('smartAthleteVest.title'),
             description: t('smartAthleteVest.description'),
-            image: '/product-images/smart-athlete-vest.jpg',
+            image: '/smart-vest-1.jpg',
+            link: '/smart-vest',
         },
         {
             id: 'access-control',
             icon: Shield,
             title: t('accessControl.title'),
             description: t('accessControl.description'),
-            image: '/product-images/access-control.jpg',
+            image: '/access-680x669.jpg',
+            link: '/access-control',
         },
         {
             id: 'smart-traffic-monitoring',
             icon: TrafficCone,
             title: t('smartTrafficMonitoring.title'),
             description: t('smartTrafficMonitoring.description'),
-            image: '/product-images/smart-traffic-monitoring.jpg',
+            image: '/traffic-monitoring-680x669.jpg',
+            link: '/smart-traffic-monitoring',
+        },
+        {
+            id: 'turnstile-gate',
+            icon: DoorOpen,
+            title: t('turnstileGate.title'),
+            description: t('turnstileGate.description'),
+            image: '/product-images/turnstile-gate1.jpg',
+            link: '/turnstile-gate',
         },
     ];
 
@@ -74,27 +88,46 @@ export function TechnologySection() {
                     <p className='text-lg text-white/80 max-w-2xl mx-auto'>{t('subtitle')}</p>
                 </motion.div>
 
-                <motion.div
-                    variants={containerVariants}
-                    initial='hidden'
-                    whileInView='visible'
-                    viewport={{ once: true }}
-                    className='grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-10'
+                {/* Carousel for All Screen Sizes */}
+                <Carousel
+                    // opts={{
+                    //     align: 'start',
+                    //     loop: true,
+                    // }}
+                    // plugins={[
+                    //     Autoplay({
+                    //         delay: 3000,
+                    //         stopOnInteraction: true,
+                    //     }),
+                    // ]}
+                    className='w-full'
                 >
-                    {technologies.map((tech, index) => {
-                        return (
-                            <motion.div
-                                key={tech.id}
-                                variants={itemVariants}
-                                whileHover={{ y: -8, scale: 1.02 }}
-                                transition={{ duration: 0.3, ease: 'easeOut' }}
-                                className='perspective-1000'
-                            >
-                                <StyledCard icon={tech.icon} title={tech.title} description={tech.description} />
-                            </motion.div>
-                        );
-                    })}
-                </motion.div>
+                    <CarouselContent>
+                        {technologies.map((tech) => (
+                            <CarouselItem key={tech.id} className='md:basis-1/2 lg:basis-1/3 xl:basis-1/4'>
+                                <motion.div
+                                    initial={{ opacity: 0, y: 30 }}
+                                    whileInView={{ opacity: 1, y: 0 }}
+                                    viewport={{ once: true }}
+                                    transition={{ duration: 0.6 }}
+                                    className='h-full'
+                                >
+                                    <Link href={tech.link} className='block h-full'>
+                                        <StyledCard
+                                            className='pt-0!'
+                                            icon={tech.icon}
+                                            title={tech.title}
+                                            description={tech.description}
+                                            imageSrc={tech.image}
+                                        />
+                                    </Link>
+                                </motion.div>
+                            </CarouselItem>
+                        ))}
+                    </CarouselContent>
+                    <CarouselPrevious className='left-2 lg:left-4' />
+                    <CarouselNext className='right-2 lg:right-4' />
+                </Carousel>
             </div>
         </section>
     );

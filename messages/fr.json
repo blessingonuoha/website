@@ -79,6 +79,10 @@
         "smartTrafficMonitoring": {
             "title": "Surveillance Intelligente du Trafic",
             "description": "Découvrez l'avenir de la gestion du trafic avec notre Système de Surveillance Intelligente du Trafic DAS. Intégré de manière transparente et hautement réactif, il optimise le flux de trafic, réduit la congestion et améliore la mobilité urbaine. Notre système de surveillance intelligente du trafic DAS utilise des câbles à fibres optiques installés le long des routes, les transformant en capteurs intelligents."
+        },
+        "turnstileGate": {
+            "title": "Tourniquet",
+            "description": "Contrôlez l'accès piétonnier avec nos systèmes de tourniquets avancés. Dotés de contrôle d'accès multi-technologies, de détection anti-talonnage et de capacités d'intégration transparentes, nos tourniquets offrent une sécurité robuste tout en maintenant un flux de trafic fluide dans les environnements hautement sécurisés."
         }
     },
     "Software": {
